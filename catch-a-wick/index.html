@@ -6,39 +6,57 @@
 <meta name="description" content="A Personal Learning Series case study on Bitcoin’s December 2026 sell-off, resting limit orders, and how to test a wick-reversal strategy without hindsight.">
 <title>Catch a Wick | Personal Learning Series</title>
 <style>
-:root{color-scheme:light;--ink:#192724;--muted:#455852;--paper:#f9f7f1;--line:#cbcfc5;--accent:#174c40}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.1rem/1.65 Georgia,serif}
-main{max-width:800px;margin:auto;padding:clamp(22px,5vw,58px)}
-header{border-top:7px solid var(--accent);padding-top:21px;border-bottom:1px solid var(--line);margin-bottom:30px}
-h1,h2,p{margin:0 0 1rem}h1{font-size:clamp(2.45rem,7.5vw,4.6rem);line-height:1.02;letter-spacing:-.045em;margin:.6rem 0 1rem}h2{font-size:1.7rem;line-height:1.18;margin:2rem 0 .75rem}
-.kicker,.byline,caption,.source,.note,dt{font-family:system-ui,sans-serif}.kicker{font-weight:750;letter-spacing:.1em;text-transform:uppercase}.kicker,.byline,.source,.note{font-size:.88rem;color:var(--muted)}.deck{font-size:1.23rem;color:var(--muted)}
-a{color:var(--accent);text-underline-offset:3px}figure{margin:1.5rem 0;padding:1rem;background:#e6eee7;border-top:3px solid var(--accent)}dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:12px;margin:0 0 .6rem}dt{font-size:.85rem}dd{margin:0;font-size:clamp(1.2rem,3vw,1.65rem);font-weight:bold}figcaption{font-size:.9rem}
-table{border-collapse:collapse;width:100%;margin:1rem 0;font-variant-numeric:tabular-nums}caption{text-align:left;font-size:.87rem;color:var(--muted);padding-bottom:.45rem}td,th{padding:.5rem .35rem;border-bottom:1px solid var(--line);text-align:left;font-size:.96rem}th[scope=col]{vertical-align:bottom}li{margin-bottom:.55rem}ol,ul{padding-left:1.35rem}aside{border-left:4px solid var(--accent);padding:.45rem 0 .45rem 1rem;margin:1.5rem 0;font-size:1.15rem}footer{border-top:1px solid var(--line);margin-top:2.2rem;padding-top:1rem}footer h2{margin-top:0}
-
-:root{--ink:#142538;--muted:#495b6a;--paper:#fff;--line:#c9d0d6;--accent:#075690}
-main{max-width:900px;padding-top:26px}p,ol,ul,aside{max-width:72ch}
-.masthead{border-top:4px solid var(--ink);border-bottom:4px double var(--ink);text-align:center;padding:12px 0}
-.masthead strong{display:block;font-size:clamp(1.6rem,6vw,3rem);line-height:1.1;letter-spacing:.045em}
-.masthead span,.dateline,nav,h3,.context{font:700 .76rem/1.5 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-.dateline{border-bottom:1px solid var(--line);padding:.55rem 0;margin-bottom:1.1rem;color:var(--muted)}
-header{border:0;padding:0;margin:0}.kicker{color:var(--accent)}h1{font-size:clamp(2.4rem,7vw,4.4rem)}.deck{font-style:italic}
-.byline{border-top:2px solid var(--ink);padding-top:.5rem}nav{display:flex;flex-wrap:wrap;gap:.5rem 1.15rem;margin:0 0 1.25rem}
-.stats{background:#fff;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:0}dl{gap:0;margin:0;grid-template-columns:repeat(4,1fr)}dl div{padding:.7rem;text-align:center;border-right:1px solid var(--line)}dl div:last-child{border:0}dd{color:var(--accent)}dt{font-size:.78rem}
-h2{border-top:1px solid var(--line);padding-top:.75rem;margin-top:2rem}.lead:first-letter{float:left;font-size:3.2em;line-height:.85;padding:.08em .12em 0 0;font-weight:700}
-.exhibit{background:#f5f8fb;border:1px solid var(--line);border-top:3px solid var(--accent);margin:1.6rem 0}
-h3{color:var(--accent);margin:0 0 .7rem}.art{overflow:auto;background:white}.art img{display:block;width:100%;height:auto}.exhibit figcaption{margin-top:.7rem;color:var(--muted)}.context{color:var(--accent)}aside{background:#edf3f7;padding:.85rem 1rem}
-table{background:#fff}th[scope=col]{background:#e9f0f7}details summary{cursor:pointer;font-weight:700}
-@media(max-width:590px){dl{grid-template-columns:repeat(2,1fr)}dl div{border-bottom:1px solid var(--line)}.art img{min-width:580px}.exhibit{padding:.65rem}td,th{font-size:.84rem}}
-
-.wick-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin-bottom:.65rem}
-.wick-step,.wick-result{background:#fff;padding:.7rem .75rem;border:1px solid var(--line);font: .93rem/1.48 system-ui,sans-serif}
-.wick-step strong,.wick-result strong{display:block;margin-bottom:.25rem}
-.wick-branches{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
-.wick-result:first-child{border-top:4px solid #207052}.wick-result:last-child{border-top:4px solid #a33b32}
-.branch-label{font:700 .83rem/1.35 system-ui,sans-serif;text-align:center;margin:.3rem auto .55rem}
-tfoot td{background:#eef3f7;padding:.75rem;font-size:.9rem}
-@media(max-width:590px){.wick-flow{grid-template-columns:1fr}.wick-step,.wick-result{padding:.6rem}.wick-branches{gap:.35rem}}
-@media(max-width:590px){.art.schematic img{min-width:0}}
+:root{color-scheme:light;--ink:#191919;--muted:#505050;--line:#d8d6d2;--paper:#fff;--wash:#f6f4f1;--accent:#aa251d;--sans:Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.19rem/1.65 Georgia,'Times New Roman',serif}
+main{max-width:1060px;margin:0 auto;padding:0 clamp(17px,5vw,52px) 4rem}
+article{--reading:720px}
+.masthead{border-top:6px solid var(--accent);border-bottom:1px solid var(--line);padding:17px 0}
+.masthead strong{display:block;font:800 .9rem/1.2 var(--sans);letter-spacing:.12em}
+.dateline{margin:1rem 0 0;font: .79rem/1.4 var(--sans);color:var(--muted)}
+header{margin:clamp(28px,5vw,49px) 0 0}
+.kicker,h3{font:800 .79rem/1.35 var(--sans);letter-spacing:.105em;text-transform:uppercase;color:var(--accent)}
+.kicker{margin:0 0 .85rem}
+h1{font-size:clamp(2.4rem,6.4vw,5rem);line-height:1.02;letter-spacing:-.045em;margin:0 0 1.25rem;max-width:940px}
+.headline-label{display:block;font:800 clamp(1.05rem,2.5vw,1.65rem)/1.2 var(--sans);letter-spacing:-.01em;margin-bottom:.6rem}
+.deck{font:clamp(1.02rem,2.4vw,1.32rem)/1.52 var(--sans);color:var(--muted);max-width:730px;margin:0 0 1.3rem}
+.byline{font:.88rem/1.4 var(--sans);margin:0;padding:0 0 1.25rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;padding:.78rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font:700 .87rem/1.5 var(--sans)}
+a{color:#92221b;text-underline-offset:3px}a:focus-visible,summary:focus-visible,.art:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.stats{margin:1.45rem 0 2.5rem;background:var(--wash);border-top:3px solid var(--accent)}
+dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0}
+dl div{padding:clamp(.65rem,2vw,1.25rem);border-right:1px solid var(--line)}
+dl div:last-child{border-right:0}
+dd{margin:0 0 .28rem;font:800 clamp(1.25rem,3.7vw,2.25rem)/1.1 var(--sans);letter-spacing:-.04em}
+dt{font:.83rem/1.3 var(--sans);color:var(--muted)}
+article>p:not(.dateline),article>ol,article>ul,article>h2,article>aside,article>section,footer{max-width:var(--reading);margin-left:auto;margin-right:auto}
+p{margin-top:0;margin-bottom:1.12rem}
+h2{font:800 clamp(1.55rem,3.6vw,2.08rem)/1.16 var(--sans);letter-spacing:-.03em;margin:2.75rem 0 .9rem}
+h3{margin:0 0 .85rem}li{margin-bottom:.55rem}ol,ul{padding-left:1.3em}
+aside{border-left:4px solid var(--accent);background:var(--wash);padding:1rem 1.25rem;margin-top:1.75rem;margin-bottom:1.75rem;font-weight:bold}
+.exhibit{margin:2rem 0;padding:1.1rem clamp(.7rem,2.7vw,1.45rem);border-top:3px solid var(--ink);border-bottom:1px solid var(--line);background:var(--wash)}
+.art{overflow:auto;background:#fff}.art img{display:block;width:100%;height:auto}
+figcaption,.branch-label{color:var(--muted);font:.86rem/1.5 var(--sans);margin:.8rem 0 0}
+.wick-flow,.wick-branches{display:grid;gap:.65rem}.wick-flow{grid-template-columns:repeat(3,minmax(0,1fr))}.wick-branches{grid-template-columns:1fr 1fr}
+.wick-step,.wick-result{background:#fff;border:1px solid var(--line);padding:.8rem;font:.94rem/1.46 var(--sans)}
+.wick-step strong,.wick-result strong{display:block;margin-bottom:.23rem}.wick-result:first-child{border-top:3px solid #207052}.wick-result:last-child{border-top:3px solid var(--accent)}
+.branch-label{text-align:center;margin:.5rem 0;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:1.65rem 0;font:.93rem/1.43 var(--sans);font-variant-numeric:tabular-nums}
+caption{text-align:left;font-weight:700;padding:0 0 .55rem}
+td,th{text-align:left;vertical-align:top;padding:.65rem .5rem;border-bottom:1px solid var(--line)}
+thead th{background:var(--wash);border-top:2px solid var(--ink)}
+tfoot td{background:var(--wash);font-size:.9rem}
+footer{margin-top:2.8rem;border-top:3px solid var(--ink);padding-top:1rem}
+footer summary{font:700 1rem/1.4 var(--sans);cursor:pointer}
+.note,.source{font:.86rem/1.55 var(--sans);color:var(--muted)}.note{margin-top:1rem}
+@media(max-width:640px){
+ body{font-size:1.08rem}.stats{margin-bottom:1.9rem}dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+ dl div{border-bottom:1px solid var(--line)}dl div:nth-child(2){border-right:0}
+ .wick-flow,.wick-branches{grid-template-columns:1fr}td,th{padding:.45rem .3rem}
+ table{font-size:.83rem}.art:not(.schematic) img{min-width:580px}
+}
+@media print{main{max-width:none;padding:0}nav{display:none}figure,table,aside{break-inside:avoid}.art img{min-width:0!important}}
 </style>
 </head>
 <body>
@@ -48,7 +66,7 @@ tfoot td{background:#eef3f7;padding:.75rem;font-size:.9rem}
 <p class="dateline">Kuala Lumpur · Sunday, 6 December 2026</p>
 <header>
 <p class="kicker">Markets · Bitcoin · Trade anatomy</p>
-<h1>Catch a Wick<br>Bitcoin’s $18,000 drop and the bid before the bounce</h1>
+<h1><span class="headline-label">Catch a Wick</span>Bitcoin’s $18,000 drop and the bid before the bounce</h1>
 <p class="deck">An AI encryption scare hit a market already under pressure. Bitcoin fell through two marked zones. Could a resting bid have caught the rebound near $41,000?</p>
 <p class="byline"><strong>Azman Taufik</strong> · 6 December 2026</p>
 </header>
