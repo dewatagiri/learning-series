@@ -1,1 +1,752 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Buy Now. Struggle Later. | Field Notes</title><style>body{margin:0;background:#faf9f6;color:#202020;font:19px/1.7 Georgia,serif}main{max-width:820px;margin:auto;padding:40px 24px}header{border-top:9px solid #a51c30;border-bottom:1px solid #222;padding:24px 0}small,h2,label,button,.kpi{font-family:Arial,sans-serif}h1{font-size:clamp(42px,8vw,76px);line-height:1.02;margin:18px 0}h2{font-size:25px;line-height:1.2;margin-top:42px}a{color:#8c1729}aside{background:#eeeae3;padding:20px;margin:24px 0}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.kpi{border-top:3px solid #a51c30;padding:12px;font-size:14px}.kpi strong{display:block;font-size:30px}input{width:110px;padding:8px;margin:5px}label{display:block;font-size:15px}output{font:bold 28px Arial}footer{border-top:1px solid #222;font-size:15px}</style><main><header><small>FIELD NOTES / MALAYSIAN POLITICAL ECONOMY / 12 DECEMBER 2026</small><h1>Buy Now.<br>Struggle Later.</h1><p>Is Malaysia commercialising financial vulnerability?</p></header><aside><b>Central hypothesis:</b> Repeated consumption credit can monetise the gap between income and expenditure, eroding the ability of vulnerable households to escape poverty.</aside><div class="kpis"><div class="kpi"><strong>RM21.3bn</strong>Reported 2025 transactions</div><div class="kpi"><strong>77.5%</strong>Reported annual growth</div><div class="kpi"><strong>61%</strong>Emergency cash difficulty, 2024</div></div><section><h2>1. The numbers</h2><p>Reported Malaysian BNPL transaction value rose from RM12 billion in 2024 to RM21.3 billion in 2025, or 77.5%. Outstanding balances reportedly reached RM5.3 billion in March 2026. More than 70% of active users were reportedly B40 in a CCOB study. Accounts are not necessarily unique people; transaction flows are not outstanding balances.</p></section><section><h2>2. The wrong denominator</h2><p>BNPL may be only around 0.3% of household debt, yet systemic stability is not household resilience. A borrower can remain current by cutting food, postponing healthcare or borrowing elsewhere. Repayment performance is not prosperity.</p></section><section><h2>3. The B40 exposure</h2><p>DOSM reported a national median household income of RM7,017 in 2024 and an absolute poverty line of RM2,705. BNM's 2024 survey reported that 61% of Malaysians struggled to raise RM1,000 in emergency cash. The latter is a national statistic, not a B40-specific estimate.</p></section><section><h2>4. The poverty mechanism</h2><p>Insufficient income → easy credit → immediate consumption → overlapping instalments → reduced future cash flow → renewed borrowing. This is a proposed causal mechanism, not proof that BNPL causes poverty in Malaysia.</p></section><section><h2>5. Follow the money</h2><p>Merchants benefit from conversion, platforms from transaction volume and providers from financing or merchant fees. Providers also bear credit losses. International research suggests instalment framing can increase spending. The commercial objective and household welfare need not coincide.</p></section><section><h2>6. The cost of small instalments</h2><p>A six-month RM100 purchase with a 1.5% monthly flat charge costs RM109 in total. With six equal end-of-month instalments, the implied monthly rate is approximately 2.52%, or 34.8% effective annually. Zero-cost promotions differ. A RM10 late charge on RM20 is 50% of the overdue bill.</p></section><section><h2>7. Beyond BNPL</h2><p>Credit card minimum payments, salary advances, earned wage access, rent-to-own appliances, smartphone instalments, personal financing, vehicle loans, pawnbroking and moneylending can all consume future cash flow. They are not equivalent: productive transport financing and emergency liquidity may create genuine value.</p></section><section><h2>8. The invisible cost</h2><p>RM200 monthly saved for 30 years at a hypothetical 5% nominal annual return compounded monthly would accumulate about RM166,452, versus RM72,000 contributed. This is not a guaranteed return or a claim that every poor household can save RM200.</p></section><section><h2>9. Loan stacking</h2><p>US CFPB research published in January 2025 found that 63% of BNPL borrowers had simultaneous loans and 33% borrowed from multiple providers in its 2022 data. Malaysia needs equivalent borrower-level evidence; US results cannot be directly extrapolated.</p></section><section><h2>10. Regulation</h2><p>The Consumer Credit Act 2025 (Act 873) establishes a framework for consumer credit oversight. Affordability, transparent pricing, hardship assistance and cross-provider visibility should be judged by outcomes. Current licensing and enforcement status requires independent verification.</p></section><section><h2>11. Questions for regulators</h2><p>How many unique borrowers use multiple providers? How many finance necessities repeatedly? What is residual income after essentials? What share of revenue comes from late charges? How do savings, arrears and essential consumption change over 24 months? Publish outcomes by income decile.</p></section><section><h2>12. The counterargument</h2><p>Interest-free credit can smooth temporary cash-flow shocks and substitute for expensive lending. A blanket ban may push consumers into worse alternatives. The poverty-trap hypothesis requires longitudinal evidence controlling for pre-existing hardship.</p></section><section><h2>13. 2030 scenarios</h2><p>Starting from RM5.3 billion, four years of annual growth at 10%, 25% or 40% produces RM7.76 billion, RM12.94 billion or RM20.36 billion respectively. At a 6% overdue ratio, balances overdue would be RM466 million, RM776 million or RM1.22 billion. These are mechanical scenarios, not forecasts.</p></section><section><h2>14. Conclusion</h2><p>Financial inclusion should improve resilience and productive capacity. Consumption inclusion merely enables purchases today. The objective should be to make poverty escapable, not commercially sustainable. The absence of default is not evidence of prosperity.</p></section><aside><h2>Household stress test</h2><p>Illustrative monthly budget, not a survey observation.</p><label>Take-home income (RM) <input id="i" type="number" value="3000"></label><label>Existing expenses (RM) <input id="e" type="number" value="2900"></label><label>New instalments (RM) <input id="b" type="number" value="200"></label><label>Emergency expense (RM) <input id="s" type="number" value="0"></label><p>Remaining cash: <output id="r"></output></p></aside><script>function calc(){let n=id=>Number(document.getElementById(id).value)||0;document.getElementById('r').textContent='RM '+(n('i')-n('e')-n('b')-n('s')).toLocaleString('en-MY')}document.querySelectorAll('input').forEach(x=>x.addEventListener('input',calc));calc()</script><footer><h2>Evidence and limitations</h2><p>Desk-based analysis. Reported Malaysian BNPL figures and provider terms are carried forward from the research draft and have not been independently reverified for this publication. No causal Malaysian longitudinal study or provider-level profitability analysis was established.</p><ul><li><a href="https://www.dosm.gov.my/portal-main/release-content/poverty-in-malaysia-2024">DOSM poverty 2024</a></li><li><a href="https://www.bnm.gov.my/documents/20124/17493532/ar2024_en_box4.pdf">BNM financial capability survey</a></li><li><a href="https://www.mof.gov.my/portal/en/news/press-citations/bnpl-loans-under-control-expected-to-remain-at-0-3-pct-of-total-household-debt-mof">MOF BNPL balances</a></li><li><a href="https://www.consumerfinance.gov/data-research/research-reports/consumer-use-of-buy-now-pay-later-and-other-unsecured-debt/">CFPB research</a></li><li><a href="https://www.nber.org/papers/w30508">NBER spending research</a></li><li><a href="https://doi.org/10.1177/00222429241282414">Journal of Marketing</a></li><li><a href="https://www.skp.gov.my/">Consumer Credit Commission</a></li></ul></footer></main></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Sees the Whole Bill? | Field Notes, Azman Taufik</title>
+<meta name="description" content="Malaysians owe RM6.6 billion on BNPL and the first licences went out this month. The conduct rules are strong. No lender is yet required to see everything a borrower owes.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Who Sees the Whole Bill?">
+<meta property="og:description" content="RM6.6bn owed on BNPL. Under-30s hold 44% of the overdue money. Field Notes by Azman Taufik (EN and BM).">
+<meta property="og:url" content="https://dewatagiri.github.io/learning-series/bnpl-poverty-trap/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#13263a;--blue:#0b5cad;--red:#b42318;--green:#16794a;--amber:#b54708;--grey:#9aa7b4;--muted:#56677a;--line:#e2e7ee;--bluebg:#eef4fb}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.65}
+body.bm .en,body.en .bm{display:none!important}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+a{color:var(--blue)}
+p{margin:0 0 16px}
+.topbar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:52px}
+.wordmark{font-family:Inter,sans-serif;font-weight:800;font-size:13px;letter-spacing:.16em}
+.wordmark span{color:var(--blue)}
+.toggle{display:flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.toggle button{font-family:Inter,sans-serif;font-size:13px;font-weight:700;border:0;background:#fff;color:var(--muted);padding:6px 12px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.kicker{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:40px 0 12px}
+h1{font-family:Inter,sans-serif;font-weight:800;font-size:46px;line-height:1.08;letter-spacing:-.02em;margin:0 0 16px}
+.standfirst{font-size:20px;line-height:1.5;color:var(--muted);margin:0 0 18px}
+.byline{font-family:Inter,sans-serif;font-size:14px;color:var(--muted);padding-bottom:14px;border-bottom:4px solid var(--ink);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}
+.byline strong{color:var(--ink)}
+.credit{font-family:Inter,sans-serif;font-size:13px;line-height:1.5;color:var(--muted);margin:12px 0 0}
+.li-btn{display:inline-block;font-family:Inter,sans-serif;font-size:13px;font-weight:700;color:#fff;background:var(--blue);padding:8px 14px;border-radius:6px;text-decoration:none;white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0}
+.tile{border:1px solid var(--line);border-top:3px solid var(--grey);padding:12px 12px 10px;font-family:Inter,sans-serif}
+.tile.accent{border-top-color:var(--blue)}.tile.red{border-top-color:var(--red)}
+.tile b{display:block;font-size:25px;font-weight:800;line-height:1.1;margin-bottom:6px}
+.tile.accent b{color:var(--blue)}.tile.red b{color:var(--red)}
+.tile span{display:block;font-size:12.5px;line-height:1.4;color:var(--muted)}
+.box{border-left:6px solid var(--ink);background:#f6f8fa;padding:16px 18px 6px;margin:28px 0}
+.box .label{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:8px}
+.box ul,.box ol{margin:0 0 12px;padding-left:20px}
+.box li{margin-bottom:8px}
+.box.data{border-color:var(--blue);background:#f1f6fc}.box.data .label{color:var(--blue)}
+.box.trap{border-color:var(--red);background:#fcf3f2}.box.trap .label{color:var(--red)}
+.box.lesson{border-color:var(--green);background:#f0f7f2}.box.lesson .label{color:var(--green)}
+.box.watch{border-color:var(--amber);background:#fdf6ee}.box.watch .label{color:var(--amber)}
+.box.call{border:3px solid var(--blue);background:#fff;padding:18px 20px 8px}.box.call .label{color:var(--blue)}
+.box.mytake{border-color:var(--blue);background:var(--ink);color:#fff}.box.mytake .label{color:#9cc3ee}
+.box.over{border:2px dashed var(--blue);background:#fff}.box.over .label{color:var(--blue)}
+.box.method{border-color:var(--grey);background:#fff;border:1px solid var(--line);border-left:6px solid var(--grey);font-family:Inter,sans-serif;font-size:15px;line-height:1.55}
+.box.method .label{color:var(--muted)}
+h2{font-family:Inter,sans-serif;font-size:26px;font-weight:800;line-height:1.2;letter-spacing:-.01em;margin:52px 0 14px;display:flex;gap:12px;align-items:flex-start}
+h2 .num{flex:none;background:var(--blue);color:#fff;font-size:14px;font-weight:800;border-radius:6px;padding:5px 8px;margin-top:3px;line-height:1}
+h3{font-family:Inter,sans-serif;font-size:18px;font-weight:800;margin:30px 0 10px}
+.lead{font-weight:600}
+.exhibit{margin:30px 0;padding:16px 0 12px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);font-family:Inter,sans-serif}
+.ex-label{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.ex-title{font-size:18px;font-weight:800;line-height:1.3;margin:4px 0 14px}
+.src{font-size:12px;line-height:1.5;color:var(--muted);margin-top:12px}
+/* bars */
+.bars{display:grid;gap:14px}
+.bar-row .bl{font-size:14px;font-weight:600;margin-bottom:4px}
+.bar-row .bl small{font-weight:400;color:var(--muted);font-size:12px;margin-left:6px}
+.bar-line{display:flex;align-items:center;gap:10px}
+.bar{height:24px;background:#c9d1da;min-width:2px;flex:none}
+.bar.accent{background:var(--blue)}.bar.red{background:var(--red)}
+.bar-val{font-size:14px;font-weight:800;white-space:nowrap}
+.bar-val.accent{color:var(--blue)}.bar-val.red{color:var(--red)}
+.bar-val span{font-weight:600;color:var(--muted)}
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);margin-left:8px}
+.tl li{position:relative;padding:0 0 16px 22px;font-size:14.5px;line-height:1.5}
+.tl li:before{content:"";position:absolute;left:-9px;top:4px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--grey)}
+.tl li.r:before{border-color:var(--red)}.tl li.b:before{border-color:var(--blue);background:var(--blue)}.tl li.g:before{border-color:var(--green)}.tl li.a:before{border-color:var(--amber)}
+.tl .when{display:block;font-weight:800;font-size:13px;letter-spacing:.04em;color:var(--ink)}
+.tl .who{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+/* checklist table */
+table.chk{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45}
+table.chk th{text-align:left;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--ink);padding:8px 8px 8px 0}
+table.chk td{border-bottom:1px solid var(--line);padding:9px 8px 9px 0;vertical-align:top}
+table.chk td:first-child{font-weight:600;width:34%}
+.no{color:var(--red);font-weight:700}.yes{color:var(--green);font-weight:700}
+.ck{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:6px 0 0}
+.ck div{font-size:14px;line-height:1.45;padding:8px 10px;border:1px solid var(--line);border-left:4px solid var(--red);background:#fff}
+.ck div b{display:block;font-size:13px}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:22px 0}
+.card{border:1px solid var(--line);border-top:4px solid var(--grey);padding:12px 14px;font-size:16px;line-height:1.55}
+.card h4{font-family:Inter,sans-serif;font-size:15.5px;font-weight:800;margin:8px 0 6px}
+.card p{margin:0 0 8px}
+.card.r{border-top-color:var(--red)}.card.a{border-top-color:var(--amber)}.card.g{border-top-color:var(--green)}.card.b{border-top-color:var(--blue)}
+.tag{display:inline-block;font-family:Inter,sans-serif;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:99px;color:#fff}
+.tag.r{background:var(--red)}.tag.a{background:var(--amber)}.tag.g{background:var(--green)}.tag.b{background:var(--blue)}
+.q{background:var(--bluebg);border-left:4px solid var(--blue);padding:12px 16px;margin:10px 0;font-size:17px;line-height:1.55}
+.q .who{display:block;font-family:Inter,sans-serif;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.prop{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.prop .c{flex:none;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-family:Inter,sans-serif;font-weight:800;display:flex;align-items:center;justify-content:center}
+.prop h4{font-family:Inter,sans-serif;font-size:16.5px;font-weight:800;margin:4px 0 6px}
+.prop p{font-size:16.5px;margin:0 0 6px}
+.measure{font-family:Inter,sans-serif;font-size:13.5px;font-weight:700;color:var(--green)}
+table.asks{width:100%;border-collapse:collapse;font-family:Inter,sans-serif;font-size:14.5px;line-height:1.45;margin:18px 0}
+table.asks th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--ink);padding:8px 8px 8px 0}
+table.asks td{border-bottom:1px solid var(--line);padding:10px 8px 10px 0;vertical-align:top}
+table.asks td:first-child{font-weight:700;width:32%}
+details{margin:40px 0 0;border-top:2px solid var(--ink);padding-top:12px;font-family:Inter,sans-serif}
+summary{cursor:pointer;font-weight:800;font-size:16px}
+details .credits{font-size:14px;line-height:1.55;margin:14px 0}
+details ul{font-size:13.5px;line-height:1.5;padding-left:18px}
+details li{margin-bottom:6px}
+details h5{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:18px 0 6px}
+.bio{display:flex;gap:14px;align-items:center;margin:36px 0 18px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:Inter,sans-serif}
+.avatar{flex:none;width:56px;height:56px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.bio p{margin:0;font-size:14.5px;line-height:1.5}
+.bottom-cta{text-align:center;margin:26px 0}
+footer{font-family:Inter,sans-serif;font-size:12.5px;line-height:1.6;color:var(--muted);padding:6px 0 48px}
+footer p{margin:0 0 10px}
+@media (max-width:640px){
+ h1{font-size:33px}.standfirst{font-size:18px}h2{font-size:22px}
+ .tiles{grid-template-columns:repeat(2,1fr)}
+ .ck{grid-template-columns:1fr}
+ table.chk td:first-child{width:38%}
+ table.asks td:first-child{width:38%}
+}
+
+.bar.green{background:var(--green)}.bar-val.green{color:var(--green)}
+.chain{display:grid;gap:0;margin:4px 0 0}
+.step{border:1px solid var(--line);border-left:5px solid var(--blue);padding:10px 14px;background:#fff}
+.step b{display:block;font-size:15px;line-height:1.35}
+.step span{display:block;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.step .pt{color:var(--red);font-weight:600;margin-top:3px}
+.step.vendor{border-left-color:var(--amber)}
+.step.hit{border-left-color:var(--ink);background:#f6f8fa}
+.step.court{border:2px solid var(--red);background:#fcf3f2;margin-top:10px}
+.step.court b{color:var(--red)}
+.arrow{text-align:center;color:var(--grey);font-size:17px;line-height:1;padding:3px 0}
+.axis{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin:6px 0 0;padding-right:22%}
+
+.box.principle{border-color:var(--green);background:#f0f7f2}.box.principle .label{color:var(--green)}
+.box.self{border-color:var(--amber);background:#fdf6ee}.box.self .label{color:var(--amber)}
+.box.self ol{margin:0 0 12px;padding-left:20px}.box.self li{margin-bottom:8px}
+.vis{display:grid;grid-template-columns:1fr 120px 1fr;gap:12px;align-items:center}
+.vis-h{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.vis-app,.vis-bank{border:1px solid var(--line);border-left:4px solid var(--grey);padding:7px 10px;margin-bottom:6px;background:#fff}
+.vis-bank{border-left-color:var(--blue)}
+.vis-app b,.vis-bank b{display:block;font-size:14px}.vis-app span,.vis-bank span{display:block;font-size:12.5px;color:var(--muted);line-height:1.4}
+.vis-person{border:2px solid var(--ink);border-radius:50%;width:110px;height:110px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:14px;margin:auto}
+.vis-total{margin-top:10px;border:2px solid var(--red);background:#fcf3f2;padding:10px 12px;font-size:14px;line-height:1.5}
+.vis-total b{color:var(--red)}
+@media (max-width:640px){.vis{grid-template-columns:1fr}.vis-person{width:auto;height:auto;border-radius:8px;padding:8px}}
+</style>
+</head>
+<body class="en">
+<div class="topbar"><div class="wrap">
+  <div class="wordmark">FIELD <span>NOTES</span></div>
+  <div class="toggle" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="bm" aria-pressed="false">BM</button>
+  </div>
+</div></div>
+<main class="wrap">
+<!-- ============================ ENGLISH ============================ -->
+<article class="en" lang="en">
+
+<div class="kicker">Field Notes · Consumer credit</div>
+<h1>Who Sees the Whole Bill?</h1>
+<p class="standfirst">Malaysians put RM14.7 billion on buy-now-pay-later in the first half of 2026, and the first BNPL licences went out this month. I went through the replies in Parliament, the new rules, the fee pages and the parent company's results. The conduct rules are strong. What is missing is a duty for any lender to see everything a borrower owes.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · 12 December 2026 · 11 min read</span><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+<p class="credit">Built on Finance Ministry replies in Parliament, Bank Negara reviews, SKP's rules as reported, Shopee's fee pages and Sea Limited's results. My own calculations are marked. Full list at the end.</p>
+
+<div class="tiles">
+  <div class="tile accent"><b>RM14.7bn</b><span>BNPL purchases, Jan to Jun 2026 (173.9 million transactions)</span></div>
+  <div class="tile"><b>9.2m</b><span>active BNPL accounts, 30 June 2026</span></div>
+  <div class="tile accent"><b>RM6.6bn</b><span>owed on BNPL, up 74% in a year (my calculation)</span></div>
+  <div class="tile red"><b>RM220.4m</b><span>overdue, up 81% in a year (my calculation)</span></div>
+</div>
+
+<div class="box method">
+  <div class="label">How I checked</div>
+  <ul>
+    <li>Malaysian figures come from the Finance Ministry's answers in Parliament and Bank Negara's Financial Stability Reviews, as reported by The Star, Malay Mail, Bernama and RTM.</li>
+    <li>The rules come from SKP's Conduct Standards as summarised by Malay Mail and the law firm Halim Hong &amp; Quek, plus the Deputy Finance Minister's answer in the Dewan Negara this month. I have not read SKP's full document, and I say so where it matters.</li>
+    <li>Prices come from Shopee Malaysia's SPayLater help pages as published on 12 December 2026. My own calculations are marked as mine.</li>
+  </ul>
+</div>
+
+<div class="box key">
+  <div class="label">The short version</div>
+  <ul>
+    <li>Malaysians owed <b>RM6.6 billion</b> on BNPL at the end of June 2026, up from RM2.8 billion 18 months earlier. The overdue amount rose <b>81% in a year</b> to RM220.4 million, while the overdue ratio stayed near 3.3%.</li>
+    <li>People aged 30 and below hold about <b>36% of BNPL debt but 44% of the overdue money</b> (my calculation from Finance Ministry figures).</li>
+    <li>The first licences went out this month: SPayLater on 4 December, TNG Digital on 7 December. A full affordability check is required only when a limit is <b>above RM1,000</b>, and the Deputy Finance Minister was reported as saying providers are <b>not specifically required</b> to check CCRIS or a credit reporting agency.</li>
+    <li>Short plans are free to the buyer. Longer plans are not. A 12-month SPayLater plan carries an <b>18% fee on the full price</b>, the same as the legal ceiling for an unsecured moneylender loan. On the balance actually owed, that is about <b>32% a year</b> (my calculation).</li>
+    <li>The case against alarm is real: overdue is low, and AKPK has found no bankruptcy where BNPL was the main cause. So I am asking for <b>one shared record, a visible yearly rate and quarterly data</b>, not a ban.</li>
+  </ul>
+</div>
+
+<p class="lead">If a 24-year-old has a RM1,000 limit on each of four pay-later apps, which lender checks whether she can pay all four at once?</p>
+<p>Under the rules that now apply to Malaysia's buy-now-pay-later (BNPL) providers, none of the four has to run a full affordability check, because that starts only above RM1,000. None is specifically required to look her up in CCRIS or a credit reporting agency either. Each app sees its own slice of her debt.</p>
+<p>That matters because BNPL is no longer small. Malaysians made 173.9 million BNPL purchases worth RM14.7 billion between January and June 2026, and 9.2 million accounts were active at the end of June. My view, stated up front: BNPL is useful to a lot of people, and pushing them out would send some to worse lenders. What needs fixing is that nobody sees the whole bill.</p>
+
+<div class="box principle">
+  <div class="label">A principle before the numbers</div>
+  <p>The longest verse in the Quran, Al-Baqarah 2:282, is about debt. It tells believers to write down a debt that runs to a fixed term, and to call witnesses, because that is fairer and leaves less room for doubt about what is owed.</p>
+  <p>Banking has its own version of the same idea: a lender should know what a borrower already owes before lending more. That is what CCRIS does for bank credit. BNPL grew up outside that record. The rest of this piece asks what that costs, and who carries it.</p>
+</div>
+
+<h2><span class="num">01</span>What the numbers say</h2>
+<p class="lead">BNPL debt has grown faster than BNPL spending.</p>
+<p>The value of BNPL purchases went from RM7.1 billion in the second half of 2024 to RM14.7 billion in the first half of 2026. That is more than double in 18 months. Over the same 18 months, the amount Malaysians owe on BNPL went from RM2.8 billion to RM6.6 billion, or 2.4 times.</p>
+<p>The average purchase is about RM85 (my calculation: RM14.7 billion over 173.9 million transactions). RTM, citing the Finance Ministry, put it at under RM100. This is everyday spending, split into small pieces, many times a month.</p>
+
+<div class="exhibit"><div class="ex-label">Exhibit 1</div><div class="ex-title">What Malaysians owe on BNPL rose 2.4 times in 18 months</div><div class="bars">
+<div class="bar-row"><div class="bl">December 2024</div><div class="bar-line"><div class="bar" style="width:33%"></div><div class="bar-val">RM2.8bn</div></div></div>
+<div class="bar-row"><div class="bl">June 2025</div><div class="bar-line"><div class="bar" style="width:45%"></div><div class="bar-val">RM3.8bn</div></div></div>
+<div class="bar-row"><div class="bl">December 2025</div><div class="bar-line"><div class="bar" style="width:58%"></div><div class="bar-val">RM4.9bn</div></div></div>
+<div class="bar-row"><div class="bl">June 2026</div><div class="bar-line"><div class="bar accent" style="width:78%"></div><div class="bar-val accent">RM6.6bn</div></div></div>
+</div><div class="src">Outstanding BNPL balances at each date. Sources: Bank Negara Financial Stability Reviews for 2H 2024 and 2H 2025 (via Bernama and Malay Mail); Finance Ministry replies in Parliament (The Star, 4 August 2025 and 20 October 2026).</div></div>
+
+<p>Officials quote the overdue ratio, and it is fair to quote it. It was 3.2% in June 2025 and 3.3% in June 2026. The ringgit amount behind the ratio tells a different story, because the book it is measured against keeps growing.</p>
+
+<div class="exhibit"><div class="ex-label">Exhibit 2</div><div class="ex-title">Overdue money rose 81% in a year while the overdue ratio stayed near 3.3%</div><div class="bars">
+<div class="bar-row"><div class="bl">June 2025<small>3.2% of balances</small></div><div class="bar-line"><div class="bar" style="width:43%"></div><div class="bar-val">RM121.8m</div></div></div>
+<div class="bar-row"><div class="bl">December 2025<small>3.3% of balances</small></div><div class="bar-line"><div class="bar" style="width:57%"></div><div class="bar-val">RM160.2m</div></div></div>
+<div class="bar-row"><div class="bl">June 2026<small>3.3% of balances</small></div><div class="bar-line"><div class="bar red" style="width:78%"></div><div class="bar-val red">RM220.4m</div></div></div>
+</div><div class="src">Overdue BNPL amounts. Sources: Finance Ministry replies in Parliament, reported by Bernama (7 August 2025 and 2 March 2026) and The Star (20 October 2026). Bank Negara's own review gives 3.2% for December 2025. The 81% is my calculation.</div></div>
+
+<div class="box watch">
+  <div class="label">Watch: the data is getting thinner</div>
+  <p>Bank Negara said in October that its Financial Stability Review will now come out once a year, and there will be no edition for the first half of 2026. The 2026 figures in this piece came from answers to MPs' questions. The last count of accounts in arrears I could find is 168,967 in June 2025. For a debt that is growing this fast, the public picture now depends on which questions MPs happen to ask.</p>
+</div>
+
+<h2><span class="num">02</span>Who is borrowing</h2>
+<p class="lead">Young adults carry a larger share of the late money than of the debt.</p>
+<p>In the first half of 2026, people aged 30 and below made 65.9 million BNPL transactions, 37.9% of the total, worth RM5.4 billion. They owed RM2.4 billion, and RM96.8 million of it was unpaid.</p>
+<p>Put next to the national totals, that is about 36% of all BNPL debt and 44% of all overdue BNPL money. Their overdue ratio works out to about 4.0%, against about 2.9% for everyone else. Both are my calculations from the Finance Ministry's figures.</p>
+
+<div class="exhibit"><div class="ex-label">Exhibit 3</div><div class="ex-title">Under-30s hold 36% of BNPL debt and 44% of the overdue part</div><div class="bars">
+<div class="bar-row"><div class="bl">Share of transactions</div><div class="bar-line"><div class="bar" style="width:60.6%"></div><div class="bar-val">37.9%</div></div></div>
+<div class="bar-row"><div class="bl">Share of purchase value</div><div class="bar-line"><div class="bar" style="width:58.7%"></div><div class="bar-val">36.7%</div></div></div>
+<div class="bar-row"><div class="bl">Share of money owed<small>my calculation</small></div><div class="bar-line"><div class="bar" style="width:58.2%"></div><div class="bar-val">36.4%</div></div></div>
+<div class="bar-row"><div class="bl">Share of overdue money<small>my calculation</small></div><div class="bar-line"><div class="bar red" style="width:70.2%"></div><div class="bar-val red">43.9%</div></div></div>
+</div><div class="src">People aged 30 and below, first half of 2026. Sources: Finance Ministry written replies in Parliament, reported by The Star (15 October 2026); national totals from The Star (20 October 2026). Shares of money owed and overdue are my calculations (RM2.4bn of RM6.6bn; RM96.8m of RM220.4m).</div></div>
+
+<p>The best survey of users comes from a provider. SPayLater and AKPK surveyed 18,100 SPayLater users in June and July 2026. More than 70% said BNPL is their only credit option, up 15 points from 2025. 79.3% earn RM5,000 a month or less, and 18% earn RM2,000 or less. 74% see credit as a daily necessity. The survey covers SPayLater users only, so treat it as a strong signal, not a national count.</p>
+<p>Put those findings together. For most of these users, BNPL is the only loan anyone will give them, and they see credit as part of daily life.</p>
+<p>Two more facts keep this in proportion. AKPK said, as reported by RinggitPlus, that it has found no bankruptcy case where BNPL was the main cause. And the Insolvency Department reported 466 people aged 30 and below declared bankrupt this year, as of early December. On the evidence so far, BNPL is not what bankrupts young Malaysians. My reading is that its risk sits earlier, in the months when several plans fall due together and the money runs short.</p>
+
+<h2><span class="num">03</span>Follow the money</h2>
+<p class="lead">The short plans are free. The money is in the longer plans, the late charges and the loan book.</p>
+<p>Take SPayLater, the first provider to be licensed. Paying next month costs nothing. A three-month plan is free on Shopee's own marketplace. Other plans carry a processing fee of 1.5% a month on the full price: 9% for six months, 18% for twelve, 36% for twenty-four. A late bill costs RM10, or the bill itself if it is smaller.</p>
+<p>A fee charged on the full price does not fall as you pay it down. So the yearly cost on the money you actually still owe is much higher than the monthly figure suggests.</p>
+
+<div class="exhibit"><div class="ex-label">Exhibit 4</div><div class="ex-title">Past three months, an SPayLater plan costs about 30% a year on the balance owed</div><div class="bars">
+<div class="bar-row"><div class="bl">Pay next month</div><div class="bar-line"><div class="bar green" style="width:0.5%"></div><div class="bar-val green">0%</div></div></div>
+<div class="bar-row"><div class="bl">3 months, Shopee marketplace</div><div class="bar-line"><div class="bar green" style="width:0.5%"></div><div class="bar-val green">0%</div></div></div>
+<div class="bar-row"><div class="bl">3 months, elsewhere<small>4.5% fee</small></div><div class="bar-line"><div class="bar" style="width:59%"></div><div class="bar-val">26.8%</div></div></div>
+<div class="bar-row"><div class="bl">6 months<small>9% fee</small></div><div class="bar-line"><div class="bar" style="width:66%"></div><div class="bar-val">30.2%</div></div></div>
+<div class="bar-row"><div class="bl">12 months<small>18% fee</small></div><div class="bar-line"><div class="bar red" style="width:70%"></div><div class="bar-val red">31.7%</div></div></div>
+<div class="bar-row"><div class="bl">24 months<small>36% fee</small></div><div class="bar-line"><div class="bar" style="width:69%"></div><div class="bar-val">31.5%</div></div></div>
+<div class="bar-row"><div class="bl">For comparison: credit card ceiling<small>set by Bank Negara, charged on the balance</small></div><div class="bar-line"><div class="bar accent" style="width:40%"></div><div class="bar-val accent">18%</div></div></div>
+</div><div class="src">Yearly rate on the balance still owed: my calculation from Shopee Malaysia's published SPayLater fees, assuming equal monthly payments (monthly rate × 12, the basis RinggitPlus uses for moneylender loans). Credit card ceiling: Bank Negara, 1.5% a month or 18% a year.</div></div>
+
+<p>Two comparisons put this in context. Bank Negara caps credit card finance charges at 18% a year, charged on the balance. Under the Moneylenders Act, unsecured loans from licensed moneylenders are capped at 18% a year, or 1.5% a month. A 12-month SPayLater plan charges 18% of the price, the same total as that moneylender ceiling. RinggitPlus works out the moneylender ceiling at 31.72% a year on the balance. My figure for the SPayLater plan is the same.</p>
+<p>The Star's August 2025 report on a Finance Ministry answer in Parliament described the common 1.5% a month as 18% a year. On the money a borrower actually still owes, it is closer to 30%.</p>
+<p>None of this breaks a rule I can find. BNPL does not fall under the Moneylenders Act, and SKP has set no rate ceiling. RTM reported in July that SKP is studying whether to set one. The Conduct Standards do ban interest or profit calculated on a flat rate or the Rule of 78. A fee of 1.5% a month on the original price, which does not shrink as you repay, looks like a flat rate to me. I could not confirm whether SKP treats a "processing fee" that way.</p>
+
+<h3>The parent company</h3>
+<p>SPayLater is run by Monee Capital Malaysia, part of Sea Limited's Monee arm. In the third quarter of 2026, Monee's loans across all its markets reached US$12.6 billion, up 60% in a year. Its revenue rose 64% to US$1.6 billion. Loans more than 90 days late were 1.3% of the book, against 1.1% a year earlier. Sea's provisions for credit losses rose 82% to US$681.5 million.</p>
+<p>On the results call, management said Monee could list on its own in one to three years. Sea does not split these numbers by country, so none of them is a Malaysian figure. What they show is the incentive. Investors judge Monee on how fast its loans grow. Free plans bring users in, and the business grows when users borrow longer and more often.</p>
+<p>That incentive shows up in the research. A Harvard team (Di Maggio, Katz and Williams, 2022) found that getting BNPL access raised people's total spending, not just the timing of it. A team from Stanford, Singapore Management University and UC Irvine (deHaan and co-authors, 2024), using bank data on 10.6 million Americans, found that new BNPL users quickly ran up more overdraft charges and credit card interest and fees than similar non-users. Both studies are American. Malaysia has no published equivalent.</p>
+
+<h2><span class="num">04</span>The blind spot</h2>
+<p class="lead">Each lender sees its own book. No lender is required to see the total.</p>
+<p>SKP's rules require every BNPL provider to judge creditworthiness when a customer signs up, using at least repayment history and insolvency status. A full affordability assessment, which looks at the debt service ratio and the money left over each month, is required only when a limit is above RM1,000.</p>
+<p>On checking other lenders' records, the official position is loose. On 7 December, Business Today reported Deputy Finance Minister Liew Chin Tong telling the Dewan Negara that providers are not specifically required to check CCRIS or a credit reporting agency, though they may. RTM's report of the same answer said providers need to run those checks. The two reports differ, and SKP has not cleared it up.</p>
+<p>Reporting the other way, from BNPL providers into a shared record, is also unclear. Abu Hassan Alshari Yahaya, now SKP's executive chairman, said in March 2025 that all BNPL operators would be required to share consumer credit information with reporting agencies. FOMCA's chief executive said the same in December 2025. I could not find that duty in the published summaries of the Conduct Standards. It may be in the full document. If it is, SKP should say so plainly, with a date.</p>
+<p>The Finance Ministry itself has urged affordability checks for people who use several BNPL platforms. Without a shared record, a provider cannot do that check well.</p>
+
+<div class="exhibit"><div class="ex-label">Exhibit 5</div><div class="ex-title">One borrower, four apps, and no one required to add them up</div>
+<div class="vis">
+  <div class="vis-col">
+    <div class="vis-h">BNPL apps</div>
+    <div class="vis-app"><b>App A</b><span>Limit RM1,000 · sees only its own</span></div>
+    <div class="vis-app"><b>App B</b><span>Limit RM1,000 · sees only its own</span></div>
+    <div class="vis-app"><b>App C</b><span>Limit RM1,000 · sees only its own</span></div>
+    <div class="vis-app"><b>App D</b><span>Limit RM1,000 · sees only its own</span></div>
+  </div>
+  <div class="vis-mid"><div class="vis-person">One borrower</div></div>
+  <div class="vis-col">
+    <div class="vis-h">Bank</div>
+    <div class="vis-bank"><b>Credit card</b><span>Reported to CCRIS · other banks can see it</span></div>
+  </div>
+</div>
+<div class="vis-total"><b>RM4,000 of BNPL limits in total.</b> At RM1,000 each, no app has to run a full affordability check, and none is required to add the four together.</div>
+<div class="src">Illustration, not data. Based on SKP's RM1,000 affordability threshold as reported by Malay Mail and Halim Hong &amp; Quek, and the Deputy Finance Minister's answer in the Dewan Negara (Business Today, 7 December 2026).</div></div>
+
+<p>The United States shows what happens when BNPL lenders do not report. In a January 2025 report built on six lenders' data, the Consumer Financial Protection Bureau found that 63% of BNPL borrowers held several loans at the same time during 2022, and 33% borrowed from more than one BNPL company. Lenders generally did not report these loans to the credit bureaus, so no one could see the stack.</p>
+<p>I made a related argument last week in my piece on <a href="https://dewatagiri.github.io/field-notes/kewangan-terbuka-pmks/">open finance</a>: data should follow the customer. For BNPL, the first step is smaller. Every licensed provider's balances and missed payments should reach one shared credit record.</p>
+
+<h2><span class="num">05</span>What the neighbours did</h2>
+<p class="lead">Singapore built a shared BNPL bureau, and Indonesia capped how many lenders one person can use.</p>
+<div class="cards">
+  <div class="card g"><span class="tag g">Shared bureau</span><h4>Singapore</h4><p>Industry code under MAS guidance, since November 2022. Users must be 18 or older. No one gets more than S$2,000 without an extra check of income and of a BNPL credit bureau shared by accredited firms. An account is suspended once a payment is overdue.</p></div>
+  <div class="card g"><span class="tag g">Hard limits</span><h4>Indonesia</h4><p>OJK rules from 1 July 2026. Borrowers must be 18 or married and earn at least Rp3 million a month, with proof. Repayments are capped at 40% of income in 2027 and 2028, and 30% from 2029. No financing if the borrower already has financing from more than three finance companies.</p></div>
+  <div class="card b"><span class="tag b">Credit law</span><h4>Australia</h4><p>BNPL became regulated credit on 10 June 2025. Providers need a credit licence and must follow responsible lending rules, with a lighter test for limits of A$2,000 or less. Hardship help is required.</p></div>
+  <div class="card b"><span class="tag b">Credit law</span><h4>United Kingdom</h4><p>The FCA began regulating BNPL on 15 July 2026. Lenders must check affordability, give clear terms, support customers in difficulty, and borrowers can take complaints to the Financial Ombudsman.</p></div>
+  <div class="card a"><span class="tag a">Partly there</span><h4>Malaysia</h4><p>Consumer Credit Act in force since 1 March 2026, licences from December. Strong conduct rules and an affordability check above RM1,000. A shared record for BNPL debt is promised but not yet confirmed.</p></div>
+</div>
+
+<h2><span class="num">06</span>What the new rules get right</h2>
+<p class="lead">On conduct, SKP has written a serious rulebook.</p>
+<div class="box lesson">
+  <div class="label">What works</div>
+  <ul>
+    <li><b>Licensing with teeth.</b> Running a credit business without a licence can bring a fine of up to RM5 million, five years in jail, or both. SKP had 302 licence and registration applications by 30 November, across all the activities it now covers.</li>
+    <li><b>A brake on the snowball.</b> An account must be suspended after two missed payments in a row, and stays suspended until the arrears are paid.</li>
+    <li><b>Fairer late charges.</b> They may only cover the actual cost of recovery, with no fixed minimum. A flat RM10 charge may have to change under this rule.</li>
+    <li><b>No nudging at checkout.</b> Merchants must not make BNPL the default way to pay.</li>
+    <li><b>No hidden "free".</b> A plan cannot be sold as free or zero interest without its conditions shown clearly, and customers must confirm the terms themselves, with no pre-ticked box.</li>
+    <li><b>Help in hard times.</b> Providers must consider relief after job loss, serious illness, disaster or the death of a breadwinner, and decide within 30 days.</li>
+    <li><b>Security.</b> Multi-factor authentication and a "kill switch" that lets customers freeze their own account.</li>
+  </ul>
+</div>
+<p>These rules deal with how a provider treats one customer. The gap is what no single provider can see: the customer's total debt across all of them, and the real yearly price of the longer plans.</p>
+
+<h2><span class="num">07</span>The case against my view</h2>
+<p class="lead">The strongest objections deserve a straight answer.</p>
+<div class="box watch">
+  <div class="label">The strongest objections</div>
+  <ul>
+    <li><b>The risk is small.</b> Overdue BNPL debt is 3.3%, down from about 6% in March 2023, and BNPL is 0.3% of household debt. Bank Negara saw no broad stress in household borrowing at the end of 2025.</li>
+    <li><b>It is not bankrupting anyone.</b> AKPK has found no bankruptcy where BNPL was the main cause.</li>
+    <li><b>It is the only door for many.</b> More than 70% of SPayLater users surveyed have no other credit. Tighter rules could push some of them to unlicensed lenders.</li>
+    <li><b>Super-apps discipline borrowers.</b> A 2024 study of a large e-wallet super-app (Bian, Cong and Ji) found that users spent more but did not become more indebted, and late payments did not rise. The authors tie this to the app's power to discipline late payers. Shopee says a late SPayLater bill can lead to suspension of both the SPayLater and the Shopee account.</li>
+    <li><b>Reporting has a cost.</b> Put every small BNPL miss into a credit record, and one late RM10 bill could follow a young person into a car or home loan application years later.</li>
+  </ul>
+</div>
+<p>I accept most of this. It is why I am asking for visibility and an honest price, not a ban or a hard rate cap that shuts people out. My test is simple. If shared reporting arrives and the share of money overdue stays flat, I was too worried. If overdue money keeps growing as fast as the book, and under-30s stay behind everyone else, the current setup is not enough.</p>
+
+<h2><span class="num">08</span>Hard questions</h2>
+<div class="q"><span class="who">For SKP</span>Will every licensed BNPL provider have to report balances and missed payments to CCRIS or a registered credit reporting agency, and from what date?</div>
+<div class="q"><span class="who">For SKP</span>Is the RM1,000 affordability threshold counted per provider, or across all the BNPL limits one person holds?</div>
+<div class="q"><span class="who">For SKP</span>Does a fee of 1.5% a month on the original price count as a flat-rate charge under the Conduct Standards?</div>
+<div class="q"><span class="who">For SKP and the Finance Ministry</span>When will the rate-cap study be published, and will it compare plans on a yearly rate on the balance owed?</div>
+<div class="q"><span class="who">For Bank Negara and the Finance Ministry</span>With the Financial Stability Review now yearly, who will publish BNPL data every quarter, by age and income, including the number of accounts in arrears?</div>
+<div class="q"><span class="who">For BNPL providers</span>What share of your revenue comes from plans longer than three months, and what share from late charges?</div>
+<div class="q"><span class="who">For platforms and merchants</span>How often is BNPL the first option shown at checkout, and who checks?</div>
+<div class="q"><span class="who">For AKPK</span>How many people in your debt programmes also carry BNPL debt, and is that number rising?</div>
+
+<h2><span class="num">09</span>What I would do</h2>
+<p class="lead">These are my own proposals. Each comes with a way to measure it.</p>
+<div class="prop"><div class="c">1</div><div><h4>One shared BNPL record</h4><p>Every licensed provider reports balances and missed payments to a registered credit reporting agency, and checks it before granting or raising a limit.</p><div class="measure">Measure: share of licensed providers reporting; target all of them by the end of 2027.</div></div></div>
+<div class="prop"><div class="c">2</div><div><h4>Count the RM1,000 across all apps</h4><p>Once the data is shared, the affordability trigger should apply to a person's combined BNPL limits, not to each app on its own.</p><div class="measure">Measure: borrowers with combined limits above RM1,000 who have passed an affordability check.</div></div></div>
+<div class="prop"><div class="c">3</div><div><h4>Show the yearly rate at checkout</h4><p>Every plan longer than three months shows its total cost in ringgit and its yearly rate on the balance owed, next to the 18% credit card ceiling for comparison.</p><div class="measure">Measure: SKP mystery-shopping results, published every year.</div></div></div>
+<div class="prop"><div class="c">4</div><div><h4>A quarterly BNPL dashboard</h4><p>Transactions, balances, overdue amounts and accounts in arrears, by age band and income band, from SKP.</p><div class="measure">Measure: published within 60 days of each quarter end.</div></div></div>
+<div class="prop"><div class="c">5</div><div><h4>A slower start for first-time borrowers</h4><p>For anyone whose first credit is BNPL: lower limits and no plans longer than six months for the first 12 months.</p><div class="measure">Measure: overdue rate of first-year borrowers against everyone else.</div></div></div>
+<div class="prop"><div class="c">6</div><div><h4>Late charges explained</h4><p>Each provider publishes how its late charge reflects the actual cost of recovery, as the Conduct Standards require.</p><div class="measure">Measure: SKP review of every licensed provider's late-charge method by mid-2027.</div></div></div>
+
+<div class="box call">
+  <div class="label">My call to SKP and the Finance Ministry</div>
+  <ul>
+    <li><b>By 31 March 2027:</b> say in writing whether reporting to a credit agency is compulsory for BNPL providers, and from when.</li>
+    <li><b>By 30 June 2027:</b> publish the first quarterly BNPL dashboard, by age and income.</li>
+    <li><b>By 31 December 2027:</b> have shared reporting live for every licensed provider, and decide on yearly-rate disclosure and on a rate ceiling.</li>
+  </ul>
+</div>
+
+<table class="asks">
+<tr><th>Who</th><th>What I am asking</th></tr>
+<tr><td>BNPL providers</td><td>Report to a credit agency now, before you are told to. Show the yearly rate on every plan longer than three months.</td></tr>
+<tr><td>Platforms and merchants</td><td>Keep BNPL out of the default slot. Drop "0%" banners that hide what the longer plans cost.</td></tr>
+<tr><td>Banks</td><td>Once BNPL repayments are reported, count a clean record in a young borrower's favour.</td></tr>
+<tr><td>Employers</td><td>Cover pay-later debt in onboarding for young hires. A short session costs little.</td></tr>
+<tr><td>Parents</td><td>Ask your children what they owe across all their apps, not on one.</td></tr>
+<tr><td>Young users</td><td>Keep to one app. Do not use a plan longer than three months for daily spending.</td></tr>
+</table>
+
+<div class="box self">
+  <div class="label">Check yourself</div>
+  <ol>
+    <li>Do I know, in ringgit, what I owe across every pay-later app today?</li>
+    <li>Have I ever used one pay-later plan to pay off another?</li>
+    <li>Do I know the yearly rate on any plan longer than three months?</li>
+    <li>Would I still buy this if I had to pay the full price this month?</li>
+    <li>If my income stopped for a month, which payment would I miss first?</li>
+  </ol>
+</div>
+
+<div class="box mytake">
+  <div class="label">My take</div>
+  <p>BNPL gave millions of Malaysians their first credit line, and for many it is still the only one. That deserves respect, and the new rules are a real step forward.</p>
+  <p>Licensing a lender does not mean anyone can see the borrower's whole position. Today each app knows its own slice, and no one is required to add the slices up. A debt that nobody sees in full cannot be managed properly, by the lender, the regulator or the borrower.</p>
+  <p>Write it down in one place. Show the real price. Publish the numbers every quarter. None of that needs a ban.</p>
+</div>
+
+<div class="box over">
+  <div class="label">Over to you</div>
+  <p>Do you know someone with more than one pay-later app? If you asked them today, would they know their total?</p>
+</div>
+
+<details>
+  <summary>Sources and credits</summary>
+  <p class="credits">The analysis, calculations and views here are mine. Credit to the MPs and senators whose questions produced most of the 2026 figures, and to the reporters at The Star, Malay Mail, Bernama, RTM and Business Today who published the answers.</p>
+  <h5>Malaysian figures</h5>
+  <ul>
+    <li><a href="https://www.thestar.com.my/news/nation/2026/10/20/buy-now-pay-later-transactions-surge-over-20-in-first-half-of-2026-parliament-heard">The Star, 20 Oct 2026: BNPL transactions surge in 1H 2026 (Prime Minister's parliamentary reply)</a></li>
+    <li><a href="https://www.thestar.com.my/news/nation/2026/10/15/youths-rack-up-rm54bil-in-bnpl-transactions">The Star, 15 Oct 2026: Youths rack up RM5.4bil in BNPL transactions</a></li>
+    <li><a href="https://www.malaymail.com/news/malaysia/2026/03/31/bnm-says-new-consumer-credit-commission-will-oversee-bnpl-sector-amid-rising-debt-and-rapid-expansion/214493">Malay Mail, 31 Mar 2026: Bank Negara Financial Stability Review 2H 2025 on BNPL</a></li>
+    <li><a href="https://www.bernama.com/lite/news.php?id=2405593">Bernama, 24 Mar 2025: Risks from BNPL debt contained (FSR 2H 2024)</a></li>
+    <li><a href="https://www.thestar.com.my/news/nation/2025/08/04/buy-now-pay-later-schemes-see-sharp-increase-in-usage-in-2025">The Star, 4 Aug 2025: BNPL usage in 1H 2025 (Finance Minister II in the Dewan Rakyat)</a></li>
+    <li><a href="https://www.bernama.com/lite/news.php?id=2454063">Bernama, 7 Aug 2025: Over 160,000 BNPL users have RM121.8 million overdue</a></li>
+    <li><a href="https://www.bernama.com/tv/news.php?id=2529693">Bernama, 2 Mar 2026: BNPL overdue RM160.2 million at end-2025 (Finance Ministry)</a></li>
+    <li><a href="https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/pengguna-bnpl-cecah-8-juta-skp-perketat-kawal-selia-lindungi-pengguna/">RTM, 16 Jul 2026: BNPL users reach 8 million; SKP studying a rate cap</a></li>
+    <li><a href="https://theedgemalaysia.com/node/820469">The Edge Malaysia, 5 Oct 2026: Financial Stability Review to be published once a year</a></li>
+    <li><a href="https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/lebih-70-responden-spaylater-anggap-bnpl-satu-satunya-pilihan-kredit-yang-ada.html">RinggitPlus, 27 Nov 2026: SPayLater and AKPK survey of 18,100 users</a></li>
+    <li><a href="https://www.thestar.com.my/news/nation/2026/12/02/bankruptcy-trend-rises-among-youths-struggling-with-loans-says-insolvency-dept">The Star, 2 Dec 2026: Bankruptcy trend among youths (Insolvency Department)</a></li>
+    <li><a href="https://www.nst.com.my/amp/business/economy/2026/03/1407128/household-debt-growth-stable-underpinned-strong-labour-market-%E2%80%93">New Straits Times, 31 Mar 2026: Household debt growth stable (Bank Negara)</a></li>
+  </ul>
+  <h5>Rules and licensing</h5>
+  <ul>
+    <li><a href="https://www.malaymail.com/news/malaysia/2026/06/12/same-players-new-rules-heres-how-consumer-credit-commission-regulations-safeguard-bnpl-users/223138">Malay Mail, 12 Jun 2026: How SKP's Conduct Standards cover BNPL users</a></li>
+    <li><a href="https://hhq.com.my/posts/how-to-conduct-a-bnpl-business-in-malaysia-under-the-cca-2025-top-10-key-takeaways/">Halim Hong &amp; Quek, 14 Jul 2026: BNPL under the CCA 2025, top 10 takeaways</a></li>
+    <li><a href="https://www.businesstoday.com.my/2026/12/07/bnpl-providers-must-assess-borrowers-creditworthiness-before-approving-loans/">Business Today, 7 Dec 2026: Deputy Finance Minister on creditworthiness checks and 302 applications</a></li>
+    <li><a href="https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/penyedia-bnpl-wajib-semak-ccris-sebelum-lulus-kemudahan-kredit/">RTM, 7 Dec 2026: BNPL providers and CCRIS checks</a></li>
+    <li><a href="https://www.bernama.com/en/general/news.php?id=2507376">Bernama, 30 Dec 2025: FOMCA on BNPL credit reporting</a></li>
+    <li><a href="https://soyacincau.com/2026/12/08/shopee-spaylater-malaysia-first-licensed-bnpl-provider/">SoyaCincau, 8 Dec 2026: SPayLater first licensed BNPL provider; TNG Digital licensed</a></li>
+    <li><a href="https://mof.gov.my/portal/ms/berita/siaran-media/penguatkuasaan-akta-kredit-pengguna-2025-dan-penubuhan-suruhanjaya-kredit-pengguna">Finance Ministry: Consumer Credit Act 2025 in force and SKP established</a></li>
+  </ul>
+  <h5>Prices and comparisons</h5>
+  <ul>
+    <li><a href="https://help.shopee.com.my/portal/4/article/169159-[SPayLater]-What-fees-are-charged-when-I-use-SPayLater">Shopee Malaysia: SPayLater fees</a></li>
+    <li><a href="https://help.shopee.com.my/portal/4/article/78605-[SPayLater]-What-are-SPayLater-late-charges">Shopee Malaysia: SPayLater late charges</a></li>
+    <li><a href="https://www.bnm.gov.my/-/guidelines-on-credit-card-operations">Bank Negara: guidelines on credit card charges</a></li>
+    <li><a href="https://www.thevibes.com/articles/news/115088/licensed-moneylenders-charging-excessive-interest-face-fines-and-jail-warns-ministry">The Vibes: KPKT on moneylender interest limits</a></li>
+    <li><a href="https://ringgitplus.com/en/personal-loan/licensed-moneylender/">RinggitPlus: licensed moneylender rates and effective interest</a></li>
+  </ul>
+  <h5>Sea Limited and Monee</h5>
+  <ul>
+    <li><a href="https://finviz.com/news/419799/sea-limited-reports-third-quarter-2026-results">Sea Limited: third quarter 2026 results (Business Wire)</a></li>
+    <li><a href="https://singjupost.com/?p=65178">Sea Limited Q3 2026 results call transcript</a></li>
+  </ul>
+  <h5>Research and other countries</h5>
+  <ul>
+    <li><a href="https://files.consumerfinance.gov/f/documents/cfpb_BNPL_Report_2025_01.pdf">CFPB, Jan 2025: Consumer Use of Buy Now, Pay Later and Other Unsecured Debt</a></li>
+    <li><a href="https://doi.org/10.1287/mnsc.2022.03266">deHaan, Kim, Lourie and Zhu (2024), Buy Now Pay (Pain?) Later, Management Science</a></li>
+    <li><a href="https://www.nber.org/papers/w30508">Di Maggio, Katz and Williams (2022), NBER Working Paper 30508</a></li>
+    <li><a href="https://www.nber.org/papers/w33178">Bian, Cong and Ji (2024), The Rise of E-Wallet Super-Apps and Buy-Now-Pay-Later, NBER Working Paper 33178</a></li>
+    <li><a href="https://www.mas.gov.sg/news/parliamentary-replies/2025/oral-reply-to-parliamentary-question-on-the-rising-use-of-buy-now-pay-later-schemes">MAS: reply on BNPL in Singapore and the BNPL Code of Conduct</a></li>
+    <li><a href="https://keuangan.kontan.co.id/news/ojk-terbitkan-padk-tentang-bnpl-multifinance-atur-batas-usia-dan-pendapatan-debitur">Kontan, 6 Jun 2026: OJK rules on BNPL age and income</a></li>
+    <li><a href="https://financialrights.org.au/factsheet/buy-now-pay-later/">Financial Rights Legal Centre: Australia's BNPL rules from 10 June 2025</a></li>
+    <li><a href="https://www.fca.org.uk/news/press-releases/new-protections-confirmed-buy-now-pay-later-borrowers">FCA: New protections confirmed for BNPL borrowers</a></li>
+  </ul>
+</details>
+
+<div class="bio">
+  <div class="avatar">AT</div>
+  <p><b>Azman Taufik</b> writes about MSME financing, AI automation for small businesses, and policy and long-term strategy for Malaysia.</p>
+</div>
+
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+
+<footer>
+  <p>The views in this article are my own. They do not represent the views of my employer or any organisation I am, or have been, associated with. This article is not affiliated with, endorsed by or written on behalf of any institution mentioned. All figures come from publicly available sources listed above, and any errors are mine. Nothing here is financial, investment or legal advice.</p>
+  <p>Research and drafting were assisted by AI tools. All facts were checked against the sources listed.</p>
+  <p>© 2026 Azman Taufik · Field Notes</p>
+</footer>
+</article>
+
+<!-- ============================ BAHASA MALAYSIA ============================ -->
+<article class="bm" lang="ms">
+
+<div class="kicker">Field Notes · Kredit pengguna</div>
+<h1>Bayar Kemudian: Siapa yang Nampak Bil Penuhnya?</h1>
+<p class="standfirst">Rakyat Malaysia berbelanja RM14.7 bilion melalui BNPL pada separuh pertama 2026, dan lesen BNPL pertama dikeluarkan bulan ini. Saya meneliti jawapan di Parlimen, peraturan baharu, halaman caj penyedia dan keputusan kewangan syarikat induknya. Peraturan tingkah lakunya kukuh. Yang belum ada ialah kewajipan untuk mana-mana pemberi pinjaman melihat keseluruhan hutang seseorang peminjam.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · 12 Disember 2026 · 12 minit bacaan</span><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+<p class="credit">Disusun daripada jawapan Kementerian Kewangan di Parlimen, kajian Bank Negara, peraturan SKP seperti yang dilaporkan, halaman caj Shopee dan keputusan Sea Limited. Kiraan saya sendiri ditandakan. Senarai penuh di hujung artikel.</p>
+
+<div class="tiles">
+  <div class="tile accent"><b>RM14.7b</b><span>belian BNPL, Jan hingga Jun 2026 (173.9 juta transaksi)</span></div>
+  <div class="tile"><b>9.2 juta</b><span>akaun BNPL aktif, 30 Jun 2026</span></div>
+  <div class="tile accent"><b>RM6.6b</b><span>hutang BNPL, naik 74% setahun (kiraan saya)</span></div>
+  <div class="tile red"><b>RM220.4j</b><span>tertunggak, naik 81% setahun (kiraan saya)</span></div>
+</div>
+
+<div class="box method">
+  <div class="label">Bagaimana saya menyemak</div>
+  <ul>
+    <li>Angka Malaysia diambil daripada jawapan Kementerian Kewangan di Parlimen dan Kajian Kestabilan Kewangan Bank Negara, seperti yang dilaporkan The Star, Malay Mail, Bernama dan RTM.</li>
+    <li>Peraturan diambil daripada Standard Pelakuan SKP seperti yang diringkaskan Malay Mail dan firma guaman Halim Hong &amp; Quek, serta jawapan Timbalan Menteri Kewangan di Dewan Negara bulan ini. Saya belum membaca dokumen penuh SKP, dan saya menyatakannya apabila perkara itu penting.</li>
+    <li>Caj diambil daripada halaman bantuan SPayLater Shopee Malaysia pada 12 Disember 2026. Kiraan saya sendiri ditandakan sebagai kiraan saya.</li>
+  </ul>
+</div>
+
+<div class="box key">
+  <div class="label">Ringkasan pantas</div>
+  <ul>
+    <li>Hutang BNPL rakyat Malaysia mencecah <b>RM6.6 bilion</b> pada akhir Jun 2026, berbanding RM2.8 bilion 18 bulan sebelumnya. Jumlah tertunggak naik <b>81% dalam setahun</b> kepada RM220.4 juta, sedangkan nisbah tertunggak kekal sekitar 3.3%.</li>
+    <li>Mereka yang berumur 30 tahun ke bawah memegang kira-kira <b>36% hutang BNPL tetapi 44% daripada wang yang tertunggak</b> (kiraan saya daripada angka Kementerian Kewangan).</li>
+    <li>Lesen pertama dikeluarkan bulan ini: SPayLater pada 4 Disember dan TNG Digital pada 7 Disember. Penilaian kemampuan penuh hanya diwajibkan apabila had kredit <b>melebihi RM1,000</b>, dan Timbalan Menteri Kewangan dilaporkan berkata penyedia <b>tidak diwajibkan secara khusus</b> menyemak CCRIS atau agensi pelaporan kredit.</li>
+    <li>Pelan pendek percuma kepada pembeli. Pelan panjang tidak. Pelan SPayLater 12 bulan dikenakan <b>yuran 18% atas harga penuh</b>, sama dengan had undang-undang bagi pinjaman tanpa cagaran daripada pemberi pinjam wang berlesen. Dikira atas baki yang masih terhutang, kosnya kira-kira <b>32% setahun</b> (kiraan saya).</li>
+    <li>Hujah supaya tidak panik memang ada asasnya: kadar tertunggak rendah, dan AKPK tidak menemui kes muflis yang berpunca terutamanya daripada BNPL. Jadi saya meminta <b>satu rekod kredit bersama, kadar tahunan yang jelas dan data setiap suku tahun</b>, bukan larangan.</li>
+  </ul>
+</div>
+
+<p class="lead">Jika seorang anak muda berumur 24 tahun ada had RM1,000 pada setiap satu daripada empat aplikasi bayar kemudian, pemberi pinjaman mana yang menyemak sama ada dia mampu membayar keempat-empatnya serentak?</p>
+<p>Di bawah peraturan yang kini terpakai kepada penyedia BNPL di Malaysia, tiada satu pun daripada empat aplikasi itu perlu membuat penilaian kemampuan penuh, kerana kewajipan itu hanya bermula apabila had melebihi RM1,000. Tiada satu pun juga diwajibkan secara khusus untuk menyemak rekodnya dalam CCRIS atau di agensi pelaporan kredit. Setiap aplikasi hanya melihat bahagian hutangnya sendiri.</p>
+<p>Perkara ini penting kerana BNPL bukan lagi pasaran kecil. Antara Januari dan Jun 2026, rakyat Malaysia membuat 173.9 juta belian BNPL bernilai RM14.7 bilion, dan 9.2 juta akaun aktif pada akhir Jun. Pendirian saya saya nyatakan awal-awal: BNPL banyak membantu orang, dan menyingkirkan mereka akan menolak sebahagiannya kepada pemberi pinjaman yang lebih buruk. Yang perlu dibaiki ialah tiada sesiapa yang melihat bil penuhnya.</p>
+
+<div class="box principle">
+  <div class="label">Satu prinsip sebelum angka</div>
+  <p>Ayat terpanjang dalam al-Quran, al-Baqarah 2:282, adalah tentang hutang. Ia menyuruh orang beriman menulis hutang yang bertempoh, dan memanggil saksi, kerana cara itu lebih adil dan kurang menimbulkan keraguan tentang jumlah yang terhutang.</p>
+  <p>Dunia perbankan ada versinya sendiri: pemberi pinjaman patut tahu berapa hutang sedia ada seseorang sebelum memberi pinjaman baharu. Itulah peranan CCRIS bagi kredit bank. BNPL pula tumbuh di luar rekod itu. Selebihnya artikel ini bertanya apa kosnya, dan siapa yang menanggungnya.</p>
+</div>
+
+<h2><span class="num">01</span>Apa kata angka</h2>
+<p class="lead">Hutang BNPL bertambah lebih pantas daripada perbelanjaan BNPL.</p>
+<p>Nilai belian BNPL meningkat daripada RM7.1 bilion pada separuh kedua 2024 kepada RM14.7 bilion pada separuh pertama 2026, iaitu lebih dua kali ganda dalam 18 bulan. Dalam tempoh yang sama, jumlah yang terhutang meningkat daripada RM2.8 bilion kepada RM6.6 bilion, atau 2.4 kali ganda.</p>
+<p>Purata setiap belian kira-kira RM85 (kiraan saya: RM14.7 bilion dibahagi 173.9 juta transaksi). RTM, memetik Kementerian Kewangan, menyebut purata di bawah RM100. Ini perbelanjaan harian yang dipecah-pecahkan, berkali-kali sebulan.</p>
+
+<div class="exhibit"><div class="ex-label">Rajah 1</div><div class="ex-title">Hutang BNPL rakyat Malaysia naik 2.4 kali ganda dalam 18 bulan</div><div class="bars">
+<div class="bar-row"><div class="bl">Disember 2024</div><div class="bar-line"><div class="bar" style="width:33%"></div><div class="bar-val">RM2.8b</div></div></div>
+<div class="bar-row"><div class="bl">Jun 2025</div><div class="bar-line"><div class="bar" style="width:45%"></div><div class="bar-val">RM3.8b</div></div></div>
+<div class="bar-row"><div class="bl">Disember 2025</div><div class="bar-line"><div class="bar" style="width:58%"></div><div class="bar-val">RM4.9b</div></div></div>
+<div class="bar-row"><div class="bl">Jun 2026</div><div class="bar-line"><div class="bar accent" style="width:78%"></div><div class="bar-val accent">RM6.6b</div></div></div>
+</div><div class="src">Baki BNPL tertunggak pada setiap tarikh. Sumber: Kajian Kestabilan Kewangan Bank Negara bagi separuh kedua 2024 dan 2025 (melalui Bernama dan Malay Mail); jawapan Kementerian Kewangan di Parlimen (The Star, 4 Ogos 2025 dan 20 Oktober 2026).</div></div>
+
+<p>Pegawai kerajaan lazimnya memetik nisbah tertunggak, dan itu wajar. Nisbahnya 3.2% pada Jun 2025 dan 3.3% pada Jun 2026. Namun jumlah ringgit di sebalik nisbah itu bercerita lain, kerana asas yang menjadi penyebutnya terus membesar.</p>
+
+<div class="exhibit"><div class="ex-label">Rajah 2</div><div class="ex-title">Wang tertunggak naik 81% dalam setahun, nisbahnya kekal sekitar 3.3%</div><div class="bars">
+<div class="bar-row"><div class="bl">Jun 2025<small>3.2% daripada baki</small></div><div class="bar-line"><div class="bar" style="width:43%"></div><div class="bar-val">RM121.8j</div></div></div>
+<div class="bar-row"><div class="bl">Disember 2025<small>3.3% daripada baki</small></div><div class="bar-line"><div class="bar" style="width:57%"></div><div class="bar-val">RM160.2j</div></div></div>
+<div class="bar-row"><div class="bl">Jun 2026<small>3.3% daripada baki</small></div><div class="bar-line"><div class="bar red" style="width:78%"></div><div class="bar-val red">RM220.4j</div></div></div>
+</div><div class="src">Jumlah BNPL tertunggak. Sumber: jawapan Kementerian Kewangan di Parlimen, dilaporkan Bernama (7 Ogos 2025 dan 2 Mac 2026) dan The Star (20 Oktober 2026). Kajian Bank Negara sendiri menyebut 3.2% bagi Disember 2025. Angka 81% ialah kiraan saya.</div></div>
+
+<div class="box watch">
+  <div class="label">Awas: data semakin nipis</div>
+  <p>Bank Negara memaklumkan pada Oktober bahawa Kajian Kestabilan Kewangan kini diterbitkan setahun sekali, dan tiada edisi bagi separuh pertama 2026. Angka 2026 dalam artikel ini diperoleh daripada jawapan kepada soalan Ahli Parlimen. Bilangan akaun tertunggak terakhir yang saya temui ialah 168,967 pada Jun 2025. Bagi hutang yang berkembang sepantas ini, gambaran awam kini bergantung pada soalan yang kebetulan ditanya di Parlimen.</p>
+</div>
+
+<h2><span class="num">02</span>Siapa yang meminjam</h2>
+<p class="lead">Golongan muda menanggung bahagian wang tertunggak yang lebih besar berbanding bahagian hutang mereka.</p>
+<p>Pada separuh pertama 2026, mereka yang berumur 30 tahun ke bawah membuat 65.9 juta transaksi BNPL, atau 37.9% daripada jumlah, bernilai RM5.4 bilion. Hutang mereka RM2.4 bilion, dan RM96.8 juta daripadanya belum dibayar.</p>
+<p>Berbanding jumlah keseluruhan negara, itu bersamaan kira-kira 36% daripada semua hutang BNPL dan 44% daripada semua wang BNPL yang tertunggak. Nisbah tertunggak mereka sekitar 4.0%, berbanding kira-kira 2.9% bagi golongan lain. Kedua-duanya kiraan saya daripada angka Kementerian Kewangan.</p>
+
+<div class="exhibit"><div class="ex-label">Rajah 3</div><div class="ex-title">Golongan bawah 30 tahun memegang 36% hutang BNPL dan 44% bahagian yang tertunggak</div><div class="bars">
+<div class="bar-row"><div class="bl">Bahagian transaksi</div><div class="bar-line"><div class="bar" style="width:60.6%"></div><div class="bar-val">37.9%</div></div></div>
+<div class="bar-row"><div class="bl">Bahagian nilai belian</div><div class="bar-line"><div class="bar" style="width:58.7%"></div><div class="bar-val">36.7%</div></div></div>
+<div class="bar-row"><div class="bl">Bahagian hutang<small>kiraan saya</small></div><div class="bar-line"><div class="bar" style="width:58.2%"></div><div class="bar-val">36.4%</div></div></div>
+<div class="bar-row"><div class="bl">Bahagian wang tertunggak<small>kiraan saya</small></div><div class="bar-line"><div class="bar red" style="width:70.2%"></div><div class="bar-val red">43.9%</div></div></div>
+</div><div class="src">Berumur 30 tahun ke bawah, separuh pertama 2026. Sumber: jawapan bertulis Kementerian Kewangan di Parlimen, dilaporkan The Star (15 Oktober 2026); jumlah nasional daripada The Star (20 Oktober 2026). Bahagian hutang dan tertunggak ialah kiraan saya (RM2.4b daripada RM6.6b; RM96.8j daripada RM220.4j).</div></div>
+
+<p>Tinjauan pengguna yang terbaik setakat ini datang daripada penyedia sendiri. SPayLater dan AKPK meninjau 18,100 pengguna SPayLater pada Jun dan Julai 2026. Lebih 70% berkata BNPL ialah satu-satunya pilihan kredit mereka, naik 15 mata berbanding 2025. Seramai 79.3% berpendapatan RM5,000 sebulan atau kurang, dan 18% berpendapatan RM2,000 atau kurang. Seramai 74% menganggap kredit sebagai keperluan harian. Tinjauan ini hanya meliputi pengguna SPayLater, jadi anggaplah ia petunjuk yang kuat, bukan bancian nasional.</p>
+<p>Gabungkan dapatan itu. Bagi kebanyakan pengguna ini, BNPL ialah satu-satunya pinjaman yang sanggup diberikan kepada mereka, dan kredit sudah menjadi sebahagian daripada kehidupan seharian.</p>
+<p>Dua fakta lagi meletakkan perkara ini pada skala yang betul. AKPK berkata, seperti dilaporkan RinggitPlus, bahawa ia tidak menemui sebarang kes muflis yang berpunca terutamanya daripada BNPL. Jabatan Insolvensi pula melaporkan 466 orang berumur 30 tahun ke bawah diisytiharkan muflis tahun ini setakat awal Disember. Berdasarkan bukti setakat ini, BNPL bukan punca anak muda Malaysia muflis. Pada pandangan saya, risikonya datang lebih awal, pada bulan apabila beberapa pelan jatuh tempoh serentak dan wang tidak mencukupi.</p>
+
+<h2><span class="num">03</span>Ikut aliran wang</h2>
+<p class="lead">Pelan pendek percuma. Keuntungannya terletak pada pelan panjang, caj lewat dan buku pinjaman.</p>
+<p>Ambil SPayLater, penyedia pertama yang dilesenkan. Bayar bulan depan tidak dikenakan caj. Pelan tiga bulan percuma di pasaran Shopee sendiri. Pelan lain dikenakan yuran pemprosesan 1.5% sebulan atas harga penuh: 9% bagi enam bulan, 18% bagi dua belas bulan, 36% bagi dua puluh empat bulan. Bil lewat dikenakan RM10, atau jumlah bil itu sendiri jika lebih kecil.</p>
+<p>Yuran yang dikira atas harga penuh tidak berkurang apabila hutang dibayar sedikit demi sedikit. Oleh itu, kos tahunan atas wang yang sebenarnya masih terhutang jauh lebih tinggi daripada yang digambarkan angka bulanan.</p>
+
+<div class="exhibit"><div class="ex-label">Rajah 4</div><div class="ex-title">Melebihi tiga bulan, pelan SPayLater menelan kos kira-kira 30% setahun atas baki terhutang</div><div class="bars">
+<div class="bar-row"><div class="bl">Bayar bulan depan</div><div class="bar-line"><div class="bar green" style="width:0.5%"></div><div class="bar-val green">0%</div></div></div>
+<div class="bar-row"><div class="bl">3 bulan, pasaran Shopee</div><div class="bar-line"><div class="bar green" style="width:0.5%"></div><div class="bar-val green">0%</div></div></div>
+<div class="bar-row"><div class="bl">3 bulan, tempat lain<small>yuran 4.5%</small></div><div class="bar-line"><div class="bar" style="width:59%"></div><div class="bar-val">26.8%</div></div></div>
+<div class="bar-row"><div class="bl">6 bulan<small>yuran 9%</small></div><div class="bar-line"><div class="bar" style="width:66%"></div><div class="bar-val">30.2%</div></div></div>
+<div class="bar-row"><div class="bl">12 bulan<small>yuran 18%</small></div><div class="bar-line"><div class="bar red" style="width:70%"></div><div class="bar-val red">31.7%</div></div></div>
+<div class="bar-row"><div class="bl">24 bulan<small>yuran 36%</small></div><div class="bar-line"><div class="bar" style="width:69%"></div><div class="bar-val">31.5%</div></div></div>
+<div class="bar-row"><div class="bl">Perbandingan: had kad kredit<small>ditetapkan Bank Negara, dikenakan atas baki</small></div><div class="bar-line"><div class="bar accent" style="width:40%"></div><div class="bar-val accent">18%</div></div></div>
+</div><div class="src">Kadar tahunan atas baki yang masih terhutang: kiraan saya daripada yuran SPayLater yang disiarkan Shopee Malaysia, dengan andaian bayaran bulanan yang sama (kadar bulanan × 12, asas yang digunakan RinggitPlus bagi pinjaman pemberi pinjam wang). Had kad kredit: Bank Negara, 1.5% sebulan atau 18% setahun.</div></div>
+
+<p>Dua perbandingan membantu. Bank Negara mengehadkan caj kewangan kad kredit pada 18% setahun, dikenakan atas baki. Di bawah Akta Pemberi Pinjam Wang, pinjaman tanpa cagaran daripada pemberi pinjam wang berlesen dihadkan pada 18% setahun, atau 1.5% sebulan. Pelan SPayLater 12 bulan mengenakan 18% daripada harga, jumlah yang sama dengan had pemberi pinjam wang itu. RinggitPlus mengira had pemberi pinjam wang itu bersamaan 31.72% setahun atas baki. Kiraan saya bagi pelan SPayLater memberikan angka yang sama.</p>
+<p>Laporan The Star pada Ogos 2025 tentang jawapan Kementerian Kewangan di Parlimen menyifatkan kadar lazim 1.5% sebulan sebagai 18% setahun. Atas wang yang sebenarnya masih terhutang, kadarnya hampir 30%.</p>
+<p>Tiada peraturan yang saya temui dilanggar di sini. BNPL tidak tertakluk kepada Akta Pemberi Pinjam Wang, dan SKP belum menetapkan had kadar. RTM melaporkan pada Julai bahawa SKP sedang mengkaji sama ada perlu menetapkannya. Standard Pelakuan memang melarang faedah atau keuntungan dikira secara kadar rata atau Peraturan 78. Bagi saya, yuran 1.5% sebulan atas harga asal, yang tidak mengecil apabila hutang dibayar, kelihatan seperti kadar rata. Saya tidak dapat mengesahkan sama ada SKP menganggap "yuran pemprosesan" sedemikian.</p>
+
+<h3>Syarikat induknya</h3>
+<p>SPayLater dikendalikan oleh Monee Capital Malaysia, sebahagian daripada Monee, cabang fintech Sea Limited. Pada suku ketiga 2026, pinjaman Monee di semua pasarannya mencecah US$12.6 bilion, naik 60% dalam setahun. Hasilnya meningkat 64% kepada US$1.6 bilion. Pinjaman yang lewat melebihi 90 hari ialah 1.3% daripada buku, berbanding 1.1% setahun sebelumnya. Peruntukan kerugian kredit Sea meningkat 82% kepada US$681.5 juta.</p>
+<p>Dalam panggilan keputusan kewangan, pihak pengurusan berkata Monee mungkin disenaraikan secara berasingan dalam tempoh satu hingga tiga tahun. Sea tidak mengasingkan angka ini mengikut negara, jadi tiada satu pun daripadanya angka Malaysia. Yang ditunjukkannya ialah insentif. Pelabur menilai Monee berdasarkan kepantasan pinjamannya berkembang. Pelan percuma menarik pengguna masuk, dan perniagaan itu berkembang apabila pengguna meminjam lebih lama dan lebih kerap.</p>
+<p>Insentif ini selari dengan kajian. Satu pasukan Harvard (Di Maggio, Katz dan Williams, 2022) mendapati akses kepada BNPL menaikkan jumlah perbelanjaan, bukan sekadar mengubah masa berbelanja. Satu pasukan dari Stanford, Universiti Pengurusan Singapura dan UC Irvine (deHaan dan rakan, 2024), menggunakan data bank 10.6 juta rakyat Amerika, mendapati pengguna baharu BNPL dengan cepat menanggung lebih banyak caj overdraf serta faedah dan yuran kad kredit berbanding bukan pengguna yang setara. Kedua-dua kajian ini dari Amerika. Malaysia belum ada kajian setara yang diterbitkan.</p>
+
+<h2><span class="num">04</span>Titik buta</h2>
+<p class="lead">Setiap pemberi pinjaman melihat bukunya sendiri. Tiada yang diwajibkan melihat jumlah keseluruhan.</p>
+<p>Peraturan SKP mewajibkan setiap penyedia BNPL menilai kelayakan kredit semasa pelanggan mendaftar, sekurang-kurangnya berdasarkan rekod pembayaran dan status insolvensi. Penilaian kemampuan penuh, yang melihat nisbah khidmat hutang dan baki pendapatan setiap bulan, hanya diwajibkan apabila had melebihi RM1,000.</p>
+<p>Tentang semakan rekod pemberi pinjaman lain, kedudukan rasmi masih longgar. Pada 7 Disember, Business Today melaporkan Timbalan Menteri Kewangan Liew Chin Tong memberitahu Dewan Negara bahawa penyedia tidak diwajibkan secara khusus menyemak CCRIS atau agensi pelaporan kredit, walaupun mereka boleh berbuat demikian. Laporan RTM tentang jawapan yang sama pula menyebut penyedia perlu membuat semakan itu. Kedua-dua laporan berbeza, dan SKP belum menjelaskannya.</p>
+<p>Pelaporan ke arah sebaliknya, iaitu daripada penyedia BNPL ke rekod bersama, juga belum jelas. Abu Hassan Alshari Yahaya, kini Pengerusi Eksekutif SKP, berkata pada Mac 2025 bahawa semua pengendali BNPL akan diwajibkan berkongsi maklumat kredit pengguna dengan agensi pelaporan. Ketua Pegawai Eksekutif FOMCA menyatakan perkara yang sama pada Disember 2025. Saya tidak menemui kewajipan itu dalam ringkasan Standard Pelakuan yang diterbitkan. Mungkin ia ada dalam dokumen penuhnya. Jika ada, SKP patut menyatakannya dengan jelas, berserta tarikh.</p>
+<p>Kementerian Kewangan sendiri pernah menggesa semakan kemampuan bagi pengguna yang memakai beberapa platform BNPL. Tanpa rekod bersama, penyedia tidak dapat membuat semakan itu dengan baik.</p>
+
+<div class="exhibit"><div class="ex-label">Rajah 5</div><div class="ex-title">Seorang peminjam, empat aplikasi, dan tiada sesiapa yang wajib mencampurkan jumlahnya</div>
+<div class="vis">
+  <div class="vis-col">
+    <div class="vis-h">Aplikasi BNPL</div>
+    <div class="vis-app"><b>Aplikasi A</b><span>Had RM1,000 · nampak bahagiannya sahaja</span></div>
+    <div class="vis-app"><b>Aplikasi B</b><span>Had RM1,000 · nampak bahagiannya sahaja</span></div>
+    <div class="vis-app"><b>Aplikasi C</b><span>Had RM1,000 · nampak bahagiannya sahaja</span></div>
+    <div class="vis-app"><b>Aplikasi D</b><span>Had RM1,000 · nampak bahagiannya sahaja</span></div>
+  </div>
+  <div class="vis-mid"><div class="vis-person">Seorang peminjam</div></div>
+  <div class="vis-col">
+    <div class="vis-h">Bank</div>
+    <div class="vis-bank"><b>Kad kredit</b><span>Dilaporkan ke CCRIS · bank lain boleh melihatnya</span></div>
+  </div>
+</div>
+<div class="vis-total"><b>Jumlah had BNPL: RM4,000.</b> Pada RM1,000 setiap satu, tiada aplikasi yang wajib membuat penilaian kemampuan penuh, dan tiada yang wajib mencampurkan keempat-empatnya.</div>
+<div class="src">Ilustrasi, bukan data. Berdasarkan ambang penilaian kemampuan RM1,000 SKP seperti dilaporkan Malay Mail dan Halim Hong &amp; Quek, serta jawapan Timbalan Menteri Kewangan di Dewan Negara (Business Today, 7 Disember 2026).</div></div>
+
+<p>Amerika Syarikat menunjukkan apa yang berlaku apabila penyedia BNPL tidak melapor. Dalam laporan Januari 2025 berdasarkan data enam penyedia, Biro Perlindungan Kewangan Pengguna (CFPB) mendapati 63% peminjam BNPL memegang beberapa pinjaman serentak sepanjang 2022, dan 33% meminjam daripada lebih satu syarikat BNPL. Penyedia secara umumnya tidak melaporkan pinjaman ini kepada biro kredit, jadi tiada sesiapa dapat melihat timbunan hutang itu.</p>
+<p>Minggu lalu, dalam tulisan saya tentang <a href="https://dewatagiri.github.io/field-notes/kewangan-terbuka-pmks/">kewangan terbuka</a>, saya berhujah bahawa data patut mengikut pelanggan. Bagi BNPL, langkah pertamanya lebih kecil. Baki dan bayaran tertunggak setiap penyedia berlesen patut sampai ke satu rekod kredit bersama.</p>
+
+<h2><span class="num">05</span>Apa yang dibuat jiran kita</h2>
+<p class="lead">Singapura membina biro kredit BNPL bersama, dan Indonesia mengehadkan bilangan pemberi pinjaman bagi seorang peminjam.</p>
+<div class="cards">
+  <div class="card g"><span class="tag g">Biro bersama</span><h4>Singapura</h4><p>Kod industri di bawah panduan MAS sejak November 2022. Pengguna mesti berumur 18 tahun ke atas. Tiada sesiapa diberi lebih S$2,000 tanpa semakan tambahan ke atas pendapatan dan biro kredit BNPL yang dikongsi firma bertauliah. Akaun digantung sebaik sahaja ada bayaran tertunggak.</p></div>
+  <div class="card g"><span class="tag g">Had tegas</span><h4>Indonesia</h4><p>Peraturan OJK berkuat kuasa 1 Julai 2026. Peminjam mesti berumur 18 tahun atau sudah berkahwin, dan berpendapatan sekurang-kurangnya Rp3 juta sebulan dengan bukti. Bayaran balik dihadkan 40% daripada pendapatan pada 2027 dan 2028, dan 30% mulai 2029. Tiada pembiayaan jika peminjam sudah dibiayai lebih tiga syarikat pembiayaan.</p></div>
+  <div class="card b"><span class="tag b">Undang-undang kredit</span><h4>Australia</h4><p>BNPL menjadi kredit terkawal pada 10 Jun 2025. Penyedia memerlukan lesen kredit dan mesti mematuhi peraturan pemberian pinjaman yang bertanggungjawab, dengan ujian lebih ringan bagi had A$2,000 ke bawah. Bantuan kesusahan diwajibkan.</p></div>
+  <div class="card b"><span class="tag b">Undang-undang kredit</span><h4>United Kingdom</h4><p>FCA mula mengawal selia BNPL pada 15 Julai 2026. Penyedia mesti menyemak kemampuan, memberi terma yang jelas dan membantu pelanggan yang kesusahan, dan peminjam boleh membawa aduan ke Ombudsman Kewangan.</p></div>
+  <div class="card a"><span class="tag a">Separuh jalan</span><h4>Malaysia</h4><p>Akta Kredit Pengguna berkuat kuasa sejak 1 Mac 2026, lesen mula dikeluarkan Disember. Peraturan tingkah laku yang kukuh dan semakan kemampuan melebihi RM1,000. Rekod bersama bagi hutang BNPL sudah dijanjikan tetapi belum disahkan.</p></div>
+</div>
+
+<h2><span class="num">06</span>Apa yang betul dalam peraturan baharu</h2>
+<p class="lead">Dari segi tingkah laku, SKP sudah menulis buku peraturan yang serius.</p>
+<div class="box lesson">
+  <div class="label">Yang menjadi</div>
+  <ul>
+    <li><b>Pelesenan yang bergigi.</b> Menjalankan perniagaan kredit tanpa lesen boleh membawa denda sehingga RM5 juta, penjara lima tahun, atau kedua-duanya. SKP menerima 302 permohonan lesen dan pendaftaran setakat 30 November, bagi semua aktiviti di bawah seliaannya.</li>
+    <li><b>Brek kepada hutang yang bergolek.</b> Akaun mesti digantung selepas dua bayaran berturut-turut terlepas, sehingga tunggakan dijelaskan.</li>
+    <li><b>Caj lewat yang lebih adil.</b> Ia hanya boleh menampung kos sebenar kutipan, tanpa amaun minimum tetap. Caj rata RM10 mungkin perlu diubah kerana peraturan ini.</li>
+    <li><b>Tiada dorongan senyap di kaunter bayaran.</b> Peniaga tidak boleh menjadikan BNPL kaedah bayaran lalai.</li>
+    <li><b>Tiada "percuma" yang tersembunyi.</b> Pelan tidak boleh dipasarkan sebagai percuma atau tanpa faedah tanpa syaratnya dipaparkan dengan jelas, dan pelanggan mesti mengesahkan terma sendiri, tanpa kotak yang sudah ditanda.</li>
+    <li><b>Bantuan ketika susah.</b> Penyedia mesti menimbang bantuan selepas kehilangan kerja, sakit kritikal, bencana atau kematian pencari nafkah, dan memutuskan dalam tempoh 30 hari.</li>
+    <li><b>Keselamatan.</b> Pengesahan pelbagai faktor dan "suis henti" yang membolehkan pelanggan membekukan akaun sendiri.</li>
+  </ul>
+</div>
+<p>Peraturan ini mengatur cara penyedia melayan seorang pelanggan. Yang tertinggal ialah apa yang tidak dapat dilihat oleh mana-mana penyedia secara sendirian: jumlah hutang pelanggan di semua penyedia, dan harga tahunan sebenar bagi pelan yang panjang.</p>
+
+<h2><span class="num">07</span>Hujah yang menentang pandangan saya</h2>
+<p class="lead">Bantahan yang paling kuat wajar dijawab secara terus.</p>
+<div class="box watch">
+  <div class="label">Bantahan paling kuat</div>
+  <ul>
+    <li><b>Risikonya kecil.</b> Hutang BNPL tertunggak ialah 3.3%, turun daripada kira-kira 6% pada Mac 2023, dan BNPL hanya 0.3% daripada hutang isi rumah. Bank Negara tidak melihat tekanan meluas dalam pinjaman isi rumah pada akhir 2025.</li>
+    <li><b>Ia tidak memuflisankan sesiapa.</b> AKPK tidak menemui kes muflis yang berpunca terutamanya daripada BNPL.</li>
+    <li><b>Ia satu-satunya pintu bagi ramai orang.</b> Lebih 70% pengguna SPayLater yang ditinjau tiada kredit lain. Peraturan yang lebih ketat boleh menolak sebahagian mereka kepada pemberi pinjaman haram.</li>
+    <li><b>Aplikasi super mendisiplinkan peminjam.</b> Kajian 2024 terhadap sebuah aplikasi super e-dompet yang besar (Bian, Cong dan Ji) mendapati pengguna berbelanja lebih, tetapi tidak menjadi lebih berhutang, dan bayaran lewat tidak meningkat. Penulisnya mengaitkan dapatan ini dengan kuasa aplikasi untuk mendisiplinkan pembayar lewat. Shopee menyatakan bil SPayLater yang lewat boleh menyebabkan akaun SPayLater dan akaun Shopee digantung.</li>
+    <li><b>Pelaporan juga ada kosnya.</b> Jika setiap tunggakan BNPL yang kecil dimasukkan ke rekod kredit, satu bil RM10 yang lewat boleh mengekori seorang anak muda hingga ke permohonan pinjaman kereta atau rumah bertahun-tahun kemudian.</li>
+  </ul>
+</div>
+<p>Saya menerima kebanyakan hujah ini. Sebab itulah saya meminta keterlihatan dan harga yang jujur, bukan larangan atau had kadar yang ketat sehingga menutup akses. Ujian saya mudah. Jika pelaporan bersama dilaksanakan dan bahagian wang tertunggak kekal mendatar, saya terlalu bimbang. Jika wang tertunggak terus bertambah sepantas buku pinjaman, dan golongan bawah 30 tahun kekal di belakang yang lain, susunan sekarang belum mencukupi.</p>
+
+<h2><span class="num">08</span>Soalan yang perlu dijawab</h2>
+<div class="q"><span class="who">Untuk SKP</span>Adakah setiap penyedia BNPL berlesen akan diwajibkan melaporkan baki dan bayaran tertunggak ke CCRIS atau agensi pelaporan kredit berdaftar, dan mulai tarikh bila?</div>
+<div class="q"><span class="who">Untuk SKP</span>Adakah ambang kemampuan RM1,000 dikira bagi setiap penyedia, atau bagi semua had BNPL yang dipegang seseorang?</div>
+<div class="q"><span class="who">Untuk SKP</span>Adakah yuran 1.5% sebulan atas harga asal dikira sebagai caj kadar rata di bawah Standard Pelakuan?</div>
+<div class="q"><span class="who">Untuk SKP dan Kementerian Kewangan</span>Bilakah kajian had kadar akan diterbitkan, dan adakah ia membandingkan pelan berdasarkan kadar tahunan atas baki terhutang?</div>
+<div class="q"><span class="who">Untuk Bank Negara dan Kementerian Kewangan</span>Memandangkan Kajian Kestabilan Kewangan kini tahunan, siapa yang akan menerbitkan data BNPL setiap suku tahun, mengikut umur dan pendapatan, termasuk bilangan akaun tertunggak?</div>
+<div class="q"><span class="who">Untuk penyedia BNPL</span>Berapa bahagian hasil anda datang daripada pelan melebihi tiga bulan, dan berapa pula daripada caj lewat?</div>
+<div class="q"><span class="who">Untuk platform dan peniaga</span>Berapa kerap BNPL dipaparkan sebagai pilihan pertama di kaunter bayaran, dan siapa yang memantaunya?</div>
+<div class="q"><span class="who">Untuk AKPK</span>Berapa ramai peserta program pengurusan hutang anda yang turut menanggung hutang BNPL, dan adakah bilangannya meningkat?</div>
+
+<h2><span class="num">09</span>Apa yang saya cadangkan</h2>
+<p class="lead">Ini cadangan saya sendiri. Setiap satu ada cara untuk mengukurnya.</p>
+<div class="prop"><div class="c">1</div><div><h4>Satu rekod BNPL bersama</h4><p>Setiap penyedia berlesen melaporkan baki dan bayaran tertunggak ke agensi pelaporan kredit berdaftar, dan menyemaknya sebelum memberi atau menaikkan had.</p><div class="measure">Ukuran: bahagian penyedia berlesen yang melapor; sasaran semua menjelang akhir 2027.</div></div></div>
+<div class="prop"><div class="c">2</div><div><h4>Kira RM1,000 merentasi semua aplikasi</h4><p>Apabila data sudah dikongsi, ambang kemampuan patut dikenakan pada jumlah had BNPL seseorang, bukan pada setiap aplikasi secara berasingan.</p><div class="measure">Ukuran: peminjam dengan jumlah had melebihi RM1,000 yang telah lulus penilaian kemampuan.</div></div></div>
+<div class="prop"><div class="c">3</div><div><h4>Paparkan kadar tahunan di kaunter bayaran</h4><p>Setiap pelan melebihi tiga bulan memaparkan jumlah kos dalam ringgit dan kadar tahunan atas baki terhutang, bersebelahan had kad kredit 18% sebagai perbandingan.</p><div class="measure">Ukuran: keputusan pembeli misteri SKP, diterbitkan setiap tahun.</div></div></div>
+<div class="prop"><div class="c">4</div><div><h4>Papan pemuka BNPL setiap suku tahun</h4><p>Transaksi, baki, jumlah tertunggak dan akaun tertunggak, mengikut kumpulan umur dan pendapatan, diterbitkan SKP.</p><div class="measure">Ukuran: diterbitkan dalam tempoh 60 hari selepas setiap suku tahun berakhir.</div></div></div>
+<div class="prop"><div class="c">5</div><div><h4>Permulaan yang lebih perlahan bagi peminjam baharu</h4><p>Bagi sesiapa yang kredit pertamanya BNPL: had lebih rendah dan tiada pelan melebihi enam bulan bagi 12 bulan pertama.</p><div class="measure">Ukuran: kadar tertunggak peminjam tahun pertama berbanding yang lain.</div></div></div>
+<div class="prop"><div class="c">6</div><div><h4>Caj lewat yang dijelaskan</h4><p>Setiap penyedia menerbitkan bagaimana caj lewatnya mencerminkan kos sebenar kutipan, seperti yang dikehendaki Standard Pelakuan.</p><div class="measure">Ukuran: semakan SKP ke atas kaedah caj lewat setiap penyedia berlesen menjelang pertengahan 2027.</div></div></div>
+
+<div class="box call">
+  <div class="label">Gesaan saya kepada SKP dan Kementerian Kewangan</div>
+  <ul>
+    <li><b>Menjelang 31 Mac 2027:</b> nyatakan secara bertulis sama ada pelaporan ke agensi kredit wajib bagi penyedia BNPL, dan mulai bila.</li>
+    <li><b>Menjelang 30 Jun 2027:</b> terbitkan papan pemuka BNPL suku tahunan yang pertama, mengikut umur dan pendapatan.</li>
+    <li><b>Menjelang 31 Disember 2027:</b> pastikan pelaporan bersama berjalan bagi setiap penyedia berlesen, dan putuskan soal pendedahan kadar tahunan serta had kadar.</li>
+  </ul>
+</div>
+
+<table class="asks">
+<tr><th>Siapa</th><th>Apa yang saya minta</th></tr>
+<tr><td>Penyedia BNPL</td><td>Laporkan ke agensi kredit sekarang, sebelum diarahkan. Paparkan kadar tahunan bagi setiap pelan melebihi tiga bulan.</td></tr>
+<tr><td>Platform dan peniaga</td><td>Jangan jadikan BNPL pilihan lalai. Buang sepanduk "0%" yang menyembunyikan kos pelan panjang.</td></tr>
+<tr><td>Bank</td><td>Apabila bayaran BNPL sudah dilaporkan, kira rekod yang bersih sebagai kelebihan bagi peminjam muda.</td></tr>
+<tr><td>Majikan</td><td>Masukkan topik hutang bayar kemudian dalam sesi orientasi pekerja muda. Sesi ringkas tidak mahal.</td></tr>
+<tr><td>Ibu bapa</td><td>Tanya anak-anak berapa hutang mereka di semua aplikasi, bukan di satu aplikasi sahaja.</td></tr>
+<tr><td>Pengguna muda</td><td>Cukup dengan satu aplikasi. Jangan guna pelan melebihi tiga bulan untuk perbelanjaan harian.</td></tr>
+</table>
+
+<div class="box self">
+  <div class="label">Semak diri</div>
+  <ol>
+    <li>Adakah saya tahu, dalam ringgit, jumlah hutang saya di semua aplikasi bayar kemudian hari ini?</li>
+    <li>Pernahkah saya menggunakan satu pelan bayar kemudian untuk melunaskan pelan yang lain?</li>
+    <li>Adakah saya tahu kadar tahunan bagi pelan yang melebihi tiga bulan?</li>
+    <li>Adakah saya masih akan membeli barang ini jika perlu membayar harga penuh bulan ini?</li>
+    <li>Jika pendapatan saya terhenti sebulan, bayaran mana yang akan terlepas dahulu?</li>
+  </ol>
+</div>
+
+<div class="box mytake">
+  <div class="label">Pandangan saya</div>
+  <p>BNPL memberi jutaan rakyat Malaysia talian kredit pertama mereka, dan bagi ramai orang ia masih satu-satunya. Itu wajar dihormati, dan peraturan baharu ialah langkah ke hadapan yang sebenar.</p>
+  <p>Namun melesenkan pemberi pinjaman tidak bermakna ada pihak yang dapat melihat kedudukan penuh peminjam. Hari ini setiap aplikasi hanya tahu bahagiannya sendiri, dan tiada sesiapa yang wajib mencampurkan semuanya. Hutang yang tidak dilihat sepenuhnya tidak dapat diurus dengan betul, sama ada oleh pemberi pinjaman, pengawal selia atau peminjam sendiri.</p>
+  <p>Tulis di satu tempat. Tunjukkan harga sebenar. Terbitkan angkanya setiap suku tahun. Semua itu tidak memerlukan larangan.</p>
+</div>
+
+<div class="box over">
+  <div class="label">Giliran anda</div>
+  <p>Adakah anda kenal sesiapa yang memakai lebih daripada satu aplikasi bayar kemudian? Jika anda bertanya hari ini, adakah mereka tahu jumlah hutangnya?</p>
+</div>
+
+<details>
+  <summary>Sumber dan kredit</summary>
+  <p class="credits">Analisis, kiraan dan pandangan dalam artikel ini milik saya. Kredit kepada Ahli Parlimen dan Senator yang soalannya menghasilkan kebanyakan angka 2026, serta wartawan The Star, Malay Mail, Bernama, RTM dan Business Today yang menyiarkan jawapannya. Senarai penuh sumber (dalam bahasa asal) ada dalam versi Inggeris: tekan EN di atas.</p>
+</details>
+
+<div class="bio">
+  <div class="avatar">AT</div>
+  <p><b>Azman Taufik</b> menulis tentang pembiayaan PMKS, automasi AI untuk perniagaan kecil, serta dasar dan strategi jangka panjang Malaysia.</p>
+</div>
+
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+
+<footer>
+  <p>Pandangan dalam artikel ini ialah pandangan peribadi saya. Ia tidak mewakili majikan saya atau mana-mana organisasi yang pernah atau sedang saya sertai. Artikel ini tidak berkaitan dengan, tidak disokong oleh dan tidak ditulis bagi pihak mana-mana institusi yang disebut. Semua angka diambil daripada sumber awam yang disenaraikan, dan sebarang kesilapan adalah tanggungjawab saya sendiri. Artikel ini bukan nasihat kewangan, pelaburan atau undang-undang.</p>
+  <p>Kajian dan penulisan artikel ini dibantu oleh alat AI. Semua fakta telah disemak dengan sumber asal.</p>
+  <p>© 2026 Azman Taufik · Field Notes</p>
+</footer>
+</article>
+
+</main>
+<script>
+const LINKEDIN_POST_URL = "https://lnkd.in/p/gUkwt3i9";
+(function(){
+  const body = document.body;
+  const btns = document.querySelectorAll('.toggle button');
+  function setLang(l, push){
+    body.classList.remove('bm','en'); body.classList.add(l);
+    document.documentElement.lang = (l === 'bm') ? 'ms' : 'en';
+    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'));
+    if (push) { try { history.replaceState(null, '', '#' + l); } catch (e) {} }
+  }
+  btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+  window.addEventListener('hashchange', () => setLang(location.hash === '#bm' ? 'bm' : 'en', false));
+  setLang(location.hash === '#bm' ? 'bm' : 'en', false);
+  document.querySelectorAll('a[data-li]').forEach(a => { a.href = LINKEDIN_POST_URL; a.target = '_blank'; a.rel = 'noopener'; });
+})();
+</script>
+</body>
+</html>
