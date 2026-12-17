@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Semiconductor Credit Lab · Azman Taufik</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#faf8ef;color:#10223a;font:16px/1.5 system-ui,sans-serif;max-width:1080px;padding:24px}header,footer,.line,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}header,footer{flex-wrap:wrap}header{border-bottom:1px solid #c4cec9;padding-bottom:15px}b,small{color:#086d67}small{font-weight:700;letter-spacing:.08em}h1{font-size:clamp(32px,5vw,55px);letter-spacing:-.05em;line-height:1.04;margin:24px 0 10px}h2{font-size:20px;letter-spacing:-.03em;margin:0 0 10px}p{margin:6px 0 16px}nav{justify-content:start;margin:22px 0;gap:6px}button,select,input{font:inherit;color:inherit;background:white;border:1px solid #baccc9;border-radius:9px;min-height:44px;padding:8px 12px}button,select{cursor:pointer}button[aria-pressed=true],button:hover{background:#087870;color:white}article{display:grid;grid-template-columns:1.1fr 1fr;align-items:start;gap:18px}section,aside{background:white;border:1px solid #dce3da;border-radius:18px;padding:23px}aside{background:#10223a;color:white;position:sticky;top:10px}aside small,aside b{color:#7de0d2}strong{display:block;font-size:clamp(28px,4vw,46px);line-height:1.13;letter-spacing:-.04em;margin:12px 0;overflow-wrap:anywhere}.line{padding:10px 0;border-bottom:1px solid #859d9b45}input[type=number]{width:102px;text-align:right;background:#eff9f8}input[type=checkbox]{width:20px;min-width:20px;min-height:20px;accent-color:teal}select{max-width:46%}summary{cursor:pointer;padding:14px 0;font-weight:bold}details p,footer,.note{font-size:14px}footer{margin-top:25px;border-top:1px solid #c4cec9;padding:16px 0}svg{width:100%;display:block}.bad{color:#ff9f86}.tag{background:#fce4d9;color:#852f17;padding:5px 10px;border-radius:8px;font-size:14px}.group{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}aside .line span:last-child{font-weight:bold;text-align:right}label{cursor:pointer}.flag{display:block;color:#993c26;font-size:14px}aside p{color:#d3e1e3}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ec825d}
+@media(max-width:740px){body{padding:14px}article{display:flex;flex-direction:column}section,aside{width:100%;padding:16px}aside{position:static}nav button{padding:6px;flex:1;font-size:14px}.group{display:grid;grid-template-columns:1fr 1fr}nav{align-items:stretch}header{font-size:13px}#live{display:block;position:sticky;top:0;z-index:2;background:#10223a;color:white;padding:9px 12px;border-radius:9px;font-size:14px;margin-bottom:8px}aside svg{max-height:130px}h1{margin-top:16px}}
+@media(min-width:741px){#live{display:none}}@media print{button,nav,#live{display:none}aside{position:static;color:black;background:white}aside *{color:black!important}article{display:block}aside,section{break-inside:avoid}}
+</style>
+<header><b>◈ &nbsp; THE SEMICONDUCTOR RACE</b><span>Azman Taufik</span></header>
+<h1>Semiconductor Credit Lab</h1><p>Change a fictional borrower’s assumptions and see what happens to repayment.</p>
+<nav aria-label="Tools"></nav><div class="line"><small id="chapter"></small><div><button onclick="resetCase()">Reset</button> <button onclick="print()">Print</button></div></div>
+<div id="live"></div><article><section id="form"></section><aside id="out" aria-live="polite"></aside></article>
+<footer>Educational examples only. Apply your own credit policy and independent review. No affiliation with any lender.<br>Inputs stay in this tab and clear on reload. Use fictional data only. &nbsp; • &nbsp; Field Notes / 01</footer>
+<script>
+const $=x=>document.getElementById(x),tabs=['Stress test','Scorecard','Early warnings'],chap=['16','14 + 20','23'],keys=['stress','score','warnings'];
+let page=0;
+const factors=['Repayment and liquidity','Technology maturity and IP','Customer and revenue visibility','Management and technical team','Sponsor support','Manufacturing and supply','Competitive position','Recovery prospects'],weights=[30,15,15,10,10,10,5,5];
+const gates=['Lawful trade and end use','Verified orders, rights and technology','Repayment under stress plus six months of liquidity','Committed funding through completion','Enforceable security and ranking'];
+const metrics=['Utilisation (%)','Selling price cut (%)','Maintenance capex','Full output at list price','Volume costs at full output','Fixed cash costs','Cash taxes','Extra working capital','Annual debt service','Target coverage (×)'];
+const indicators=[
+['Collections • RM m',10,7.8,'Down ≥20% vs three-month mean','Check anchor orders and reconcile receipts.'],
+['Utilisation (%)',88,72,'Down ≥15 points or below 70%','Refresh monthly cash and idle capacity assumptions.'],
+['Gross margin (%)',23,18,'Down ≥5 points','Get a price and cost bridge.'],
+['Receivable days',60,94,'Up ≥30 days','Check disputes and invoice ageing.'],
+['Inventory days',50,59,'Up ≥30 days','Check ageing and obsolete stock.'],
+['Forecast DSCR (×)',null,1.2,'Below 1.25×','Review covenant headroom.'],
+['Capex overrun (%)',null,8,'Above 10%','Confirm gap funding.'],
+['Ramp delay (months)',null,4,'Over three months','Recheck shipment dates and liquidity.'],
+['Tariff-affected sales (%)',null,8,'Above 10%','Recheck trade exposure with counsel.']];
+const events=[['Customer loss or end-of-life notice','Rerun cash without the programme.'],['Trade inquiry or designation','Refer for compliance review.'],['Audit change, late accounts or related advances','Escalate to the committee.'],['Fire, flood or outage','Check insurance and runway.'],['Key staff departure','Verify succession plans.'],['Labour or cyber disruption','Verify remediation with buyers.'],['Venture funding delay','Update runway and committed funding.']];
+function fresh(){return [{m:[85,0,3,100,45,30,1,2,8,1.25]},{g:gates.map(()=> 'Pass'),r:[4,4,4,4,3,4,3,3]},{a:indicators.map(d=>d[1]),c:indicators.map(d=>d[2]),e:events.map(()=>false)}]}
+let state=fresh();
+function num(k,i,min=0,max=1e9){return '<input aria-label="'+(page===0?metrics[i]:indicators[i][0]+(k==='a'?' baseline':' current'))+'" inputmode="decimal" type="number" required min="'+min+'" max="'+max+'" step="any" data-k="'+k+'" data-i="'+i+'" value="'+state[page][k][i]+'">'}
+function select(k,i,options){return '<select data-k="'+k+'" data-i="'+i+'">'+options.map(v=>'<option '+(state[page][k][i]==v?'selected':'')+'>'+v+'</option>').join('')+'</select>'}
+const line=(a,b)=>'<div class="line"><span>'+a+'</span><span>'+b+'</span></div>',label=(a,b)=>'<label class="line">'+a+b+'</label>';
+function resetCase(){state[page]=fresh()[page];render()}
+function preset(u,p){state[0].m.splice(0,2,u,p);render()}
+function render(){
+ page=Math.max(0,keys.indexOf(location.hash.slice(1)));
+ document.querySelector('nav').innerHTML=tabs.map((v,i)=>'<button aria-pressed="'+(i===page)+'" onclick="location.hash=keys['+i+']">'+v+'</button>').join('');
+ $('chapter').textContent='CH. '+chap[page]+' / '+tabs[page].toUpperCase();
+ $('form').innerHTML=page===0?'<h2>Plant assumptions</h2><p class="note">Annual RM million unless marked. Presets change utilisation and price cut only.</p><div class="group">'+[[85,0,'Base'],[79,0,'79% test'],[75,5,'Moderate'],[60,10,'Severe']].map(([u,p,t])=>'<button onclick="preset('+u+','+p+')">'+t+'</button>').join('')+'</div>'+metrics.map((v,i)=>label(v,num('m',i,i>=8?.001:0,i<2?100:1e9))).join(''):
+ page===1?'<h2>Five decision gates</h2>'+gates.map((v,i)=>label(v,select('g',i,['Pass','Pending','Fail']))).join('')+'<h2 style="margin-top:20px">Evidence ratings</h2><p class="note">1 weak · 2 below standard · 3 adequate · 4 strong · 5 exceptional. Choose Missing for undocumented factors.</p>'+factors.map((v,i)=>label(v+' · '+weights[i]+'%',select('r',i,[1,2,3,4,5,'Missing']))).join(''):
+ '<h2>Monitoring checklist</h2><p class="note">Enter prior and current readings, left to right. For collections use the prior three-month mean. Single fields take the current reading.</p>'+indicators.map(([v,a,c,t],i)=>'<div style="margin-top:12px"><b>'+v+'</b><br>'+t+'<div class="line">'+(a===null?'Current':num('a',i,i===2?-1e9:i===0?.000001:0,i===1?100:1e9)) +num('c',i,[2,5].includes(i)?-1e9:0,[1,8].includes(i)?100:1e9)+'</div><span class="flag" id="f'+i+'"></span></div>').join('')+'<h2 style="margin-top:22px">Events since review</h2>'+events.map(([v],i)=>label(v,'<input type="checkbox" data-k="e" data-i="'+i+'" '+(state[2].e[i]?'checked':'')+'>')).join('');
+ calc()}
+$('form').oninput=({target:t})=>{if(!t.dataset.k)return;state[page][t.dataset.k][t.dataset.i]=t.type==='checkbox'?t.checked:t.type==='number'?t.value:t.value;calc()};
+function show(title,result,body,bad=false){$('live').textContent=title+' · '+result;$('out').innerHTML='<small>'+title+'</small><strong class="'+(bad?'bad':'')+'">'+result+'</strong>'+body}
+const fmt=x=>(x<0?'−':'')+Math.abs(x).toFixed(2);
+function calc(){
+ if(page===2)indicators.forEach((_,i)=>$('f'+i).textContent='');
+ let invalid=$('form').querySelector(':invalid');if(invalid)return show('Check input',invalid.getAttribute('aria-label'),'<p>Enter a number from '+invalid.min+' to '+invalid.max+'.</p>',true);
+ if(page===0){
+ let [u,p,k,s,v,f,t,w,d,h]=state[0].m.map(Number),r=s*u/100*(1-p/100),eb=r-v*u/100-f,c=eb-t-w-k,x=c/d,margin=s*(1-p/100)-v,need=margin>0?(f+t+w+k+d)/margin*100:Infinity;
+ let data=Array.from({length:101},(_,i)=>(margin*i/100-f-t-w-k)/d),lo=Math.min(0,...data),hi=Math.max(1.2,...data),y=q=>130-(q-lo)*110/(hi-lo);
+ let chart='<svg viewBox="0 0 320 160" role="img" aria-label="Debt coverage across zero to full utilisation"><path d="M16 '+y(1)+'H304" stroke="#f8b496" stroke-dasharray="4 4"/><text x="16" y="'+(y(1)-4)+'" fill="#f8b496" font-size="11">1×</text><path d="M16 '+y(data[0])+'L304 '+y(data[100])+'" stroke="#65daca" stroke-width="3"/><circle cx="'+(16+2.88*u)+'" cy="'+y(x)+'" r="6" fill="white"/><text x="14" y="150" fill="white" font-size="12">0%</text><text x="125" y="150" fill="white" font-size="12">Utilisation</text><text x="275" y="150" fill="white" font-size="12">100%</text></svg>';
+ show('Debt service coverage',fmt(x)+'× · '+(x<1?'Shortfall':x<h?'Watch':'Covered'),chart+line('Revenue',fmt(r))+line('EBITDA',fmt(eb))+line('Cash for debt service',fmt(c))+line('After debt service',fmt(c-d))+line('Cash vs target',fmt(c-h*d))+line('Utilisation for 1×',isFinite(need)?fmt(need)+'%':'No margin')+'<p class="note">'+(need>100?'Full capacity cannot cover debt. ':'')+'DSCR divides cash after taxes, working capital and maintenance capex by annual principal and interest. Check monthly liquidity separately.</p>',x<1||x<h)
+ }else if(page===1){
+ let {g,r}=state[1],pts=r.map((a,i)=>a==='Missing'?0:weights[i]*(Number(a)-1)/4),score=pts.reduce((a,b)=>a+b,0),floor=r.slice(0,2).some(x=>x==='Missing'||+x<3),missing=r.includes('Missing');
+ let route=g.includes('Fail')?'Stop · failed gate':g.includes('Pending')?'Defer · pending gate':score<50?'Decline ordinary debt':floor||score<65?'Alternative capital or restructure':score<80||missing?'Structured review':'Detailed underwriting';
+ show('Review route',route,line('Raw points',fmt(score)+' / 100')+'<p>'+(floor?'Repayment and technology must both reach 3. ':'')+(missing?'Missing evidence earns zero and caps the route at structured review. ':'')+'A failed gate stops review regardless of score.</p>'+factors.map((v,i)=>line(v,fmt(pts[i]))).join('')+'<details><summary>How scoring works</summary>Weight × (rating − 1) ÷ 4. Below 50 decline, 50–64.99 restructure, 65–79.99 structured review, 80+ detailed underwriting. Gates and floors override these bands. These are illustrative weights.</details>',g.some(a=>a!=='Pass')||floor||score<65)
+ }else{
+ let a=state[2].a.map(Number),c=state[2].c.map(Number),drop=i=>+(a[i]-c[i]).toFixed(8),tests=[Math.round(c[0]*1e8)<=Math.round(a[0]*.8*1e8),drop(1)>=15,c[1]<70,drop(2)>=5,drop(3)<=-30,drop(4)<=-30,c[5]<1.25,c[6]>10,c[7]>3,c[8]>10],matches=[];
+ tests.forEach((on,j)=>{if(!on)return;let i=j>1?j-1:j,reason=j===1?'Utilisation drop':j===2?'Utilisation below 70%':indicators[i][0];$('f'+i).textContent='Review';matches.push([reason,indicators[i][4]])});
+ events.forEach((e,i)=>{if(state[2].e[i])matches.push(e)});
+ show('Review flags',matches.length+' / 17','<p>Two tests cover utilisation. Each alert calls for investigation. Assign an owner and a due date.</p>'+matches.map(([v,a])=>'<b>'+v+'</b><p>'+a+'</p>').join('')+'<p class="note">Review SMEs monthly and larger borrowers quarterly. Confirm all event boxes before relying on the result.</p>',matches.length>0)
+ }}
+window.onhashchange=render;render()
+</script></html>
