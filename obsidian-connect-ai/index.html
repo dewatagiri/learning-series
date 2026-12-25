@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect Obsidian to Your AI | Learning Series, Azman Taufik</title>
+<meta name="description" content="Part 2 of a free guide by Azman Taufik: put your Obsidian notes in Google Drive, connect Claude, Gemini or ChatGPT, and test it. EN and BM."><meta property="og:type" content="article"><meta property="og:title" content="Connect Obsidian to Your AI"><meta property="og:description" content="Part 2 of a free guide by Azman Taufik: put your Obsidian notes in Google Drive, connect Claude, Gemini or ChatGPT, and test it. EN and BM.">
+<meta property="og:url" content="https://dewatagiri.github.io/learning-series/obsidian-connect-ai/"><meta property="og:image" content="https://dewatagiri.github.io/learning-series/obsidian-connect-ai/cover.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#13263a;--blue:#0b5cad;--red:#b42318;--green:#16794a;--amber:#b54708;--grey:#9aa7b4;--muted:#56677a;--line:#e2e7ee;--bluebg:#eef4fb}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.65}
+body.bm .en,body.en .bm{display:none!important}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+a{color:var(--blue)}
+p{margin:0 0 16px}
+.topbar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:52px}
+.wordmark{font-family:Inter,sans-serif;font-weight:800;font-size:13px;letter-spacing:.16em}
+.wordmark span{color:var(--blue)}
+.toggle{display:flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.toggle button{font-family:Inter,sans-serif;font-size:13px;font-weight:700;border:0;background:#fff;color:var(--muted);padding:6px 12px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.kicker{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:40px 0 12px}
+h1{font-family:Inter,sans-serif;font-weight:800;font-size:46px;line-height:1.08;letter-spacing:-.02em;margin:0 0 16px}
+.standfirst{font-size:20px;line-height:1.5;color:var(--muted);margin:0 0 18px}
+.byline{font-family:Inter,sans-serif;font-size:14px;color:var(--muted);padding-bottom:14px;border-bottom:4px solid var(--ink);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}
+.byline strong{color:var(--ink)}
+.credit{font-family:Inter,sans-serif;font-size:13px;line-height:1.5;color:var(--muted);margin:12px 0 0}
+.li-btn{display:inline-block;font-family:Inter,sans-serif;font-size:13px;font-weight:700;color:#fff;background:var(--blue);padding:8px 14px;border-radius:6px;text-decoration:none;white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0}
+.tile{border:1px solid var(--line);border-top:3px solid var(--grey);padding:12px 12px 10px;font-family:Inter,sans-serif}
+.tile.accent{border-top-color:var(--blue)}.tile.red{border-top-color:var(--red)}
+.tile b{display:block;font-size:25px;font-weight:800;line-height:1.1;margin-bottom:6px}
+.tile.accent b{color:var(--blue)}.tile.red b{color:var(--red)}
+.tile span{display:block;font-size:12.5px;line-height:1.4;color:var(--muted)}
+.box{border-left:6px solid var(--ink);background:#f6f8fa;padding:16px 18px 6px;margin:28px 0}
+.box .label{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:8px}
+.box ul,.box ol{margin:0 0 12px;padding-left:20px}
+.box li{margin-bottom:8px}
+.box.data{border-color:var(--blue);background:#f1f6fc}.box.data .label{color:var(--blue)}
+.box.trap{border-color:var(--red);background:#fcf3f2}.box.trap .label{color:var(--red)}
+.box.lesson{border-color:var(--green);background:#f0f7f2}.box.lesson .label{color:var(--green)}
+.box.watch{border-color:var(--amber);background:#fdf6ee}.box.watch .label{color:var(--amber)}
+.box.call{border:3px solid var(--blue);background:#fff;padding:18px 20px 8px}.box.call .label{color:var(--blue)}
+.box.mytake{border-color:var(--blue);background:var(--ink);color:#fff}.box.mytake .label{color:#9cc3ee}
+.box.over{border:2px dashed var(--blue);background:#fff}.box.over .label{color:var(--blue)}
+.box.method{border-color:var(--grey);background:#fff;border:1px solid var(--line);border-left:6px solid var(--grey);font-family:Inter,sans-serif;font-size:15px;line-height:1.55}
+.box.method .label{color:var(--muted)}
+h2{font-family:Inter,sans-serif;font-size:26px;font-weight:800;line-height:1.2;letter-spacing:-.01em;margin:52px 0 14px;display:flex;gap:12px;align-items:flex-start}
+h2 .num{flex:none;background:var(--blue);color:#fff;font-size:14px;font-weight:800;border-radius:6px;padding:5px 8px;margin-top:3px;line-height:1}
+h3{font-family:Inter,sans-serif;font-size:18px;font-weight:800;margin:30px 0 10px}
+.lead{font-weight:600}
+.exhibit{margin:30px 0;padding:16px 0 12px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);font-family:Inter,sans-serif}
+.ex-label{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.ex-title{font-size:18px;font-weight:800;line-height:1.3;margin:4px 0 14px}
+.src{font-size:12px;line-height:1.5;color:var(--muted);margin-top:12px}
+/* bars */
+.bars{display:grid;gap:14px}
+.bar-row .bl{font-size:14px;font-weight:600;margin-bottom:4px}
+.bar-row .bl small{font-weight:400;color:var(--muted);font-size:12px;margin-left:6px}
+.bar-line{display:flex;align-items:center;gap:10px}
+.bar{height:24px;background:#c9d1da;min-width:2px;flex:none}
+.bar.accent{background:var(--blue)}.bar.red{background:var(--red)}
+.bar-val{font-size:14px;font-weight:800;white-space:nowrap}
+.bar-val.accent{color:var(--blue)}.bar-val.red{color:var(--red)}
+.bar-val span{font-weight:600;color:var(--muted)}
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);margin-left:8px}
+.tl li{position:relative;padding:0 0 16px 22px;font-size:14.5px;line-height:1.5}
+.tl li:before{content:"";position:absolute;left:-9px;top:4px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--grey)}
+.tl li.r:before{border-color:var(--red)}.tl li.b:before{border-color:var(--blue);background:var(--blue)}.tl li.g:before{border-color:var(--green)}.tl li.a:before{border-color:var(--amber)}
+.tl .when{display:block;font-weight:800;font-size:13px;letter-spacing:.04em;color:var(--ink)}
+.tl .who{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+/* checklist table */
+table.chk{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45}
+table.chk th{text-align:left;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--ink);padding:8px 8px 8px 0}
+table.chk td{border-bottom:1px solid var(--line);padding:9px 8px 9px 0;vertical-align:top}
+table.chk td:first-child{font-weight:600;width:34%}
+.no{color:var(--red);font-weight:700}.yes{color:var(--green);font-weight:700}
+.ck{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:6px 0 0}
+.ck div{font-size:14px;line-height:1.45;padding:8px 10px;border:1px solid var(--line);border-left:4px solid var(--red);background:#fff}
+.ck div b{display:block;font-size:13px}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:22px 0}
+.card{border:1px solid var(--line);border-top:4px solid var(--grey);padding:12px 14px;font-size:16px;line-height:1.55}
+.card h4{font-family:Inter,sans-serif;font-size:15.5px;font-weight:800;margin:8px 0 6px}
+.card p{margin:0 0 8px}
+.card.r{border-top-color:var(--red)}.card.a{border-top-color:var(--amber)}.card.g{border-top-color:var(--green)}.card.b{border-top-color:var(--blue)}
+.tag{display:inline-block;font-family:Inter,sans-serif;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:99px;color:#fff}
+.tag.r{background:var(--red)}.tag.a{background:var(--amber)}.tag.g{background:var(--green)}.tag.b{background:var(--blue)}
+.q{background:var(--bluebg);border-left:4px solid var(--blue);padding:12px 16px;margin:10px 0;font-size:17px;line-height:1.55}
+.q .who{display:block;font-family:Inter,sans-serif;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.prop{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.prop .c{flex:none;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-family:Inter,sans-serif;font-weight:800;display:flex;align-items:center;justify-content:center}
+.prop h4{font-family:Inter,sans-serif;font-size:16.5px;font-weight:800;margin:4px 0 6px}
+.prop p{font-size:16.5px;margin:0 0 6px}
+.measure{font-family:Inter,sans-serif;font-size:13.5px;font-weight:700;color:var(--green)}
+table.asks{width:100%;border-collapse:collapse;font-family:Inter,sans-serif;font-size:14.5px;line-height:1.45;margin:18px 0}
+table.asks th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--ink);padding:8px 8px 8px 0}
+table.asks td{border-bottom:1px solid var(--line);padding:10px 8px 10px 0;vertical-align:top}
+table.asks td:first-child{font-weight:700;width:32%}
+details{margin:40px 0 0;border-top:2px solid var(--ink);padding-top:12px;font-family:Inter,sans-serif}
+summary{cursor:pointer;font-weight:800;font-size:16px}
+details .credits{font-size:14px;line-height:1.55;margin:14px 0}
+details ul{font-size:13.5px;line-height:1.5;padding-left:18px}
+details li{margin-bottom:6px}
+details h5{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:18px 0 6px}
+.bio{display:flex;gap:14px;align-items:center;margin:36px 0 18px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:Inter,sans-serif}
+.avatar{flex:none;width:56px;height:56px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.bio p{margin:0;font-size:14.5px;line-height:1.5}
+.bottom-cta{text-align:center;margin:26px 0}
+footer{font-family:Inter,sans-serif;font-size:12.5px;line-height:1.6;color:var(--muted);padding:6px 0 48px}
+footer p{margin:0 0 10px}
+@media (max-width:640px){
+ h1{font-size:33px}.standfirst{font-size:18px}h2{font-size:22px}
+ .tiles{grid-template-columns:repeat(2,1fr)}
+ .ck{grid-template-columns:1fr}
+ table.chk td:first-child{width:38%}
+ table.asks td:first-child{width:38%}
+}
+
+.bar.green{background:var(--green)}.bar-val.green{color:var(--green)}
+.chain{display:grid;gap:0;margin:4px 0 0}
+.step{border:1px solid var(--line);border-left:5px solid var(--blue);padding:10px 14px;background:#fff}
+.step b{display:block;font-size:15px;line-height:1.35}
+.step span{display:block;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.step .pt{color:var(--red);font-weight:600;margin-top:3px}
+.step.vendor{border-left-color:var(--amber)}
+.step.hit{border-left-color:var(--ink);background:#f6f8fa}
+.step.court{border:2px solid var(--red);background:#fcf3f2;margin-top:10px}
+.step.court b{color:var(--red)}
+.arrow{text-align:center;color:var(--grey);font-size:17px;line-height:1;padding:3px 0}
+.axis{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin:6px 0 0;padding-right:22%}
+
+.box.principle{border-color:var(--green);background:#f0f7f2}.box.principle .label{color:var(--green)}
+.box.self{border-color:var(--amber);background:#fdf6ee}.box.self .label{color:var(--amber)}
+.box.self ol{margin:0 0 12px;padding-left:20px}.box.self li{margin-bottom:8px}
+.vis{display:grid;grid-template-columns:1fr 120px 1fr;gap:12px;align-items:center}
+.vis-h{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.vis-app,.vis-bank{border:1px solid var(--line);border-left:4px solid var(--grey);padding:7px 10px;margin-bottom:6px;background:#fff}
+.vis-bank{border-left-color:var(--blue)}
+.vis-app b,.vis-bank b{display:block;font-size:14px}.vis-app span,.vis-bank span{display:block;font-size:12.5px;color:var(--muted);line-height:1.4}
+.vis-person{border:2px solid var(--ink);border-radius:50%;width:110px;height:110px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:14px;margin:auto}
+.vis-total{margin-top:10px;border:2px solid var(--red);background:#fcf3f2;padding:10px 12px;font-size:14px;line-height:1.5}
+.vis-total b{color:var(--red)}
+@media (max-width:640px){.vis{grid-template-columns:1fr}.vis-person{width:auto;height:auto;border-radius:8px;padding:8px}}
+
+h2,.series a{scroll-margin-top:64px}
+.series{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:24px 0 8px}
+.series a{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--blue);padding:10px 12px;font-family:Inter,sans-serif;font-size:14.5px;font-weight:700;line-height:1.35}
+.series a b{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:3px}
+.grp{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin:10px 0 6px}
+.grp.rx{color:var(--green);margin-top:16px}
+.step.rx{border-left-color:var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
+.chips span{font-family:Inter,sans-serif;font-size:13.5px;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:5px 12px;background:#fff}
+.chips span:nth-child(6){border-color:var(--green);color:var(--green)}
+.chips span:nth-child(2){border-color:var(--blue);color:var(--blue)}
+
+pre{font-family:ui-monospace,Consolas,monospace;font-size:14px;line-height:1.55;white-space:pre-wrap;background:#f6f8fa;border:1px solid var(--line);padding:14px 16px;margin:14px 0 20px}
+table.cmp{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.45}
+table.cmp th{text-align:left;padding:9px 10px;font-size:13px;border-bottom:2px solid var(--ink)}
+table.cmp td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+table.cmp td:first-child{font-weight:700;width:27%;padding-left:0}
+table.cmp th:first-child{padding-left:0}
+.cr{background:#fcf3f2}.cg{background:#f0f7f2}
+.cards.two{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.card .tag{margin-bottom:10px}
+.byline{margin-bottom:26px}.follow{display:flex;gap:20px;align-items:center;justify-content:space-between;border:2px solid var(--blue);border-radius:10px;background:var(--bluebg);padding:20px 22px;margin:32px 0;font-family:Inter,sans-serif}.follow b{font-size:19px;font-weight:800}.follow p{font-size:15px;line-height:1.5;margin:6px 0 0;color:var(--muted)}.follow .li-btn{font-size:15px;padding:13px 20px}
+@media (max-width:640px){.follow{flex-direction:column;align-items:stretch;text-align:center}}
+.mins{font-size:12px;font-weight:700;color:var(--green);background:#f0f7f2;border-radius:99px;padding:3px 9px;margin-left:6px;white-space:nowrap}.prop pre{margin:8px 0 6px}.strip{display:flex;gap:4px}.strip div{background:var(--bluebg);border-top:4px solid var(--blue);padding:9px 7px;font-size:12.5px;line-height:1.35;min-width:0}.strip b,.strip span{display:block}
+@media (max-width:640px){.strip{display:grid;grid-template-columns:repeat(3,1fr)}}
+.flow{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;align-items:center}
+.flow .n{border:1px solid var(--line);border-top:4px solid var(--blue);padding:12px;font-size:13.5px;line-height:1.45;align-self:stretch}
+.flow .n b{display:block;font-size:15px}.flow .n.g{border-top-color:var(--green)}.flow .n.k{border-top-color:var(--ink);background:#f6f8fa}
+.flow i{font-style:normal;text-align:center;color:var(--muted);font-size:18px}
+.card ul{margin:0 0 6px;padding-left:18px}.card li{margin-bottom:7px}
+@media (max-width:640px){.flow{grid-template-columns:1fr}.flow i{transform:rotate(90deg);padding:4px 0}table.cmp td:first-child{width:25%}table.cmp td,table.cmp th{padding-left:7px;padding-right:7px}}
+
+table.cmp a{word-break:normal}.prop pre{font-size:13.5px}.prop ol{margin:6px 0 8px;padding-left:20px}.prop li{margin-bottom:6px;font-size:16.5px;line-height:1.6}
+</style></head><body class="en">
+<div class="topbar"><div class="wrap"><div class="wordmark">FIELD <span>NOTES</span></div><div class="toggle" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="bm" aria-pressed="false">BM</button></div></div></div>
+<main class="wrap">
+<article class="en" lang="en">
+<div class="kicker">Learning Series · Obsidian, Part 2</div>
+<h1>Connect Obsidian to Your AI</h1>
+<p class="standfirst">Put your three notes in Google Drive, connect one AI, and check that it really reads them.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · December 2026 · 6 min read</span><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+<p>Congratulations, you made it to Part 2. You have gone from "one day I will try Obsidian" to having it running on your own computer.</p>
+<p>From <a href="../obsidian-15-minutes/">Part 1</a> you have three linked notes. An AI on the internet cannot see them on your computer, so for now you still copy and paste.</p>
+<p>This part moves the notes to Google Drive and connects one AI to it. Set aside about 30 minutes. If you have not done Part 1, do that first.</p>
+<div class="exhibit"><div class="ex-label">Exhibit 1</div><div class="ex-title">You and the AI open the same notes</div><div class="flow"><div class="n g"><b>You</b>Read and write in Obsidian</div><i>→</i><div class="n k"><b>My Brain folder</b>Kept in your Google Drive</div><i>←</i><div class="n"><b>One AI</b>Reads through its Google Drive connection</div></div></div>
+<div class="box "><div class="label">What you need</div><ul><li>Your three notes from Part 1</li><li>A personal Google account</li><li>An account with one AI: Claude, Gemini or ChatGPT</li></ul></div>
+<h2><span class="num">01</span><span>Decide what the AI may see</span></h2>
+<p>The connection covers your Google Drive, and is not limited to the notes folder. If your bank statements are in the same Drive, the AI may be able to open those too.</p>
+<div class="box trap"><div class="label">Before you connect</div><ul><li>Look through your Drive. Take out anything an AI should not read: passwords, IC and bank numbers, client files.</li><li>If the Drive is too full to check, open a separate Google account for your notes. Use that account in every step below.</li><li>Do not use an office account or put office papers here unless your employer allows it.</li></ul></div>
+<h2><span class="num">02</span><span>Five steps</span></h2>
+<div class="exhibit"><div class="ex-label">Exhibit 2</div><div class="ex-title">Where the 30 minutes go</div><div class="strip"><div style="flex:10 1 0"><b>10 min</b><span>1. Google Drive</span></div><div style="flex:5 1 0"><b>5 min</b><span>2. Move</span></div><div style="flex:5 1 0"><b>5 min</b><span>3. Connect</span></div><div style="flex:6 1 0"><b>6 min</b><span>4. Rules</span></div><div style="flex:4 1 0"><b>4 min</b><span>5. Test</span></div></div><div class=src>My estimate. Downloads, first-time syncing and cleaning up your Drive can add to it.</div></div>
+<div class="prop"><div class="c">1</div><div style="flex:1;min-width:0"><h4>Install Google Drive on your computer <span class="mins">10 min</span></h4><p>Go to <a href="https://www.google.com/drive/download/">google.com/drive/download</a> and install Drive for desktop. Sign in with the account you chose. On Windows, open File Explorer and look for <b>Google Drive</b>, then <b>My Drive</b> inside it.</p></div></div>
+<div class="prop"><div class="c">2</div><div style="flex:1;min-width:0"><h4>Move your notes into it <span class="mins">5 min</span></h4><p>Skip this step if you put My Brain in Google Drive during Part 1.</p><ol><li>Close Obsidian. Copy the <b>My Brain</b> folder from Documents and paste it into <b>My Drive</b>.</li><li>Right-click the new copy. Choose <b>Offline access</b>, then <b>Available offline</b>. On a Mac, choose <b>Available offline</b>.</li><li>Open Obsidian. Click the vault name at the bottom left, then <b>Manage vaults</b>. Beside "Open folder as vault", click <b>Open</b> and pick the copy in My Drive.</li><li>Check that all three notes open. Then delete the old folder in Documents, so there is only one set.</li></ol></div></div>
+<div class="prop"><div class="c">3</div><div style="flex:1;min-width:0"><h4>Connect one AI <span class="mins">5 min</span></h4><p>Choose the AI you use most and follow its row in Exhibit 3. Leave the others for later.</p></div></div>
+<div class="exhibit"><div class="ex-label">Exhibit 3</div><div class="ex-title">How each AI connects to Google Drive</div><table class="cmp"><tr><th>AI</th><th>To connect</th><th>Good to know</th></tr><tr><td>Claude</td><td>Open <a href="https://claude.ai/customize/connectors">Customize, then Connectors</a>. Find Google Drive and click Connect. In a chat, click +, then Connectors, and turn Google Drive on.</td><td>Available on the free plan. In my own setup, Claude finds and opens Obsidian notes in Drive.</td></tr><tr><td>Gemini</td><td>Sign in with the same Google account. Ask it to find a file in your Drive and follow the instructions on the screen.</td><td>History must be on. Google does not list Obsidian's file type (.md) for Drive search. If it cannot find a note, click Add files, then Add from Drive.</td></tr><tr><td>ChatGPT</td><td>Open Apps or Plugins, whichever your version shows. Find Google Drive and connect it.</td><td>Depends on your plan and country. OpenAI's set-up page does not mention .md files, so do the test in step 5.</td></tr><tr><td>Any other AI</td><td>Copy the note and paste it into the chat.</td><td>Works everywhere, with no connection to your Drive.</td></tr></table><div class=src>From each company's help pages, read in December 2026. Menus change.</div></div>
+<div class="prop"><div class="c">4</div><div style="flex:1;min-width:0"><h4>Write one page of rules <span class="mins">6 min</span></h4><p>Make a new note called <b>AI-RULES</b>. Copy this in and change it to suit you. Then add <b>[[AI-RULES]]</b> to HOME.</p><pre>Read HOME first, then only the note you need.
+"Current" is the version in use. Only I change it.
+Suggest changes and show me the exact words.
+Do not save, move or delete anything yourself.
+If you are not sure, write "to confirm".
+Do not guess numbers, dates or sources.
+Reply in plain English.</pre></div></div>
+<div class="prop"><div class="c">5</div><div style="flex:1;min-width:0"><h4>Test it <span class="mins">4 min</span></h4><p>Check on <a href="https://drive.google.com">drive.google.com</a> that your notes have arrived. They appear as HOME.md, INBOX.md and so on. Then open a new chat and paste this:</p><pre>In my Google Drive, open AI-RULES.md and HOME.md
+in the My Brain folder.
+Then open my project note and copy its "Next" line
+word for word.
+If you cannot open a file, tell me which one.</pre></div></div>
+<div class="box lesson"><div class="label">It works when</div><p>the "Next" line in the reply is exactly what you wrote. A reply that only sounds right does not count, because an AI can guess.</p></div>
+<h2><span class="num">03</span><span>If it cannot find your notes</span></h2>
+<div class="exhibit"><div class="ex-label">Exhibit 4</div><div class="ex-title">Try these in order</div><table class="cmp"><tr><th>Check</th><th>What to do</th></tr><tr><td>Are the notes on drive.google.com?</td><td>If not, open the Google Drive app on your computer and wait for it to finish syncing.</td></tr><tr><td>Is it the same Google account?</td><td>The computer, the website and the AI must all use the same one.</td></tr><tr><td>Is the connection on in this chat?</td><td>In Claude, click +, then Connectors. In ChatGPT or Gemini, check that Google Drive is still connected.</td></tr><tr><td>Did you give the full file name?</td><td>Ask for "HOME.md" and not only "my notes".</td></tr><tr><td>Still nothing?</td><td>Attach the note or paste it. You can carry on working while you sort out the rest.</td></tr></table></div>
+<h2><span class="num">04</span><span>Using it every day</span></h2>
+<p>Start a chat with the first message below and finish with the second.</p>
+<pre>Read AI-RULES.md and HOME.md in my Google Drive.
+Today I am working on [project].</pre>
+<pre>We are done for today. Suggest new "Status" and "Next"
+lines for my project note. Show me the words. Do not save.</pre>
+<p>Read what it suggests, correct it, then paste it into Obsidian yourself. It takes a minute. If you let an AI save on its own, it may add a second copy of the note, and you are back to asking which one is current.</p>
+<div class="box watch"><div class="label">To disconnect later</div><p>Disconnect Google Drive in the AI's own settings. Then open <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> and remove it there if it is still listed. Your notes stay where they are. Past chats are kept or deleted under each company's own rules.</p></div>
+<div class="box mytake"><div class="label">My take</div><p>Connect one AI and use it for a week before you add another. If your notes are out of date, a second AI will only repeat the same old information.</p><p>I keep my notes in plain files because the AI I prefer this year may not be the one I use next year. The notes can move with me.</p></div>
+<div class="follow"><div><b>Get the next guide</b><p>I share practical guides and analysis on AI at work, small business financing and Malaysian policy, free, in English and BM.</p></div><a class="li-btn" href="https://www.linkedin.com/in/azmantaufik/" target="_blank" rel="noopener">Follow me on LinkedIn</a></div>
+<details><summary>Sources and credits</summary><p class="credits">Obsidian is made by the Obsidian team. I built my own notes with help from Google Gemini and Claude (Anthropic).</p><ul><li><a href="https://obsidian.md/help/sync-notes">Obsidian Help: Sync your notes across devices</a></li><li><a href="https://support.google.com/drive/answer/2375012">Google Drive Help: Use files offline</a></li><li><a href="https://support.google.com/drive/answer/16631477">Google Drive Help: Drive for desktop, advanced guide</a></li><li><a href="https://claude.com/docs/connectors/google/drive">Claude Docs: Google Drive connector</a></li><li><a href="https://support.google.com/gemini/answer/15229592">Gemini Help: Connect Google Workspace</a></li><li><a href="https://support.google.com/gemini/answer/14903178">Gemini Help: Upload and analyse files</a></li><li><a href="https://help.openai.com/en/articles/10948259">OpenAI Help: Google Drive in ChatGPT</a></li></ul><p class="src">Pages read in December 2026. Obsidian does not officially support Google Drive as a syncing method, and advises keeping the files available offline.</p></details>
+<div class="bio"><div class="avatar">AT</div><p><b>Azman Taufik</b> writes about MSME financing, AI automation for small businesses, and long-term policy and strategy for Malaysia.</p></div>
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+<footer><p>The views in this article are my own. They do not represent the views of my employer or any organisation I am, or have been, associated with. This article is not affiliated with, endorsed by or written on behalf of any company or product mentioned. The step times are my estimates. Product facts come from the public sources listed above, and any errors are mine. Nothing here is financial, investment or legal advice.</p><p>Research and drafting were assisted by AI tools. Product facts were checked against the sources listed.</p><p>© 2026 Azman Taufik · Field Notes</p></footer></article><article class="bm" lang="ms">
+<div class="kicker">Siri Pembelajaran · Obsidian, Bahagian 2</div>
+<h1>Sambungkan Obsidian dengan AI Anda</h1>
+<p class="standfirst">Letakkan tiga nota anda dalam Google Drive, sambungkan satu AI, dan pastikan AI itu benar-benar membacanya.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · Disember 2026 · 6 minit bacaan</span><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+<p>Tahniah, anda sudah sampai ke Bahagian 2. Daripada "nanti-nantilah cuba Obsidian", kini aplikasi itu sudah ada dalam komputer anda sendiri.</p>
+<p>Daripada <a href="../obsidian-15-minutes/#bm">Bahagian 1</a>, anda sudah ada tiga nota yang berpaut. AI di internet tidak nampak nota dalam komputer anda, jadi buat masa ini anda masih perlu menyalin dan menampal.</p>
+<p>Bahagian ini memindahkan nota ke Google Drive dan menyambungkannya dengan satu AI. Sediakan masa kira-kira 30 minit. Jika belum membuat Bahagian 1, siapkan yang itu dahulu.</p>
+<div class="exhibit"><div class="ex-label">Rajah 1</div><div class="ex-title">Anda dan AI membuka nota yang sama</div><div class="flow"><div class="n g"><b>Anda</b>Membaca dan menulis dalam Obsidian</div><i>→</i><div class="n k"><b>Folder My Brain</b>Disimpan dalam Google Drive anda</div><i>←</i><div class="n"><b>Satu AI</b>Membaca melalui sambungan Google Drive</div></div></div>
+<div class="box "><div class="label">Yang anda perlukan</div><ul><li>Tiga nota daripada Bahagian 1</li><li>Akaun Google peribadi</li><li>Akaun dengan satu AI: Claude, Gemini atau ChatGPT</li></ul></div>
+<h2><span class="num">01</span><span>Tentukan apa yang boleh dilihat oleh AI</span></h2>
+<p>Sambungan ini meliputi Google Drive anda dan tidak terhad kepada folder nota. Jika penyata bank anda berada dalam Drive yang sama, AI mungkin boleh membukanya juga.</p>
+<div class="box trap"><div class="label">Sebelum menyambung</div><ul><li>Semak Drive anda. Keluarkan apa sahaja yang tidak patut dibaca oleh AI: kata laluan, nombor kad pengenalan dan bank, fail pelanggan.</li><li>Jika Drive terlalu penuh untuk disemak, buka akaun Google berasingan untuk nota anda. Gunakan akaun itu bagi setiap langkah di bawah.</li><li>Jangan gunakan akaun pejabat atau simpan dokumen pejabat di sini melainkan majikan membenarkannya.</li></ul></div>
+<h2><span class="num">02</span><span>Lima langkah</span></h2>
+<div class="exhibit"><div class="ex-label">Rajah 2</div><div class="ex-title">Bagaimana 30 minit itu digunakan</div><div class="strip"><div style="flex:10 1 0"><b>10 min</b><span>1. Google Drive</span></div><div style="flex:5 1 0"><b>5 min</b><span>2. Pindah</span></div><div style="flex:5 1 0"><b>5 min</b><span>3. Sambung</span></div><div style="flex:6 1 0"><b>6 min</b><span>4. Peraturan</span></div><div style="flex:4 1 0"><b>4 min</b><span>5. Uji</span></div></div><div class=src>Anggaran saya. Muat turun, penyegerakan kali pertama dan kerja mengemas Drive boleh menambah masa.</div></div>
+<div class="prop"><div class="c">1</div><div style="flex:1;min-width:0"><h4>Pasang Google Drive dalam komputer <span class="mins">10 min</span></h4><p>Pergi ke <a href="https://www.google.com/drive/download/">google.com/drive/download</a> dan pasang Drive for desktop. Log masuk dengan akaun yang anda pilih. Di Windows, buka File Explorer dan cari <b>Google Drive</b>, kemudian <b>My Drive</b> di dalamnya.</p></div></div>
+<div class="prop"><div class="c">2</div><div style="flex:1;min-width:0"><h4>Pindahkan nota ke situ <span class="mins">5 min</span></h4><p>Langkau langkah ini jika anda sudah meletakkan My Brain dalam Google Drive semasa Bahagian 1.</p><ol><li>Tutup Obsidian. Salin folder <b>My Brain</b> daripada Documents dan tampal ke dalam <b>My Drive</b>.</li><li>Klik kanan pada salinan baharu itu. Pilih <b>Offline access</b>, kemudian <b>Available offline</b>. Di Mac, pilih <b>Available offline</b>.</li><li>Buka Obsidian. Klik nama vault di bawah sebelah kiri, kemudian <b>Manage vaults</b>. Di sebelah "Open folder as vault", klik <b>Open</b> dan pilih salinan dalam My Drive.</li><li>Pastikan ketiga-tiga nota boleh dibuka. Selepas itu, padamkan folder lama dalam Documents supaya hanya ada satu set nota.</li></ol></div></div>
+<div class="prop"><div class="c">3</div><div style="flex:1;min-width:0"><h4>Sambungkan satu AI <span class="mins">5 min</span></h4><p>Pilih AI yang paling kerap anda gunakan dan ikut barisnya dalam Rajah 3. Yang lain boleh menyusul kemudian.</p></div></div>
+<div class="exhibit"><div class="ex-label">Rajah 3</div><div class="ex-title">Cara setiap AI bersambung dengan Google Drive</div><table class="cmp"><tr><th>AI</th><th>Untuk menyambung</th><th>Perlu tahu</th></tr><tr><td>Claude</td><td>Buka <a href="https://claude.ai/customize/connectors">Customize, kemudian Connectors</a>. Cari Google Drive dan klik Connect. Dalam perbualan, klik +, kemudian Connectors, dan hidupkan Google Drive.</td><td>Boleh digunakan dengan pelan percuma. Dalam susunan saya sendiri, Claude menemui dan membuka nota Obsidian dalam Drive.</td></tr><tr><td>Gemini</td><td>Log masuk dengan akaun Google yang sama. Minta Gemini mencari satu fail dalam Drive anda dan ikut arahan pada skrin.</td><td>History perlu dihidupkan. Google tidak menyenaraikan jenis fail Obsidian (.md) bagi carian Drive. Jika nota tidak dijumpai, klik Add files, kemudian Add from Drive.</td></tr><tr><td>ChatGPT</td><td>Buka Apps atau Plugins, bergantung pada versi anda. Cari Google Drive dan sambungkan.</td><td>Bergantung pada pelan dan negara. Halaman persediaan OpenAI tidak menyebut fail .md, jadi buat ujian dalam langkah 5.</td></tr><tr><td>AI lain</td><td>Salin nota dan tampal ke dalam perbualan.</td><td>Boleh digunakan di mana-mana, tanpa sambungan ke Drive anda.</td></tr></table><div class=src>Daripada halaman bantuan setiap syarikat, dibaca pada Disember 2026. Menu boleh berubah.</div></div>
+<div class="prop"><div class="c">4</div><div style="flex:1;min-width:0"><h4>Tulis satu halaman peraturan <span class="mins">6 min</span></h4><p>Buat nota baharu bernama <b>AI-RULES</b>. Salin teks ini dan ubah mengikut keperluan anda. Selepas itu, tambah <b>[[AI-RULES]]</b> dalam HOME.</p><pre>Baca HOME dahulu, kemudian nota yang perlu sahaja.
+"Current" ialah versi yang sedang digunakan. Hanya saya boleh mengubahnya.
+Cadangkan perubahan dan tunjukkan ayat yang tepat.
+Jangan simpan, pindah atau padam apa-apa sendiri.
+Jika tidak pasti, tulis "perlu disahkan".
+Jangan meneka angka, tarikh atau sumber.
+Jawab dalam Bahasa Malaysia yang mudah.</pre></div></div>
+<div class="prop"><div class="c">5</div><div style="flex:1;min-width:0"><h4>Uji sambungan <span class="mins">4 min</span></h4><p>Semak di <a href="https://drive.google.com">drive.google.com</a> sama ada nota anda sudah sampai. Namanya akan kelihatan sebagai HOME.md, INBOX.md dan seterusnya. Kemudian buka perbualan baharu dan tampal ini:</p><pre>Dalam Google Drive saya, buka AI-RULES.md dan HOME.md
+dalam folder My Brain.
+Kemudian buka nota projek saya dan salin baris "Next"
+tepat seperti yang ditulis.
+Jika ada fail yang tidak dapat dibuka, nyatakan yang mana satu.</pre></div></div>
+<div class="box lesson"><div class="label">Sambungan berjaya apabila</div><p>baris "Next" dalam jawapan itu sama dengan apa yang anda tulis. Jawapan yang sekadar kedengaran betul tidak dikira, kerana AI boleh meneka.</p></div>
+<h2><span class="num">03</span><span>Jika nota anda tidak dijumpai</span></h2>
+<div class="exhibit"><div class="ex-label">Rajah 4</div><div class="ex-title">Cuba mengikut urutan</div><table class="cmp"><tr><th>Semak</th><th>Yang perlu dibuat</th></tr><tr><td>Adakah nota berada di drive.google.com?</td><td>Jika tiada, buka aplikasi Google Drive dalam komputer dan tunggu penyegerakan selesai.</td></tr><tr><td>Adakah akaun Google itu sama?</td><td>Komputer, laman web dan AI mesti menggunakan akaun yang sama.</td></tr><tr><td>Adakah sambungan dihidupkan dalam perbualan ini?</td><td>Dalam Claude, klik +, kemudian Connectors. Dalam ChatGPT atau Gemini, semak sama ada Google Drive masih bersambung.</td></tr><tr><td>Adakah anda memberi nama fail yang penuh?</td><td>Minta "HOME.md", bukan sekadar "nota saya".</td></tr><tr><td>Masih tidak dijumpai?</td><td>Lampirkan atau tampal nota itu. Kerja anda boleh diteruskan sementara masalah lain diselesaikan.</td></tr></table></div>
+<h2><span class="num">04</span><span>Penggunaan harian</span></h2>
+<p>Mulakan perbualan dengan mesej pertama di bawah dan akhiri dengan mesej kedua.</p>
+<pre>Baca AI-RULES.md dan HOME.md dalam Google Drive saya.
+Hari ini saya mengusahakan [projek].</pre>
+<pre>Kerja hari ini selesai. Cadangkan baris "Status" dan "Next"
+yang baharu untuk nota projek saya. Tunjukkan ayatnya. Jangan simpan.</pre>
+<p>Baca cadangannya, betulkan, kemudian tampal sendiri ke dalam Obsidian. Seminit sahaja. Jika AI dibiarkan menyimpan sendiri, ia mungkin menambah salinan kedua nota itu, dan anda terpaksa bertanya semula yang mana satu versi semasa.</p>
+<div class="box watch"><div class="label">Untuk memutuskan sambungan</div><p>Putuskan sambungan Google Drive dalam tetapan AI itu sendiri. Kemudian buka <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> dan buang di situ jika masih tersenarai. Nota anda kekal di tempatnya. Perbualan lama disimpan atau dipadam mengikut peraturan setiap syarikat.</p></div>
+<div class="box mytake"><div class="label">Pandangan saya</div><p>Sambungkan satu AI dan gunakan selama seminggu sebelum menambah yang lain. Jika nota anda sudah lapuk, AI kedua hanya akan mengulangi maklumat lama yang sama.</p><p>Saya menyimpan nota sebagai fail biasa kerana AI yang saya suka tahun ini mungkin bukan yang saya gunakan tahun depan. Nota itu boleh saya bawa bersama.</p></div>
+<div class="follow"><div><b>Dapatkan panduan seterusnya</b><p>Saya berkongsi panduan praktikal dan analisis tentang AI di tempat kerja, pembiayaan perniagaan kecil dan dasar Malaysia. Percuma, dalam BM dan bahasa Inggeris.</p></div><a class="li-btn" href="https://www.linkedin.com/in/azmantaufik/" target="_blank" rel="noopener">Ikuti saya di LinkedIn</a></div>
+<details><summary>Sumber dan kredit</summary><p class="credits">Obsidian dibangunkan oleh pasukan Obsidian. Saya membina nota saya sendiri dengan bantuan Google Gemini dan Claude (Anthropic).</p><ul><li><a href="https://obsidian.md/help/sync-notes">Obsidian Help: Sync your notes across devices</a></li><li><a href="https://support.google.com/drive/answer/2375012">Google Drive Help: Use files offline</a></li><li><a href="https://support.google.com/drive/answer/16631477">Google Drive Help: Drive for desktop, advanced guide</a></li><li><a href="https://claude.com/docs/connectors/google/drive">Claude Docs: Google Drive connector</a></li><li><a href="https://support.google.com/gemini/answer/15229592">Gemini Help: Connect Google Workspace</a></li><li><a href="https://support.google.com/gemini/answer/14903178">Gemini Help: Upload and analyse files</a></li><li><a href="https://help.openai.com/en/articles/10948259">OpenAI Help: Google Drive in ChatGPT</a></li></ul><p class="src">Halaman dibaca pada Disember 2026. Obsidian tidak menyokong Google Drive secara rasmi sebagai cara penyegerakan, dan menasihatkan supaya fail disimpan untuk kegunaan luar talian.</p></details>
+<div class="bio"><div class="avatar">AT</div><p><b>Azman Taufik</b> menulis tentang pembiayaan PMKS, automasi AI untuk perniagaan kecil, serta dasar dan strategi jangka panjang Malaysia.</p></div>
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+<footer><p>Pandangan dalam artikel ini ialah pandangan peribadi saya. Ia tidak mewakili majikan saya atau mana-mana organisasi yang pernah atau sedang saya sertai. Artikel ini tidak berkaitan dengan, tidak disokong oleh dan tidak ditulis bagi pihak mana-mana syarikat atau produk yang disebut. Masa bagi setiap langkah ialah anggaran saya. Maklumat produk diambil daripada sumber awam yang disenaraikan, dan sebarang kesilapan adalah tanggungjawab saya sendiri. Artikel ini bukan nasihat kewangan, pelaburan atau undang-undang.</p><p>Kajian dan penulisan artikel ini dibantu oleh alat AI. Maklumat produk telah disemak dengan sumber yang disenaraikan.</p><p>© 2026 Azman Taufik · Field Notes</p></footer></article></main><script>
+const LINKEDIN_POST_URL = "https://lnkd.in/p/gyGXKB4z";
+(function(){
+  const body = document.body;
+  const btns = document.querySelectorAll('.toggle button');
+  function langFromHash(){ return location.hash.indexOf('#bm') === 0 ? 'bm' : 'en'; }
+  function setLang(l, push){
+    body.classList.remove('bm','en'); body.classList.add(l);
+    document.documentElement.lang = (l === 'bm') ? 'ms' : 'en';
+    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'));
+    if (push) { try { history.replaceState(null, '', '#' + l); } catch (e) {} }
+  }
+  function jump(){
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (id && id !== 'en' && id !== 'bm') { const el = document.getElementById(id); if (el) el.scrollIntoView(); }
+  }
+  btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+  window.addEventListener('hashchange', () => { setLang(langFromHash(), false); jump(); });
+  setLang(langFromHash(), false);
+  window.addEventListener('load', jump);
+  document.querySelectorAll('a[data-li]').forEach(a => {
+    if (LINKEDIN_POST_URL) { a.href = LINKEDIN_POST_URL; a.target = '_blank'; a.rel = 'noopener'; }
+    else { a.style.display = 'none'; }
+  });
+})();
+</script></body></html>
