@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obsidian in 15 Minutes | Learning Series, Azman Taufik</title>
+<meta name="description" content="Been meaning to try Obsidian? A free step-by-step guide by Azman Taufik: three notes, six steps, no account. EN and BM."><meta property="og:type" content="article"><meta property="og:title" content="Obsidian in 15 Minutes"><meta property="og:description" content="Been meaning to try Obsidian? A free step-by-step guide by Azman Taufik: three notes, six steps, no account. EN and BM.">
+<meta property="og:url" content="https://dewatagiri.github.io/learning-series/obsidian-15-minutes/"><meta property="og:image" content="https://dewatagiri.github.io/learning-series/obsidian-15-minutes/cover.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#13263a;--blue:#0b5cad;--red:#b42318;--green:#16794a;--amber:#b54708;--grey:#9aa7b4;--muted:#56677a;--line:#e2e7ee;--bluebg:#eef4fb}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.65}
+body.bm .en,body.en .bm{display:none!important}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+a{color:var(--blue)}
+p{margin:0 0 16px}
+.topbar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:52px}
+.wordmark{font-family:Inter,sans-serif;font-weight:800;font-size:13px;letter-spacing:.16em}
+.wordmark span{color:var(--blue)}
+.toggle{display:flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.toggle button{font-family:Inter,sans-serif;font-size:13px;font-weight:700;border:0;background:#fff;color:var(--muted);padding:6px 12px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.kicker{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:40px 0 12px}
+h1{font-family:Inter,sans-serif;font-weight:800;font-size:46px;line-height:1.08;letter-spacing:-.02em;margin:0 0 16px}
+.standfirst{font-size:20px;line-height:1.5;color:var(--muted);margin:0 0 18px}
+.byline{font-family:Inter,sans-serif;font-size:14px;color:var(--muted);padding-bottom:14px;border-bottom:4px solid var(--ink);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}
+.byline strong{color:var(--ink)}
+.credit{font-family:Inter,sans-serif;font-size:13px;line-height:1.5;color:var(--muted);margin:12px 0 0}
+.li-btn{display:inline-block;font-family:Inter,sans-serif;font-size:13px;font-weight:700;color:#fff;background:var(--blue);padding:8px 14px;border-radius:6px;text-decoration:none;white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0}
+.tile{border:1px solid var(--line);border-top:3px solid var(--grey);padding:12px 12px 10px;font-family:Inter,sans-serif}
+.tile.accent{border-top-color:var(--blue)}.tile.red{border-top-color:var(--red)}
+.tile b{display:block;font-size:25px;font-weight:800;line-height:1.1;margin-bottom:6px}
+.tile.accent b{color:var(--blue)}.tile.red b{color:var(--red)}
+.tile span{display:block;font-size:12.5px;line-height:1.4;color:var(--muted)}
+.box{border-left:6px solid var(--ink);background:#f6f8fa;padding:16px 18px 6px;margin:28px 0}
+.box .label{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:8px}
+.box ul,.box ol{margin:0 0 12px;padding-left:20px}
+.box li{margin-bottom:8px}
+.box.data{border-color:var(--blue);background:#f1f6fc}.box.data .label{color:var(--blue)}
+.box.trap{border-color:var(--red);background:#fcf3f2}.box.trap .label{color:var(--red)}
+.box.lesson{border-color:var(--green);background:#f0f7f2}.box.lesson .label{color:var(--green)}
+.box.watch{border-color:var(--amber);background:#fdf6ee}.box.watch .label{color:var(--amber)}
+.box.call{border:3px solid var(--blue);background:#fff;padding:18px 20px 8px}.box.call .label{color:var(--blue)}
+.box.mytake{border-color:var(--blue);background:var(--ink);color:#fff}.box.mytake .label{color:#9cc3ee}
+.box.over{border:2px dashed var(--blue);background:#fff}.box.over .label{color:var(--blue)}
+.box.method{border-color:var(--grey);background:#fff;border:1px solid var(--line);border-left:6px solid var(--grey);font-family:Inter,sans-serif;font-size:15px;line-height:1.55}
+.box.method .label{color:var(--muted)}
+h2{font-family:Inter,sans-serif;font-size:26px;font-weight:800;line-height:1.2;letter-spacing:-.01em;margin:52px 0 14px;display:flex;gap:12px;align-items:flex-start}
+h2 .num{flex:none;background:var(--blue);color:#fff;font-size:14px;font-weight:800;border-radius:6px;padding:5px 8px;margin-top:3px;line-height:1}
+h3{font-family:Inter,sans-serif;font-size:18px;font-weight:800;margin:30px 0 10px}
+.lead{font-weight:600}
+.exhibit{margin:30px 0;padding:16px 0 12px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);font-family:Inter,sans-serif}
+.ex-label{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.ex-title{font-size:18px;font-weight:800;line-height:1.3;margin:4px 0 14px}
+.src{font-size:12px;line-height:1.5;color:var(--muted);margin-top:12px}
+/* bars */
+.bars{display:grid;gap:14px}
+.bar-row .bl{font-size:14px;font-weight:600;margin-bottom:4px}
+.bar-row .bl small{font-weight:400;color:var(--muted);font-size:12px;margin-left:6px}
+.bar-line{display:flex;align-items:center;gap:10px}
+.bar{height:24px;background:#c9d1da;min-width:2px;flex:none}
+.bar.accent{background:var(--blue)}.bar.red{background:var(--red)}
+.bar-val{font-size:14px;font-weight:800;white-space:nowrap}
+.bar-val.accent{color:var(--blue)}.bar-val.red{color:var(--red)}
+.bar-val span{font-weight:600;color:var(--muted)}
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);margin-left:8px}
+.tl li{position:relative;padding:0 0 16px 22px;font-size:14.5px;line-height:1.5}
+.tl li:before{content:"";position:absolute;left:-9px;top:4px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--grey)}
+.tl li.r:before{border-color:var(--red)}.tl li.b:before{border-color:var(--blue);background:var(--blue)}.tl li.g:before{border-color:var(--green)}.tl li.a:before{border-color:var(--amber)}
+.tl .when{display:block;font-weight:800;font-size:13px;letter-spacing:.04em;color:var(--ink)}
+.tl .who{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+/* checklist table */
+table.chk{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45}
+table.chk th{text-align:left;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--ink);padding:8px 8px 8px 0}
+table.chk td{border-bottom:1px solid var(--line);padding:9px 8px 9px 0;vertical-align:top}
+table.chk td:first-child{font-weight:600;width:34%}
+.no{color:var(--red);font-weight:700}.yes{color:var(--green);font-weight:700}
+.ck{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:6px 0 0}
+.ck div{font-size:14px;line-height:1.45;padding:8px 10px;border:1px solid var(--line);border-left:4px solid var(--red);background:#fff}
+.ck div b{display:block;font-size:13px}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:22px 0}
+.card{border:1px solid var(--line);border-top:4px solid var(--grey);padding:12px 14px;font-size:16px;line-height:1.55}
+.card h4{font-family:Inter,sans-serif;font-size:15.5px;font-weight:800;margin:8px 0 6px}
+.card p{margin:0 0 8px}
+.card.r{border-top-color:var(--red)}.card.a{border-top-color:var(--amber)}.card.g{border-top-color:var(--green)}.card.b{border-top-color:var(--blue)}
+.tag{display:inline-block;font-family:Inter,sans-serif;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:99px;color:#fff}
+.tag.r{background:var(--red)}.tag.a{background:var(--amber)}.tag.g{background:var(--green)}.tag.b{background:var(--blue)}
+.q{background:var(--bluebg);border-left:4px solid var(--blue);padding:12px 16px;margin:10px 0;font-size:17px;line-height:1.55}
+.q .who{display:block;font-family:Inter,sans-serif;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.prop{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.prop .c{flex:none;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-family:Inter,sans-serif;font-weight:800;display:flex;align-items:center;justify-content:center}
+.prop h4{font-family:Inter,sans-serif;font-size:16.5px;font-weight:800;margin:4px 0 6px}
+.prop p{font-size:16.5px;margin:0 0 6px}
+.measure{font-family:Inter,sans-serif;font-size:13.5px;font-weight:700;color:var(--green)}
+table.asks{width:100%;border-collapse:collapse;font-family:Inter,sans-serif;font-size:14.5px;line-height:1.45;margin:18px 0}
+table.asks th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--ink);padding:8px 8px 8px 0}
+table.asks td{border-bottom:1px solid var(--line);padding:10px 8px 10px 0;vertical-align:top}
+table.asks td:first-child{font-weight:700;width:32%}
+details{margin:40px 0 0;border-top:2px solid var(--ink);padding-top:12px;font-family:Inter,sans-serif}
+summary{cursor:pointer;font-weight:800;font-size:16px}
+details .credits{font-size:14px;line-height:1.55;margin:14px 0}
+details ul{font-size:13.5px;line-height:1.5;padding-left:18px}
+details li{margin-bottom:6px}
+details h5{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:18px 0 6px}
+.bio{display:flex;gap:14px;align-items:center;margin:36px 0 18px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:Inter,sans-serif}
+.avatar{flex:none;width:56px;height:56px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.bio p{margin:0;font-size:14.5px;line-height:1.5}
+.bottom-cta{text-align:center;margin:26px 0}
+footer{font-family:Inter,sans-serif;font-size:12.5px;line-height:1.6;color:var(--muted);padding:6px 0 48px}
+footer p{margin:0 0 10px}
+@media (max-width:640px){
+ h1{font-size:33px}.standfirst{font-size:18px}h2{font-size:22px}
+ .tiles{grid-template-columns:repeat(2,1fr)}
+ .ck{grid-template-columns:1fr}
+ table.chk td:first-child{width:38%}
+ table.asks td:first-child{width:38%}
+}
+
+.bar.green{background:var(--green)}.bar-val.green{color:var(--green)}
+.chain{display:grid;gap:0;margin:4px 0 0}
+.step{border:1px solid var(--line);border-left:5px solid var(--blue);padding:10px 14px;background:#fff}
+.step b{display:block;font-size:15px;line-height:1.35}
+.step span{display:block;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.step .pt{color:var(--red);font-weight:600;margin-top:3px}
+.step.vendor{border-left-color:var(--amber)}
+.step.hit{border-left-color:var(--ink);background:#f6f8fa}
+.step.court{border:2px solid var(--red);background:#fcf3f2;margin-top:10px}
+.step.court b{color:var(--red)}
+.arrow{text-align:center;color:var(--grey);font-size:17px;line-height:1;padding:3px 0}
+.axis{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin:6px 0 0;padding-right:22%}
+
+.box.principle{border-color:var(--green);background:#f0f7f2}.box.principle .label{color:var(--green)}
+.box.self{border-color:var(--amber);background:#fdf6ee}.box.self .label{color:var(--amber)}
+.box.self ol{margin:0 0 12px;padding-left:20px}.box.self li{margin-bottom:8px}
+.vis{display:grid;grid-template-columns:1fr 120px 1fr;gap:12px;align-items:center}
+.vis-h{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.vis-app,.vis-bank{border:1px solid var(--line);border-left:4px solid var(--grey);padding:7px 10px;margin-bottom:6px;background:#fff}
+.vis-bank{border-left-color:var(--blue)}
+.vis-app b,.vis-bank b{display:block;font-size:14px}.vis-app span,.vis-bank span{display:block;font-size:12.5px;color:var(--muted);line-height:1.4}
+.vis-person{border:2px solid var(--ink);border-radius:50%;width:110px;height:110px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:14px;margin:auto}
+.vis-total{margin-top:10px;border:2px solid var(--red);background:#fcf3f2;padding:10px 12px;font-size:14px;line-height:1.5}
+.vis-total b{color:var(--red)}
+@media (max-width:640px){.vis{grid-template-columns:1fr}.vis-person{width:auto;height:auto;border-radius:8px;padding:8px}}
+
+h2,.series a{scroll-margin-top:64px}
+.series{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:24px 0 8px}
+.series a{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--blue);padding:10px 12px;font-family:Inter,sans-serif;font-size:14.5px;font-weight:700;line-height:1.35}
+.series a b{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:3px}
+.grp{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin:10px 0 6px}
+.grp.rx{color:var(--green);margin-top:16px}
+.step.rx{border-left-color:var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
+.chips span{font-family:Inter,sans-serif;font-size:13.5px;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:5px 12px;background:#fff}
+.chips span:nth-child(6){border-color:var(--green);color:var(--green)}
+.chips span:nth-child(2){border-color:var(--blue);color:var(--blue)}
+
+pre{font-family:ui-monospace,Consolas,monospace;font-size:14px;line-height:1.55;white-space:pre-wrap;background:#f6f8fa;border:1px solid var(--line);padding:14px 16px;margin:14px 0 20px}
+table.cmp{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.45}
+table.cmp th{text-align:left;padding:9px 10px;font-size:13px;border-bottom:2px solid var(--ink)}
+table.cmp td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+table.cmp td:first-child{font-weight:700;width:27%;padding-left:0}
+table.cmp th:first-child{padding-left:0}
+.cr{background:#fcf3f2}.cg{background:#f0f7f2}
+.cards.two{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.card .tag{margin-bottom:10px}
+.byline{margin-bottom:26px}.mins{font-size:12px;font-weight:700;color:var(--green);background:#f0f7f2;border-radius:99px;padding:3px 9px;margin-left:6px;white-space:nowrap}.prop pre{margin:8px 0 6px}.strip{display:flex;gap:4px}.strip div{background:var(--bluebg);border-top:4px solid var(--blue);padding:9px 7px;font-size:12.5px;line-height:1.35;min-width:0}.strip b,.strip span{display:block}
+@media (max-width:640px){.strip{display:grid;grid-template-columns:repeat(3,1fr)}}
+.flow{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;align-items:center}
+.flow .n{border:1px solid var(--line);border-top:4px solid var(--blue);padding:12px;font-size:13.5px;line-height:1.45;align-self:stretch}
+.flow .n b{display:block;font-size:15px}.flow .n.g{border-top-color:var(--green)}.flow .n.k{border-top-color:var(--ink);background:#f6f8fa}
+.flow i{font-style:normal;text-align:center;color:var(--muted);font-size:18px}
+.card ul{margin:0 0 6px;padding-left:18px}.card li{margin-bottom:7px}
+@media (max-width:640px){.flow{grid-template-columns:1fr}.flow i{transform:rotate(90deg);padding:4px 0}table.cmp td:first-child{width:25%}table.cmp td,table.cmp th{padding-left:7px;padding-right:7px}}
+</style></head><body class="en">
+<div class="topbar"><div class="wrap"><div class="wordmark">FIELD <span>NOTES</span></div><div class="toggle" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="bm" aria-pressed="false">BM</button></div></div></div>
+<main class="wrap">
+<article class="en" lang="en">
+<div class="kicker">Learning Series · AI at work</div>
+<h1>Obsidian in 15 Minutes</h1>
+<p class="standfirst">For anyone who has been meaning to try it and never got round to it. A free guide: three notes, six steps, no account.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · December 2026 · 5 min read</span><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+<p>Hey, how many of you have wanted to try Obsidian but never had the time? Give me about 15 minutes and I will guide you through it, step by step.</p>
+<p>This is the setup I use for my own work: a business, books, articles and research, all in one folder that more than one AI can read. I have cut it down to what you need on day one. It is free, so use it and pass it on.</p>
+<p>Obsidian is a free app that opens a folder of short notes. You write in it, and an AI can read the same notes, so you do not have to explain your work again in every new chat.</p>
+<div class="box "><div class="label">What you need</div><ul><li>A computer with internet</li><li>One project you are working on now</li><li>No payment and no account</li></ul></div>
+<h2><span class="num">01</span><span>The 15 minutes</span></h2>
+<div class="exhibit"><div class="ex-label">Exhibit 1</div><div class="ex-title">Six steps and how long to give each one</div><div class="strip"><div style="flex:4 1 0"><b>4 min</b><span>1. Install</span></div><div style="flex:2 1 0"><b>2 min</b><span>2. Vault</span></div><div style="flex:2 1 0"><b>2 min</b><span>3. 3 notes</span></div><div style="flex:4 1 0"><b>4 min</b><span>4. Fill in</span></div><div style="flex:1 1 0"><b>1 min</b><span>5. Link</span></div><div style="flex:2 1 0"><b>2 min</b><span>6. Tell AI</span></div></div><div class=src>My estimate for someone following this page. A first-timer or a slow download may need 20 minutes. Installing Google Drive or connecting an AI to it is extra.</div></div>
+<div class="prop"><div class="c">1</div><div style="flex:1;min-width:0"><h4>Install Obsidian <span class="mins">4 min</span></h4><p>Go to <a href="https://obsidian.md">obsidian.md</a>, download it and install. Accept the folder it suggests. If you see a login, close it.</p></div></div>
+<div class="prop"><div class="c">2</div><div style="flex:1;min-width:0"><h4>Create a vault <span class="mins">2 min</span></h4><p>A vault is just a folder for your notes. Click <b>Create</b> beside "Create new vault". Name it <b>My Brain</b>. Click <b>Browse</b> and choose Documents, then click <b>Create</b>.</p><p>If Google Drive is already installed on your computer, choose a folder there instead, so that AIs connected to your Drive can read the notes. If not, Documents is fine for now.</p></div></div>
+<div class="prop"><div class="c">3</div><div style="flex:1;min-width:0"><h4>Make three notes <span class="mins">2 min</span></h4><p>Press <b>Ctrl + N</b> for a new note (<b>Cmd + N</b> on a Mac) and type its name at the top. Do it three times: <b>HOME</b>, <b>INBOX</b>, and the name of your project. It saves by itself.</p></div></div>
+<div class="prop"><div class="c">4</div><div style="flex:1;min-width:0"><h4>Fill in the project note <span class="mins">4 min</span></h4><p>Copy these lines into it and complete them. Leave out what you do not know.</p><pre>Current:  which version is in use now
+Status:   where it stands
+Next:     one action, one date
+Files:    link to the folder
+Old:      versions to ignore</pre></div></div>
+<div class="prop"><div class="c">5</div><div style="flex:1;min-width:0"><h4>Link them from HOME <span class="mins">1 min</span></h4><p>Open HOME and type this, using your own project name. Each one becomes a link you can click.</p><pre>[[INBOX]]
+[[My project]]</pre></div></div>
+<div class="prop"><div class="c">6</div><div style="flex:1;min-width:0"><h4>Tell your AI <span class="mins">2 min</span></h4><p>If the AI can open the folder, start with this. If it cannot, paste the project note into the chat.</p><pre>Read the HOME note in my notes folder, then the project note I name.
+Do not change anything without asking me.
+If you are not sure, write "to confirm" and do not guess.</pre></div></div>
+<div class="box lesson"><div class="label">You are done when</div><p>you click your project name in HOME and the project note opens.</p></div>
+<h2><span class="num">02</span><span>If you get stuck</span></h2>
+<p>Most of the trouble happens on the opening screens, before you write a single note. Look at which screen you are on, then do what the table says.</p>
+<div class="exhibit"><div class="ex-label">Exhibit 2</div><div class="ex-title">What you see and what to do</div><table class="cmp"><tr><th class="">What you see</th><th class="">What to do</th></tr><tr><td>Email and password</td><td>Close it. You do not need an account.</td></tr><tr><td>"Create new vault"</td><td>Click Create. This is the one for a first-timer.</td></tr><tr><td>"Vault name" and "Browse"</td><td>Type a name, choose a place, click Create.</td></tr><tr><td>"Open folder as vault"</td><td>Only if you already have a folder of notes.</td></tr></table></div>
+<h2><span class="num">03</span><span>After today</span></h2>
+<p>Any idea that comes up goes into INBOX, one line each. Do not sort it. On Sunday, spend about ten minutes: move each line to its project or delete it, then update Status and Next.</p>
+<h2><span class="num">04</span><span>Is it worth your 15 minutes?</span></h2>
+<div class="exhibit"><div class="ex-label">Exhibit 3</div><div class="ex-title">What changes from day to day</div><table class="cmp"><tr><th class=""></th><th class="cr">Without it</th><th class="cg">With it</th></tr><tr><td>Current version</td><td>Search the file names and guess</td><td>One "Current" line in the project note</td></tr><tr><td>New idea</td><td>Lost in a chat</td><td>One line in a note called INBOX</td></tr><tr><td>New AI chat</td><td>Explain everything again</td><td>"Read my HOME note first"</td></tr><tr><td>Changing to another AI</td><td>Start from zero</td><td>Same notes, different AI</td></tr><tr><td>What to do next</td><td>Depends on memory</td><td>One "Next" line with a date</td></tr></table></div>
+<div class="cards"><div class="card g"><span class="tag g">Pros</span><ul><li>The app is free and needs no account.</li><li>The notes are ordinary files. Leave the app and you still have them.</li><li>It works without internet once the files are on your computer.</li><li>Any AI that can open the folder can use the notes.</li></ul></div><div class="card r"><span class="tag r">Cons</span><ul><li>It takes time to learn.</li><li>Two people cannot type in one note together, as they can in Google Docs.</li><li>You arrange the syncing. Obsidian sells its own for US$4 to US$5 a month.</li><li>On an iPhone, syncing through Google Drive is not officially supported.</li><li>The notes go stale if you skip the weekly update.</li></ul></div></div>
+<div class="box watch"><div class="label">You may not need this</div><p>If you have one project and use one AI, keep a single Google Doc. If your team edits together, use Google Docs or Notion. If the work is mostly numbers, use a spreadsheet.</p></div>
+<h2><span class="num">05</span><span>Four rules I follow</span></h2>
+<div class="cards two"><div class="card b"><h4>Check the plan against real files</h4><p>An AI can suggest a neat structure that repeats what you already have. Have it look at your files first.</p></div><div class="card b"><h4>Do not rely on a "private" label</h4><p>Any AI connected to the folder can read everything in it, whatever the label says.</p></div><div class="card b"><h4>Keep one current version</h4><p>Name it in the project note. Everything else is old, however new the file name looks.</p></div><div class="card b"><h4>Keep one job in one chat</h4><p>Split a job across two chats and an instruction will go to the wrong one.</p></div></div>
+<div class="box trap"><div class="label">Keep these out of the folder</div><p>Passwords, IC and bank numbers, client names and employer papers. A shared folder is useful because AIs can read it, and that is the same reason to be careful. An AI model that runs on your own computer, through a program such as Ollama, is one option for private notes, as long as the notes are kept outside the shared folder and the model is not a cloud one.</p></div>
+<div class="box mytake"><div class="label">My take</div><p>The "Current" and "Next" lines do most of the work. If you never open Obsidian again, copy those two lines into whatever you use now.</p><p>An AI is only as useful as what you give it to read. Spend time on the notes before you spend it on prompts.</p></div>
+<details><summary>Sources and credits</summary><p class="credits">Obsidian is made by the Obsidian team. I planned and built my own notes with help from Google Gemini and Claude (Anthropic).</p><ul><li><a href="https://obsidian.md/pricing">Obsidian: Pricing</a></li><li><a href="https://obsidian.md/help/data-storage">Obsidian Help: How Obsidian stores data</a></li><li><a href="https://obsidian.md/help/sync-notes">Obsidian Help: Sync your notes across devices</a></li><li><a href="https://learn.g2.com/obsidian-vs-notion">G2: Obsidian vs. Notion</a></li><li><a href="https://docs.ollama.com/cloud">Ollama: Cloud models</a></li><li><a href="https://registry.ollama.ai/privacy">Ollama: Privacy policy</a></li></ul><p class="src">Pages read in December 2026. Prices and features can change.</p></details>
+<div class="bio"><div class="avatar">AT</div><p><b>Azman Taufik</b> writes about MSME financing, AI automation for small businesses, and long-term policy and strategy for Malaysia.</p></div>
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+<footer><p>The views in this article are my own. They do not represent the views of my employer or any organisation I am, or have been, associated with. This article is not affiliated with, endorsed by or written on behalf of any company or product mentioned. The step times are my estimates. Product facts come from the public sources listed above, and any errors are mine. Nothing here is financial, investment or legal advice.</p><p>Research and drafting were assisted by AI tools. Product facts were checked against the sources listed.</p><p>© 2026 Azman Taufik · Field Notes</p></footer></article><article class="bm" lang="ms">
+<div class="kicker">Siri Pembelajaran · AI di tempat kerja</div>
+<h1>Obsidian dalam 15 Minit</h1>
+<p class="standfirst">Untuk anda yang sudah lama hendak mencuba tetapi belum sempat. Panduan percuma: tiga nota, enam langkah, tidak perlu akaun.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · Disember 2026 · 5 minit bacaan</span><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+<p>Hai, siapa di sini sudah lama hendak mencuba Obsidian tetapi asyik tiada masa? Beri saya kira-kira 15 minit dan saya akan tunjukkan langkah demi langkah.</p>
+<p>Inilah susunan yang saya gunakan untuk kerja saya sendiri: perniagaan, buku, artikel dan penyelidikan, semuanya dalam satu folder yang boleh dibaca oleh lebih daripada satu AI. Saya sudah ringkaskan kepada apa yang anda perlukan pada hari pertama. Panduan ini percuma, jadi gunakan dan kongsikan.</p>
+<p>Obsidian ialah aplikasi percuma yang membuka folder berisi nota pendek. Anda menulis di dalamnya, dan AI boleh membaca nota yang sama. Jadi anda tidak perlu menerangkan kerja anda semula dalam setiap perbualan baharu.</p>
+<div class="box "><div class="label">Yang anda perlukan</div><ul><li>Komputer yang ada internet</li><li>Satu projek yang sedang anda usahakan</li><li>Tidak perlu bayar dan tidak perlu akaun</li></ul></div>
+<h2><span class="num">01</span><span>15 minit itu</span></h2>
+<div class="exhibit"><div class="ex-label">Rajah 1</div><div class="ex-title">Enam langkah dan masa bagi setiap satu</div><div class="strip"><div style="flex:4 1 0"><b>4 min</b><span>1. Pasang</span></div><div style="flex:2 1 0"><b>2 min</b><span>2. Vault</span></div><div style="flex:2 1 0"><b>2 min</b><span>3. 3 nota</span></div><div style="flex:4 1 0"><b>4 min</b><span>4. Isi</span></div><div style="flex:1 1 0"><b>1 min</b><span>5. Pautkan</span></div><div style="flex:2 1 0"><b>2 min</b><span>6. Beritahu AI</span></div></div><div class=src>Anggaran saya bagi sesiapa yang mengikut halaman ini. Pengguna kali pertama, atau muat turun yang perlahan, mungkin memerlukan 20 minit. Memasang Google Drive atau menyambungkannya dengan AI mengambil masa tambahan.</div></div>
+<div class="prop"><div class="c">1</div><div style="flex:1;min-width:0"><h4>Pasang Obsidian <span class="mins">4 min</span></h4><p>Pergi ke <a href="https://obsidian.md">obsidian.md</a>, muat turun dan pasang. Terima folder yang dicadangkan. Jika ruang log masuk muncul, tutup sahaja.</p></div></div>
+<div class="prop"><div class="c">2</div><div style="flex:1;min-width:0"><h4>Cipta vault <span class="mins">2 min</span></h4><p>Vault hanyalah folder untuk nota anda. Klik <b>Create</b> di sebelah "Create new vault". Namakan <b>My Brain</b>. Klik <b>Browse</b> dan pilih Documents, kemudian klik <b>Create</b>.</p><p>Jika Google Drive sudah dipasang dalam komputer anda, pilih folder di situ supaya AI yang bersambung dengan Drive anda boleh membaca nota tersebut. Jika belum, gunakan Documents dahulu.</p></div></div>
+<div class="prop"><div class="c">3</div><div style="flex:1;min-width:0"><h4>Buat tiga nota <span class="mins">2 min</span></h4><p>Tekan <b>Ctrl + N</b> untuk nota baharu (<b>Cmd + N</b> di Mac) dan taip namanya di bahagian atas. Buat tiga kali: <b>HOME</b>, <b>INBOX</b> dan nama projek anda. Nota disimpan secara automatik.</p></div></div>
+<div class="prop"><div class="c">4</div><div style="flex:1;min-width:0"><h4>Isi nota projek <span class="mins">4 min</span></h4><p>Salin baris ini ke dalamnya dan lengkapkan. Biarkan kosong jika tidak tahu.</p><pre>Current:  versi yang digunakan sekarang
+Status:   kedudukan semasa
+Next:     satu tindakan, satu tarikh
+Files:    pautan ke folder
+Old:      versi yang tidak dipakai lagi</pre></div></div>
+<div class="prop"><div class="c">5</div><div style="flex:1;min-width:0"><h4>Pautkan dari HOME <span class="mins">1 min</span></h4><p>Buka HOME dan taip ini, dengan nama projek anda sendiri. Setiap satu akan menjadi pautan yang boleh diklik.</p><pre>[[INBOX]]
+[[Projek saya]]</pre></div></div>
+<div class="prop"><div class="c">6</div><div style="flex:1;min-width:0"><h4>Beritahu AI anda <span class="mins">2 min</span></h4><p>Jika AI boleh membuka folder itu, mulakan dengan ini. Jika tidak, tampal nota projek ke dalam perbualan.</p><pre>Baca nota HOME dalam folder nota saya, kemudian nota projek yang saya sebut.
+Jangan ubah apa-apa tanpa bertanya kepada saya.
+Jika tidak pasti, tulis "perlu disahkan" dan jangan meneka.</pre></div></div>
+<div class="box lesson"><div class="label">Anda sudah selesai apabila</div><p>anda mengklik nama projek dalam HOME dan nota projek terbuka.</p></div>
+<h2><span class="num">02</span><span>Jika anda tersekat</span></h2>
+<p>Masalah biasanya timbul pada skrin pembukaan, sebelum anda menulis satu nota pun. Kenal pasti skrin yang dipaparkan, kemudian ikut jadual ini.</p>
+<div class="exhibit"><div class="ex-label">Rajah 2</div><div class="ex-title">Yang anda lihat dan yang perlu dibuat</div><table class="cmp"><tr><th class="">Yang anda lihat</th><th class="">Yang perlu dibuat</th></tr><tr><td>E-mel dan kata laluan</td><td>Tutup. Anda tidak memerlukan akaun.</td></tr><tr><td>"Create new vault"</td><td>Klik Create. Inilah pilihan untuk kali pertama.</td></tr><tr><td>"Vault name" dan "Browse"</td><td>Taip nama, pilih lokasi, klik Create.</td></tr><tr><td>"Open folder as vault"</td><td>Hanya jika anda sudah ada folder berisi nota.</td></tr></table></div>
+<h2><span class="num">03</span><span>Selepas hari ini</span></h2>
+<p>Apa sahaja idea yang muncul, masukkan ke dalam INBOX, satu baris setiap satu. Tidak perlu disusun. Pada hari Ahad, luangkan kira-kira sepuluh minit: pindahkan setiap baris ke projeknya atau padamkan, kemudian kemas kini Status dan Next.</p>
+<h2><span class="num">04</span><span>Berbaloikah 15 minit anda?</span></h2>
+<div class="exhibit"><div class="ex-label">Rajah 3</div><div class="ex-title">Apa yang berubah dalam kerja harian</div><table class="cmp"><tr><th class=""></th><th class="cr">Tanpanya</th><th class="cg">Dengannya</th></tr><tr><td>Versi semasa</td><td>Cari nama fail dan teka</td><td>Satu baris "Current" dalam nota projek</td></tr><tr><td>Idea baharu</td><td>Hilang dalam perbualan</td><td>Satu baris dalam nota bernama INBOX</td></tr><tr><td>Perbualan AI baharu</td><td>Terangkan semuanya semula</td><td>"Baca nota HOME saya dahulu"</td></tr><tr><td>Bertukar kepada AI lain</td><td>Bermula dari kosong</td><td>Nota sama, AI berbeza</td></tr><tr><td>Kerja seterusnya</td><td>Bergantung pada ingatan</td><td>Satu baris "Next" berserta tarikh</td></tr></table></div>
+<div class="cards"><div class="card g"><span class="tag g">Kelebihan</span><ul><li>Aplikasinya percuma dan tidak memerlukan akaun.</li><li>Nota ialah fail biasa. Jika anda berhenti menggunakan aplikasi ini, nota masih ada.</li><li>Boleh digunakan tanpa internet apabila fail sudah berada dalam komputer.</li><li>Mana-mana AI yang boleh membuka folder itu boleh menggunakan nota anda.</li></ul></div><div class="card r"><span class="tag r">Kekurangan</span><ul><li>Perlu masa untuk belajar.</li><li>Dua orang tidak boleh menaip serentak dalam satu nota seperti di Google Docs.</li><li>Penyegerakan perlu diatur sendiri. Obsidian menjual perkhidmatannya pada harga US$4 hingga US$5 sebulan.</li><li>Di iPhone, penyegerakan melalui Google Drive tidak disokong secara rasmi.</li><li>Nota menjadi lapuk jika anda tidak mengemas kininya setiap minggu.</li></ul></div></div>
+<div class="box watch"><div class="label">Anda mungkin tidak memerlukannya</div><p>Jika anda ada satu projek dan menggunakan satu AI, simpan sahaja satu Google Doc. Jika pasukan anda menyunting bersama-sama, gunakan Google Docs atau Notion. Jika kerja anda kebanyakannya melibatkan angka, gunakan hamparan.</p></div>
+<h2><span class="num">05</span><span>Empat peraturan yang saya ikut</span></h2>
+<div class="cards two"><div class="card b"><h4>Semak pelan dengan fail sebenar</h4><p>AI boleh mencadangkan susunan yang kemas tetapi mengulangi apa yang sudah ada. Minta AI melihat fail anda dahulu.</p></div><div class="card b"><h4>Jangan bergantung pada label "peribadi"</h4><p>Mana-mana AI yang bersambung dengan folder itu boleh membaca semua isinya, walau apa pun labelnya.</p></div><div class="card b"><h4>Simpan satu versi semasa</h4><p>Namakan versi itu dalam nota projek. Yang lain dikira lama, walaupun nama failnya nampak baharu.</p></div><div class="card b"><h4>Satu kerja, satu perbualan</h4><p>Jika satu kerja dipecahkan kepada dua perbualan, arahan anda mudah tersalah tempat.</p></div></div>
+<div class="box trap"><div class="label">Jangan simpan ini dalam folder</div><p>Kata laluan, nombor kad pengenalan dan bank, nama pelanggan serta dokumen majikan. Folder ini berguna kerana AI boleh membacanya, dan atas sebab yang sama kita perlu berhati-hati. Model AI yang berjalan dalam komputer sendiri, melalui program seperti Ollama, ialah satu pilihan untuk nota peribadi. Syaratnya, nota itu disimpan di luar folder yang dikongsi dan model itu bukan model awan.</p></div>
+<div class="box mytake"><div class="label">Pandangan saya</div><p>Baris "Current" dan "Next" paling banyak membantu. Jika anda tidak membuka Obsidian lagi selepas ini, salin sahaja dua baris itu ke tempat anda menyimpan nota sekarang.</p><p>AI hanya berguna setakat bahan yang anda berikan untuk dibaca. Kemaskan nota dahulu, kemudian barulah fikirkan arahan kepada AI.</p></div>
+<details><summary>Sumber dan kredit</summary><p class="credits">Obsidian dibangunkan oleh pasukan Obsidian. Saya merancang dan membina nota saya sendiri dengan bantuan Google Gemini dan Claude (Anthropic).</p><ul><li><a href="https://obsidian.md/pricing">Obsidian: Pricing</a></li><li><a href="https://obsidian.md/help/data-storage">Obsidian Help: How Obsidian stores data</a></li><li><a href="https://obsidian.md/help/sync-notes">Obsidian Help: Sync your notes across devices</a></li><li><a href="https://learn.g2.com/obsidian-vs-notion">G2: Obsidian vs. Notion</a></li><li><a href="https://docs.ollama.com/cloud">Ollama: Cloud models</a></li><li><a href="https://registry.ollama.ai/privacy">Ollama: Privacy policy</a></li></ul><p class="src">Halaman dibaca pada Disember 2026. Harga dan ciri boleh berubah.</p></details>
+<div class="bio"><div class="avatar">AT</div><p><b>Azman Taufik</b> menulis tentang pembiayaan PMKS, automasi AI untuk perniagaan kecil, serta dasar dan strategi jangka panjang Malaysia.</p></div>
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+<footer><p>Pandangan dalam artikel ini ialah pandangan peribadi saya. Ia tidak mewakili majikan saya atau mana-mana organisasi yang pernah atau sedang saya sertai. Artikel ini tidak berkaitan dengan, tidak disokong oleh dan tidak ditulis bagi pihak mana-mana syarikat atau produk yang disebut. Masa bagi setiap langkah ialah anggaran saya. Maklumat produk diambil daripada sumber awam yang disenaraikan, dan sebarang kesilapan adalah tanggungjawab saya sendiri. Artikel ini bukan nasihat kewangan, pelaburan atau undang-undang.</p><p>Kajian dan penulisan artikel ini dibantu oleh alat AI. Maklumat produk telah disemak dengan sumber yang disenaraikan.</p><p>© 2026 Azman Taufik · Field Notes</p></footer></article></main><script>
+const LINKEDIN_POST_URL = "";
+(function(){
+  const body = document.body;
+  const btns = document.querySelectorAll('.toggle button');
+  function langFromHash(){ return location.hash.indexOf('#bm') === 0 ? 'bm' : 'en'; }
+  function setLang(l, push){
+    body.classList.remove('bm','en'); body.classList.add(l);
+    document.documentElement.lang = (l === 'bm') ? 'ms' : 'en';
+    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'));
+    if (push) { try { history.replaceState(null, '', '#' + l); } catch (e) {} }
+  }
+  function jump(){
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (id && id !== 'en' && id !== 'bm') { const el = document.getElementById(id); if (el) el.scrollIntoView(); }
+  }
+  btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+  window.addEventListener('hashchange', () => { setLang(langFromHash(), false); jump(); });
+  setLang(langFromHash(), false);
+  window.addEventListener('load', jump);
+  document.querySelectorAll('a[data-li]').forEach(a => {
+    if (LINKEDIN_POST_URL) { a.href = LINKEDIN_POST_URL; a.target = '_blank'; a.rel = 'noopener'; }
+    else { a.style.display = 'none'; }
+  });
+})();
+</script></body></html>
