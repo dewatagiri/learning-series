@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obsidian on One Page | Learning Series, Azman Taufik</title>
+<meta name="description" content="Part 3 of a free guide by Azman Taufik: a one-page Obsidian cheat sheet to print. EN and BM."><meta property="og:type" content="article"><meta property="og:title" content="Obsidian on One Page"><meta property="og:description" content="Part 3 of a free guide by Azman Taufik: a one-page Obsidian cheat sheet to print. EN and BM.">
+<meta property="og:url" content="https://dewatagiri.github.io/learning-series/obsidian-cheat-sheet/"><meta property="og:image" content="https://dewatagiri.github.io/learning-series/obsidian-cheat-sheet/cover.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#13263a;--blue:#0b5cad;--red:#b42318;--green:#16794a;--amber:#b54708;--grey:#9aa7b4;--muted:#56677a;--line:#e2e7ee;--bluebg:#eef4fb}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.65}
+body.bm .en,body.en .bm{display:none!important}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+a{color:var(--blue)}
+p{margin:0 0 16px}
+.topbar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:52px}
+.wordmark{font-family:Inter,sans-serif;font-weight:800;font-size:13px;letter-spacing:.16em}
+.wordmark span{color:var(--blue)}
+.toggle{display:flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.toggle button{font-family:Inter,sans-serif;font-size:13px;font-weight:700;border:0;background:#fff;color:var(--muted);padding:6px 12px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.kicker{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:40px 0 12px}
+h1{font-family:Inter,sans-serif;font-weight:800;font-size:46px;line-height:1.08;letter-spacing:-.02em;margin:0 0 16px}
+.standfirst{font-size:20px;line-height:1.5;color:var(--muted);margin:0 0 18px}
+.byline{font-family:Inter,sans-serif;font-size:14px;color:var(--muted);padding-bottom:14px;border-bottom:4px solid var(--ink);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}
+.byline strong{color:var(--ink)}
+.credit{font-family:Inter,sans-serif;font-size:13px;line-height:1.5;color:var(--muted);margin:12px 0 0}
+.li-btn{display:inline-block;font-family:Inter,sans-serif;font-size:13px;font-weight:700;color:#fff;background:var(--blue);padding:8px 14px;border-radius:6px;text-decoration:none;white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0}
+.tile{border:1px solid var(--line);border-top:3px solid var(--grey);padding:12px 12px 10px;font-family:Inter,sans-serif}
+.tile.accent{border-top-color:var(--blue)}.tile.red{border-top-color:var(--red)}
+.tile b{display:block;font-size:25px;font-weight:800;line-height:1.1;margin-bottom:6px}
+.tile.accent b{color:var(--blue)}.tile.red b{color:var(--red)}
+.tile span{display:block;font-size:12.5px;line-height:1.4;color:var(--muted)}
+.box{border-left:6px solid var(--ink);background:#f6f8fa;padding:16px 18px 6px;margin:28px 0}
+.box .label{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:8px}
+.box ul,.box ol{margin:0 0 12px;padding-left:20px}
+.box li{margin-bottom:8px}
+.box.data{border-color:var(--blue);background:#f1f6fc}.box.data .label{color:var(--blue)}
+.box.trap{border-color:var(--red);background:#fcf3f2}.box.trap .label{color:var(--red)}
+.box.lesson{border-color:var(--green);background:#f0f7f2}.box.lesson .label{color:var(--green)}
+.box.watch{border-color:var(--amber);background:#fdf6ee}.box.watch .label{color:var(--amber)}
+.box.call{border:3px solid var(--blue);background:#fff;padding:18px 20px 8px}.box.call .label{color:var(--blue)}
+.box.mytake{border-color:var(--blue);background:var(--ink);color:#fff}.box.mytake .label{color:#9cc3ee}
+.box.over{border:2px dashed var(--blue);background:#fff}.box.over .label{color:var(--blue)}
+.box.method{border-color:var(--grey);background:#fff;border:1px solid var(--line);border-left:6px solid var(--grey);font-family:Inter,sans-serif;font-size:15px;line-height:1.55}
+.box.method .label{color:var(--muted)}
+h2{font-family:Inter,sans-serif;font-size:26px;font-weight:800;line-height:1.2;letter-spacing:-.01em;margin:52px 0 14px;display:flex;gap:12px;align-items:flex-start}
+h2 .num{flex:none;background:var(--blue);color:#fff;font-size:14px;font-weight:800;border-radius:6px;padding:5px 8px;margin-top:3px;line-height:1}
+h3{font-family:Inter,sans-serif;font-size:18px;font-weight:800;margin:30px 0 10px}
+.lead{font-weight:600}
+.exhibit{margin:30px 0;padding:16px 0 12px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);font-family:Inter,sans-serif}
+.ex-label{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.ex-title{font-size:18px;font-weight:800;line-height:1.3;margin:4px 0 14px}
+.src{font-size:12px;line-height:1.5;color:var(--muted);margin-top:12px}
+/* bars */
+.bars{display:grid;gap:14px}
+.bar-row .bl{font-size:14px;font-weight:600;margin-bottom:4px}
+.bar-row .bl small{font-weight:400;color:var(--muted);font-size:12px;margin-left:6px}
+.bar-line{display:flex;align-items:center;gap:10px}
+.bar{height:24px;background:#c9d1da;min-width:2px;flex:none}
+.bar.accent{background:var(--blue)}.bar.red{background:var(--red)}
+.bar-val{font-size:14px;font-weight:800;white-space:nowrap}
+.bar-val.accent{color:var(--blue)}.bar-val.red{color:var(--red)}
+.bar-val span{font-weight:600;color:var(--muted)}
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);margin-left:8px}
+.tl li{position:relative;padding:0 0 16px 22px;font-size:14.5px;line-height:1.5}
+.tl li:before{content:"";position:absolute;left:-9px;top:4px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--grey)}
+.tl li.r:before{border-color:var(--red)}.tl li.b:before{border-color:var(--blue);background:var(--blue)}.tl li.g:before{border-color:var(--green)}.tl li.a:before{border-color:var(--amber)}
+.tl .when{display:block;font-weight:800;font-size:13px;letter-spacing:.04em;color:var(--ink)}
+.tl .who{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+/* checklist table */
+table.chk{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45}
+table.chk th{text-align:left;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--ink);padding:8px 8px 8px 0}
+table.chk td{border-bottom:1px solid var(--line);padding:9px 8px 9px 0;vertical-align:top}
+table.chk td:first-child{font-weight:600;width:34%}
+.no{color:var(--red);font-weight:700}.yes{color:var(--green);font-weight:700}
+.ck{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:6px 0 0}
+.ck div{font-size:14px;line-height:1.45;padding:8px 10px;border:1px solid var(--line);border-left:4px solid var(--red);background:#fff}
+.ck div b{display:block;font-size:13px}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:22px 0}
+.card{border:1px solid var(--line);border-top:4px solid var(--grey);padding:12px 14px;font-size:16px;line-height:1.55}
+.card h4{font-family:Inter,sans-serif;font-size:15.5px;font-weight:800;margin:8px 0 6px}
+.card p{margin:0 0 8px}
+.card.r{border-top-color:var(--red)}.card.a{border-top-color:var(--amber)}.card.g{border-top-color:var(--green)}.card.b{border-top-color:var(--blue)}
+.tag{display:inline-block;font-family:Inter,sans-serif;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:99px;color:#fff}
+.tag.r{background:var(--red)}.tag.a{background:var(--amber)}.tag.g{background:var(--green)}.tag.b{background:var(--blue)}
+.q{background:var(--bluebg);border-left:4px solid var(--blue);padding:12px 16px;margin:10px 0;font-size:17px;line-height:1.55}
+.q .who{display:block;font-family:Inter,sans-serif;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.prop{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.prop .c{flex:none;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-family:Inter,sans-serif;font-weight:800;display:flex;align-items:center;justify-content:center}
+.prop h4{font-family:Inter,sans-serif;font-size:16.5px;font-weight:800;margin:4px 0 6px}
+.prop p{font-size:16.5px;margin:0 0 6px}
+.measure{font-family:Inter,sans-serif;font-size:13.5px;font-weight:700;color:var(--green)}
+table.asks{width:100%;border-collapse:collapse;font-family:Inter,sans-serif;font-size:14.5px;line-height:1.45;margin:18px 0}
+table.asks th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--ink);padding:8px 8px 8px 0}
+table.asks td{border-bottom:1px solid var(--line);padding:10px 8px 10px 0;vertical-align:top}
+table.asks td:first-child{font-weight:700;width:32%}
+details{margin:40px 0 0;border-top:2px solid var(--ink);padding-top:12px;font-family:Inter,sans-serif}
+summary{cursor:pointer;font-weight:800;font-size:16px}
+details .credits{font-size:14px;line-height:1.55;margin:14px 0}
+details ul{font-size:13.5px;line-height:1.5;padding-left:18px}
+details li{margin-bottom:6px}
+details h5{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:18px 0 6px}
+.bio{display:flex;gap:14px;align-items:center;margin:36px 0 18px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:Inter,sans-serif}
+.avatar{flex:none;width:56px;height:56px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.bio p{margin:0;font-size:14.5px;line-height:1.5}
+.bottom-cta{text-align:center;margin:26px 0}
+footer{font-family:Inter,sans-serif;font-size:12.5px;line-height:1.6;color:var(--muted);padding:6px 0 48px}
+footer p{margin:0 0 10px}
+@media (max-width:640px){
+ h1{font-size:33px}.standfirst{font-size:18px}h2{font-size:22px}
+ .tiles{grid-template-columns:repeat(2,1fr)}
+ .ck{grid-template-columns:1fr}
+ table.chk td:first-child{width:38%}
+ table.asks td:first-child{width:38%}
+}
+
+.bar.green{background:var(--green)}.bar-val.green{color:var(--green)}
+.chain{display:grid;gap:0;margin:4px 0 0}
+.step{border:1px solid var(--line);border-left:5px solid var(--blue);padding:10px 14px;background:#fff}
+.step b{display:block;font-size:15px;line-height:1.35}
+.step span{display:block;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.step .pt{color:var(--red);font-weight:600;margin-top:3px}
+.step.vendor{border-left-color:var(--amber)}
+.step.hit{border-left-color:var(--ink);background:#f6f8fa}
+.step.court{border:2px solid var(--red);background:#fcf3f2;margin-top:10px}
+.step.court b{color:var(--red)}
+.arrow{text-align:center;color:var(--grey);font-size:17px;line-height:1;padding:3px 0}
+.axis{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin:6px 0 0;padding-right:22%}
+
+.box.principle{border-color:var(--green);background:#f0f7f2}.box.principle .label{color:var(--green)}
+.box.self{border-color:var(--amber);background:#fdf6ee}.box.self .label{color:var(--amber)}
+.box.self ol{margin:0 0 12px;padding-left:20px}.box.self li{margin-bottom:8px}
+.vis{display:grid;grid-template-columns:1fr 120px 1fr;gap:12px;align-items:center}
+.vis-h{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.vis-app,.vis-bank{border:1px solid var(--line);border-left:4px solid var(--grey);padding:7px 10px;margin-bottom:6px;background:#fff}
+.vis-bank{border-left-color:var(--blue)}
+.vis-app b,.vis-bank b{display:block;font-size:14px}.vis-app span,.vis-bank span{display:block;font-size:12.5px;color:var(--muted);line-height:1.4}
+.vis-person{border:2px solid var(--ink);border-radius:50%;width:110px;height:110px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:14px;margin:auto}
+.vis-total{margin-top:10px;border:2px solid var(--red);background:#fcf3f2;padding:10px 12px;font-size:14px;line-height:1.5}
+.vis-total b{color:var(--red)}
+@media (max-width:640px){.vis{grid-template-columns:1fr}.vis-person{width:auto;height:auto;border-radius:8px;padding:8px}}
+
+h2,.series a{scroll-margin-top:64px}
+.series{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:24px 0 8px}
+.series a{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--blue);padding:10px 12px;font-family:Inter,sans-serif;font-size:14.5px;font-weight:700;line-height:1.35}
+.series a b{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:3px}
+.grp{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin:10px 0 6px}
+.grp.rx{color:var(--green);margin-top:16px}
+.step.rx{border-left-color:var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
+.chips span{font-family:Inter,sans-serif;font-size:13.5px;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:5px 12px;background:#fff}
+.chips span:nth-child(6){border-color:var(--green);color:var(--green)}
+.chips span:nth-child(2){border-color:var(--blue);color:var(--blue)}
+
+pre{font-family:ui-monospace,Consolas,monospace;font-size:14px;line-height:1.55;white-space:pre-wrap;background:#f6f8fa;border:1px solid var(--line);padding:14px 16px;margin:14px 0 20px}
+table.cmp{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.45}
+table.cmp th{text-align:left;padding:9px 10px;font-size:13px;border-bottom:2px solid var(--ink)}
+table.cmp td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+table.cmp td:first-child{font-weight:700;width:27%;padding-left:0}
+table.cmp th:first-child{padding-left:0}
+.cr{background:#fcf3f2}.cg{background:#f0f7f2}
+.cards.two{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.card .tag{margin-bottom:10px}
+.byline{margin-bottom:26px}.follow{display:flex;gap:20px;align-items:center;justify-content:space-between;border:2px solid var(--blue);border-radius:10px;background:var(--bluebg);padding:20px 22px;margin:32px 0;font-family:Inter,sans-serif}.follow b{font-size:19px;font-weight:800}.follow p{font-size:15px;line-height:1.5;margin:6px 0 0;color:var(--muted)}.follow .li-btn{font-size:15px;padding:13px 20px}
+@media (max-width:640px){.follow{flex-direction:column;align-items:stretch;text-align:center}}
+.mins{font-size:12px;font-weight:700;color:var(--green);background:#f0f7f2;border-radius:99px;padding:3px 9px;margin-left:6px;white-space:nowrap}.prop pre{margin:8px 0 6px}.strip{display:flex;gap:4px}.strip div{background:var(--bluebg);border-top:4px solid var(--blue);padding:9px 7px;font-size:12.5px;line-height:1.35;min-width:0}.strip b,.strip span{display:block}
+@media (max-width:640px){.strip{display:grid;grid-template-columns:repeat(3,1fr)}}
+.flow{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;align-items:center}
+.flow .n{border:1px solid var(--line);border-top:4px solid var(--blue);padding:12px;font-size:13.5px;line-height:1.45;align-self:stretch}
+.flow .n b{display:block;font-size:15px}.flow .n.g{border-top-color:var(--green)}.flow .n.k{border-top-color:var(--ink);background:#f6f8fa}
+.flow i{font-style:normal;text-align:center;color:var(--muted);font-size:18px}
+.card ul{margin:0 0 6px;padding-left:18px}.card li{margin-bottom:7px}
+@media (max-width:640px){.flow{grid-template-columns:1fr}.flow i{transform:rotate(90deg);padding:4px 0}table.cmp td:first-child{width:25%}table.cmp td,table.cmp th{padding-left:7px;padding-right:7px}}
+
+table.cmp a{word-break:normal}.prop pre{font-size:13.5px}.prop ol{margin:6px 0 8px;padding-left:20px}.prop li{margin-bottom:6px;font-size:16.5px;line-height:1.6}
+
+.sheet,.sheet table,.sheet .flow{font-family:Inter,sans-serif}.sheet{border:2px solid var(--ink);border-radius:8px;padding:22px 24px 14px;margin:22px 0 30px}
+.sheet h3{font-family:Inter,sans-serif;font-size:16px;font-weight:800;margin:20px 0 8px;color:var(--ink)}
+.sheet .st{font-family:Inter,sans-serif;font-size:24px;font-weight:800;letter-spacing:-.01em}.sheet .ss{font-family:Inter,sans-serif;font-size:13px;color:var(--muted);margin:2px 0 14px}
+.sheet .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.sheet .two>div{border:1px solid var(--line);padding:12px 14px;font-family:Inter,sans-serif;font-size:14.5px;line-height:1.5}.sheet .two b.t{display:block;margin-bottom:4px}
+.sheet .two ul{margin:0;padding-left:18px;font-size:14.5px}.sheet .two li{margin-bottom:3px}.sheet .d{background:#f0f7f2}.sheet .s{background:var(--bluebg)}
+.sheet table.cmp td{padding:7px 10px 7px 0}.sheet table.cmp th{padding:6px 10px 6px 0}.sheet table.k td:nth-child(3){font-weight:700}.sheet table.k td:first-child{width:22%}
+.sheet pre{font-size:13px;margin:6px 0 8px;padding:9px 12px}.pbtn{border:0;cursor:pointer;font-family:Inter,sans-serif}
+@media (max-width:640px){.sheet{padding:16px 14px 10px}.sheet .two{grid-template-columns:1fr}.sheet table.k,.sheet table.k tbody,.sheet table.k tr{display:block}.sheet table.k tr{display:grid;grid-template-columns:40% 60%}.sheet table.k tr:first-child{display:none}.sheet table.k td:first-child{width:auto}}
+@media print{@page{size:A4;margin:11mm 13mm}html,body{background:#fff}.topbar{display:none!important}main article>*:not(.sheet){display:none!important}main.wrap{max-width:none;padding:0;margin:0}
+.sheet{border:0;padding:0;margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet .st{font-size:21px}.sheet .ss{margin-bottom:8px;font-size:11px}.sheet h3{font-size:13.5px;margin:13px 0 3px}.sheet table.cmp,.sheet .two>div,.sheet .two ul{font-size:12.8px;line-height:1.4}.sheet table.cmp th{font-size:11.5px;padding:3px 8px 3px 0}.sheet table.cmp td{padding:4.5px 8px 4.5px 0}.sheet .two{margin-top:9px;grid-template-columns:1fr 1fr}.sheet .two>div{padding:8px 11px}.sheet pre{font-size:11px;padding:6px 10px;margin:3px 0 5px;line-height:1.35}.sheet .flow{grid-template-columns:1fr 24px 1fr 24px 1fr}.sheet .flow .n{padding:8px 10px;font-size:12px}.sheet .flow i{transform:none;padding:0}}
+</style></head><body class="en">
+<div class="topbar"><div class="wrap"><div class="wordmark">FIELD <span>NOTES</span></div><div class="toggle" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="bm" aria-pressed="false">BM</button></div></div></div>
+<main class="wrap">
+<article class="en" lang="en">
+<div class="kicker">Learning Series · Obsidian, Part 3</div>
+<h1>Obsidian on One Page</h1>
+<p class="standfirst">The last part of the series: a cheat sheet to print and keep beside your computer.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · December 2026 · 3 min read</span><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+<p>Everything from <a href="../obsidian-15-minutes/">Part 1</a> and <a href="../obsidian-connect-ai/">Part 2</a> that you will use from day to day is on this sheet. I keep one like it for my own notes. Print it and use it for the first two weeks, until the routine comes without looking.</p>
+<p><button class="li-btn pbtn" type="button" onclick="window.print()">Print the cheat sheet (1 page)</button></p>
+<div class="sheet"><div class="st">Obsidian on One Page</div><div class="ss">A free cheat sheet by Azman Taufik. Field Notes, December 2026</div><div class="flow"><div class="n g"><b>Any time</b>Type the idea in INBOX, one line</div><i>→</i><div class="n"><b>Sunday</b>Move each line to its project, or delete it</div><i>→</i><div class="n k"><b>Monday</b>Work from the Next line in each project</div></div><div class="two"><div class="d"><b class="t">Every day, about 2 minutes</b><ul><li>Open <b>HOME</b> and click a project</li><li>Read its <b>Next</b> line</li><li>New idea? One line in <b>INBOX</b>, with the date</li></ul></div><div class="s"><b class="t">Every Sunday, about 10 minutes</b><ul><li>Empty <b>INBOX</b></li><li>Update <b>Status</b> and <b>Next</b></li><li>Check that <b>Current</b> is still right</li></ul></div></div><h3>Where does it go?</h3><table class="cmp "><tr><th>What you have</th><th>Where to put it</th></tr><tr><td>Not sure</td><td>INBOX</td></tr><tr><td>Something about a project</td><td>That project's note</td></tr><tr><td>A finished file, photo or slide deck</td><td>Leave it in its own folder. Put a link or one line about it in the note</td></tr><tr><td>Passwords, IC, bank and client details</td><td>Keep these out of the vault. A connected AI can read it</td></tr></table><h3>Keys to know (on a Mac, use Cmd for Ctrl)</h3><table class="cmp k"><tr><th>Press</th><th>What it does</th><th>Press</th><th>What it does</th></tr><tr><td>Ctrl + O</td><td>Jump to a note by name</td><td>Ctrl + Z</td><td>Undo</td></tr><tr><td>Ctrl + N</td><td>New note</td><td>[[</td><td>Link to another note</td></tr><tr><td>Ctrl + E</td><td>Switch reading and typing</td><td>- [ ]</td><td>Make a tick box</td></tr></table><h3>If you are stuck</h3><table class="cmp "><tr><th>What you see</th><th>What to do</th></tr><tr><td>The Obsidian logo and three buttons</td><td>Click your vault's name on the left. You do not need the buttons</td></tr><tr><td>A window that shows folders but no notes</td><td>That is normal, because it lists folders only. Click Cancel, then click your vault's name</td></tr><tr><td>You click on a note but cannot type</td><td>Press Ctrl + E once, then click again</td></tr><tr><td>No Save button</td><td>There is none. It saves as you type</td></tr><tr><td>You cannot find a note</td><td>Ctrl + O, type its name, press Enter</td></tr></table><h3>Working with an AI</h3><pre>Start:  Read AI-RULES.md and HOME.md in my Google Drive. Today I am working on [project].
+Finish: Suggest new "Status" and "Next" lines. Show me the words. Do not save.</pre></div>
+<h2><span class="num">01</span><span>INBOX, with an example</span></h2>
+<p>INBOX is the note that needs the most explaining, so here is a week of it. It is an ordinary note for things you have not sorted yet. It has nothing to do with email.</p>
+<pre>Mon: ask the printer for a price on 200 menus
+Wed: article idea, why small shops avoid e-invoicing
+Fri: check which proposal file is the final one</pre>
+<p>On Sunday the first line moves to the restaurant note and the second to the articles note. You check the file, write its name on the Current line, and delete the third. INBOX is empty again.</p>
+<h2><span class="num">02</span><span>Open INBOX with one click</span></h2>
+<p>An idea is easier to write down when the note is one click away. On Windows, make this shortcut once.</p>
+<ol><li>Right-click an empty part of the desktop. Choose <b>New</b>, then <b>Shortcut</b>.</li><li>Paste the line below and click <b>Next</b>. If your vault is not called My Brain, change that part and type <b>%20</b> for each space.</li><li>Name it <b>INBOX</b> and click <b>Finish</b>.</li><li>Double-click it to test. A black window may flash first.</li><li>Right-click it and choose <b>Pin to taskbar</b>. If Windows does not offer that, use it from the desktop.</li></ol>
+<pre>cmd /c start "" "obsidian://open?vault=My%20Brain&amp;file=INBOX"</pre>
+<div class="box mytake"><div class="label">My take</div><p>Give it two Sundays. If you have opened HOME on most days and emptied INBOX twice, keep going. If you have not, one Google Doc with a "Current" and a "Next" line will serve you better.</p></div>
+<div class="follow"><div><b>Get the next guide</b><p>I share practical guides and analysis on AI at work, small business financing and Malaysian policy, free, in English and BM.</p></div><a class="li-btn" href="https://www.linkedin.com/in/azmantaufik/" target="_blank" rel="noopener">Follow me on LinkedIn</a></div>
+<details><summary>Sources and credits</summary><p class="credits">Obsidian is made by the Obsidian team. I built my own notes and this sheet with help from Google Gemini and Claude (Anthropic).</p><ul><li><a href="https://obsidian.md/help/">Obsidian Help</a></li><li><a href="https://obsidian.md/help/uri">Obsidian Help: Obsidian URI</a></li></ul></details>
+<div class="bio"><div class="avatar">AT</div><p><b>Azman Taufik</b> writes about MSME financing, AI automation for small businesses, and long-term policy and strategy for Malaysia.</p></div>
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+<footer><p>The views in this article are my own. They do not represent the views of my employer or any organisation I am, or have been, associated with. This article is not affiliated with, endorsed by or written on behalf of any company or product mentioned. The step times are my estimates. Product facts come from the public sources listed above, and any errors are mine. Nothing here is financial, investment or legal advice.</p><p>Research and drafting were assisted by AI tools. Product facts were checked against the sources listed.</p><p>© 2026 Azman Taufik · Field Notes</p></footer></article><article class="bm" lang="ms">
+<div class="kicker">Siri Pembelajaran · Obsidian, Bahagian 3</div>
+<h1>Obsidian dalam Satu Halaman</h1>
+<p class="standfirst">Bahagian terakhir siri ini: satu helaian rujukan untuk dicetak dan disimpan di sebelah komputer.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · Disember 2026 · 3 minit bacaan</span><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+<p>Semua perkara daripada <a href="../obsidian-15-minutes/#bm">Bahagian 1</a> dan <a href="../obsidian-connect-ai/#bm">Bahagian 2</a> yang anda gunakan setiap hari ada dalam helaian ini. Saya sendiri menyimpan helaian seperti ini untuk nota saya. Cetak dan gunakan selama dua minggu pertama, sehingga anda tidak perlu merujuknya lagi.</p>
+<p><button class="li-btn pbtn" type="button" onclick="window.print()">Cetak helaian rujukan (1 halaman)</button></p>
+<div class="sheet"><div class="st">Obsidian dalam Satu Halaman</div><div class="ss">Helaian rujukan percuma oleh Azman Taufik. Field Notes, Disember 2026</div><div class="flow"><div class="n g"><b>Bila-bila masa</b>Taip idea dalam INBOX, satu baris</div><i>→</i><div class="n"><b>Ahad</b>Pindahkan setiap baris ke projeknya, atau padamkan</div><i>→</i><div class="n k"><b>Isnin</b>Mulakan kerja daripada baris Next dalam setiap projek</div></div><div class="two"><div class="d"><b class="t">Setiap hari, kira-kira 2 minit</b><ul><li>Buka <b>HOME</b> dan klik satu projek</li><li>Baca baris <b>Next</b></li><li>Ada idea baharu? Satu baris dalam <b>INBOX</b>, berserta tarikh</li></ul></div><div class="s"><b class="t">Setiap Ahad, kira-kira 10 minit</b><ul><li>Kosongkan <b>INBOX</b></li><li>Kemas kini <b>Status</b> dan <b>Next</b></li><li>Pastikan <b>Current</b> masih betul</li></ul></div></div><h3>Di mana hendak disimpan?</h3><table class="cmp "><tr><th>Yang anda ada</th><th>Tempatnya</th></tr><tr><td>Belum pasti</td><td>INBOX</td></tr><tr><td>Perkara tentang sesuatu projek</td><td>Nota projek itu</td></tr><tr><td>Fail siap, gambar atau slaid</td><td>Biarkan dalam foldernya sendiri. Letakkan pautan atau satu baris catatan dalam nota</td></tr><tr><td>Kata laluan, nombor kad pengenalan, maklumat bank dan pelanggan</td><td>Jangan simpan dalam vault. AI yang bersambung boleh membacanya</td></tr></table><h3>Kekunci yang perlu tahu (di Mac, gunakan Cmd bagi Ctrl)</h3><table class="cmp k"><tr><th>Tekan</th><th>Fungsinya</th><th>Tekan</th><th>Fungsinya</th></tr><tr><td>Ctrl + O</td><td>Pergi ke nota mengikut nama</td><td>Ctrl + Z</td><td>Batalkan</td></tr><tr><td>Ctrl + N</td><td>Nota baharu</td><td>[[</td><td>Pautkan ke nota lain</td></tr><tr><td>Ctrl + E</td><td>Tukar antara membaca dan menaip</td><td>- [ ]</td><td>Buat kotak semak</td></tr></table><h3>Jika anda tersekat</h3><table class="cmp "><tr><th>Yang anda lihat</th><th>Yang perlu dibuat</th></tr><tr><td>Logo Obsidian dan tiga butang</td><td>Klik nama vault anda di sebelah kiri. Butang itu tidak diperlukan</td></tr><tr><td>Tetingkap yang memaparkan folder tetapi tiada nota</td><td>Itu perkara biasa kerana ia menyenaraikan folder sahaja. Klik Cancel, kemudian klik nama vault anda</td></tr><tr><td>Anda klik pada nota tetapi tidak boleh menaip</td><td>Tekan Ctrl + E sekali, kemudian klik semula</td></tr><tr><td>Tiada butang Save</td><td>Memang tiada. Nota disimpan semasa anda menaip</td></tr><tr><td>Nota tidak dijumpai</td><td>Ctrl + O, taip namanya, tekan Enter</td></tr></table><h3>Bekerja dengan AI</h3><pre>Mula:   Baca AI-RULES.md dan HOME.md dalam Google Drive saya. Hari ini saya mengusahakan [projek].
+Tamat:  Cadangkan baris "Status" dan "Next" yang baharu. Tunjukkan ayatnya. Jangan simpan.</pre></div>
+<h2><span class="num">01</span><span>INBOX, berserta contoh</span></h2>
+<p>INBOX ialah nota yang paling perlu diterangkan, jadi ini contoh isinya selama seminggu. Ia nota biasa untuk perkara yang belum disusun, dan tiada kaitan dengan e-mel.</p>
+<pre>Isnin: tanya harga cetak 200 menu
+Rabu: idea artikel, mengapa kedai kecil mengelak e-invois
+Jumaat: semak fail cadangan mana yang muktamad</pre>
+<p>Pada hari Ahad, baris pertama dipindahkan ke nota restoran dan baris kedua ke nota artikel. Semak fail itu, tulis namanya pada baris Current, dan padamkan baris ketiga. INBOX kosong semula.</p>
+<h2><span class="num">02</span><span>Buka INBOX dengan satu klik</span></h2>
+<p>Idea lebih mudah dicatat apabila nota itu boleh dibuka dengan satu klik. Di Windows, buat pintasan ini sekali sahaja.</p>
+<ol><li>Klik kanan pada ruang kosong di desktop. Pilih <b>New</b>, kemudian <b>Shortcut</b>.</li><li>Tampal baris di bawah dan klik <b>Next</b>. Jika vault anda bukan bernama My Brain, ubah bahagian itu dan taip <b>%20</b> bagi setiap ruang kosong.</li><li>Namakan <b>INBOX</b> dan klik <b>Finish</b>.</li><li>Klik dua kali untuk menguji. Tetingkap hitam mungkin muncul seketika.</li><li>Klik kanan dan pilih <b>Pin to taskbar</b>. Jika Windows tidak memberikan pilihan itu, gunakan sahaja dari desktop.</li></ol>
+<pre>cmd /c start "" "obsidian://open?vault=My%20Brain&amp;file=INBOX"</pre>
+<div class="box mytake"><div class="label">Pandangan saya</div><p>Cuba selama dua hari Ahad. Jika anda membuka HOME hampir setiap hari dan sudah dua kali mengosongkan INBOX, teruskan. Jika tidak, satu Google Doc dengan baris "Current" dan "Next" lebih sesuai untuk anda.</p></div>
+<div class="follow"><div><b>Dapatkan panduan seterusnya</b><p>Saya berkongsi panduan praktikal dan analisis tentang AI di tempat kerja, pembiayaan perniagaan kecil dan dasar Malaysia. Percuma, dalam BM dan bahasa Inggeris.</p></div><a class="li-btn" href="https://www.linkedin.com/in/azmantaufik/" target="_blank" rel="noopener">Ikuti saya di LinkedIn</a></div>
+<details><summary>Sumber dan kredit</summary><p class="credits">Obsidian dibangunkan oleh pasukan Obsidian. Saya membina nota saya sendiri dan helaian ini dengan bantuan Google Gemini dan Claude (Anthropic).</p><ul><li><a href="https://obsidian.md/help/">Obsidian Help</a></li><li><a href="https://obsidian.md/help/uri">Obsidian Help: Obsidian URI</a></li></ul></details>
+<div class="bio"><div class="avatar">AT</div><p><b>Azman Taufik</b> menulis tentang pembiayaan PMKS, automasi AI untuk perniagaan kecil, serta dasar dan strategi jangka panjang Malaysia.</p></div>
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+<footer><p>Pandangan dalam artikel ini ialah pandangan peribadi saya. Ia tidak mewakili majikan saya atau mana-mana organisasi yang pernah atau sedang saya sertai. Artikel ini tidak berkaitan dengan, tidak disokong oleh dan tidak ditulis bagi pihak mana-mana syarikat atau produk yang disebut. Masa bagi setiap langkah ialah anggaran saya. Maklumat produk diambil daripada sumber awam yang disenaraikan, dan sebarang kesilapan adalah tanggungjawab saya sendiri. Artikel ini bukan nasihat kewangan, pelaburan atau undang-undang.</p><p>Kajian dan penulisan artikel ini dibantu oleh alat AI. Maklumat produk telah disemak dengan sumber yang disenaraikan.</p><p>© 2026 Azman Taufik · Field Notes</p></footer></article></main><script>
+const LINKEDIN_POST_URL = "https://lnkd.in/p/gyGXKB4z";
+(function(){
+  const body = document.body;
+  const btns = document.querySelectorAll('.toggle button');
+  function langFromHash(){ return location.hash.indexOf('#bm') === 0 ? 'bm' : 'en'; }
+  function setLang(l, push){
+    body.classList.remove('bm','en'); body.classList.add(l);
+    document.documentElement.lang = (l === 'bm') ? 'ms' : 'en';
+    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'));
+    if (push) { try { history.replaceState(null, '', '#' + l); } catch (e) {} }
+  }
+  function jump(){
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (id && id !== 'en' && id !== 'bm') { const el = document.getElementById(id); if (el) el.scrollIntoView(); }
+  }
+  btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+  window.addEventListener('hashchange', () => { setLang(langFromHash(), false); jump(); });
+  setLang(langFromHash(), false);
+  window.addEventListener('load', jump);
+  document.querySelectorAll('a[data-li]').forEach(a => {
+    if (LINKEDIN_POST_URL) { a.href = LINKEDIN_POST_URL; a.target = '_blank'; a.rel = 'noopener'; }
+    else { a.style.display = 'none'; }
+  });
+})();
+</script></body></html>
