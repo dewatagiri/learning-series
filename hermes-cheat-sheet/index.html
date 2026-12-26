@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes on One Page | Learning Series, Azman Taufik</title>
+<meta name="description" content="Part 3 of the Hermes Agent series: a printable one-page cheat sheet with daily commands, start/stop steps, file locations, and quick fixes. EN and BM."><meta property="og:type" content="article"><meta property="og:title" content="Hermes on One Page"><meta property="og:description" content="Part 3 of the Hermes Agent series: a printable one-page cheat sheet with daily commands, start/stop steps, file locations, and quick fixes. EN and BM.">
+<meta property="og:url" content="https://dewatagiri.github.io/learning-series/hermes-cheat-sheet/"><meta property="og:image" content="https://dewatagiri.github.io/learning-series/hermes-cheat-sheet/cover.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#13263a;--blue:#0b5cad;--red:#b42318;--green:#16794a;--amber:#b54708;--grey:#9aa7b4;--muted:#56677a;--line:#e2e7ee;--bluebg:#eef4fb}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.65}
+body.bm .en,body.en .bm{display:none!important}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+a{color:var(--blue)}
+p{margin:0 0 16px}
+.topbar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:52px}
+.wordmark{font-family:Inter,sans-serif;font-weight:800;font-size:13px;letter-spacing:.16em}
+.wordmark span{color:var(--blue)}
+.toggle{display:flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.toggle button{font-family:Inter,sans-serif;font-size:13px;font-weight:700;border:0;background:#fff;color:var(--muted);padding:6px 12px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.kicker{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:40px 0 12px}
+h1{font-family:Inter,sans-serif;font-weight:800;font-size:46px;line-height:1.08;letter-spacing:-.02em;margin:0 0 16px}
+.standfirst{font-size:20px;line-height:1.5;color:var(--muted);margin:0 0 18px}
+.byline{font-family:Inter,sans-serif;font-size:14px;color:var(--muted);padding-bottom:14px;border-bottom:4px solid var(--ink);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;margin-bottom:26px}
+.byline strong{color:var(--ink)}
+.li-btn{display:inline-block;font-family:Inter,sans-serif;font-size:13px;font-weight:700;color:#fff;background:var(--blue);padding:8px 14px;border-radius:6px;text-decoration:none;white-space:nowrap}
+.pbtn{border:0;cursor:pointer;font-family:Inter,sans-serif}
+.box{border-left:6px solid var(--ink);background:#f6f8fa;padding:16px 18px 6px;margin:28px 0}
+.box .label{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:8px}
+.box.mytake{border-color:var(--blue);background:var(--ink);color:#fff}.box.mytake .label{color:#9cc3ee}
+h2{font-family:Inter,sans-serif;font-size:26px;font-weight:800;line-height:1.2;letter-spacing:-.01em;margin:52px 0 14px;display:flex;gap:12px;align-items:flex-start}
+h2 .num{flex:none;background:var(--blue);color:#fff;font-size:14px;font-weight:800;border-radius:6px;padding:5px 8px;margin-top:3px;line-height:1}
+pre{font-family:ui-monospace,Consolas,monospace;font-size:13.5px;line-height:1.5;white-space:pre-wrap;background:#f6f8fa;border:1px solid var(--line);padding:12px 14px;margin:10px 0 14px}
+table.cmp{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45}
+table.cmp th{text-align:left;padding:8px 10px 8px 0;font-size:12.5px;border-bottom:2px solid var(--ink)}
+table.cmp td{padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+table.cmp td:first-child{font-weight:700;width:32%}
+.flow{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr;align-items:center}
+.flow .n{border:1px solid var(--line);border-top:4px solid var(--blue);padding:10px 12px;font-size:13px;line-height:1.4;align-self:stretch}
+.flow .n b{display:block;font-size:14.5px}.flow .n.g{border-top-color:var(--green)}.flow .n.k{border-top-color:var(--ink);background:#f6f8fa}
+.flow i{font-style:normal;text-align:center;color:var(--muted);font-size:17px}
+.sheet,.sheet table,.sheet .flow{font-family:Inter,sans-serif}
+.sheet{border:2px solid var(--ink);border-radius:8px;padding:22px 24px 14px;margin:22px 0 30px}
+.sheet h3{font-family:Inter,sans-serif;font-size:15.5px;font-weight:800;margin:18px 0 6px;color:var(--ink)}
+.sheet .st{font-family:Inter,sans-serif;font-size:24px;font-weight:800;letter-spacing:-.01em}
+.sheet .ss{font-family:Inter,sans-serif;font-size:13px;color:var(--muted);margin:2px 0 14px}
+.sheet .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.sheet .two>div{border:1px solid var(--line);padding:11px 13px;font-family:Inter,sans-serif;font-size:14px;line-height:1.45}
+.sheet .two b.t{display:block;margin-bottom:4px}
+.sheet .two ul{margin:0;padding-left:18px;font-size:13.5px}.sheet .two li{margin-bottom:3px}
+.sheet .d{background:#f0f7f2}.sheet .s{background:#fcf3f2}
+.sheet table.cmp td{padding:6px 10px 6px 0}.sheet table.cmp th{padding:5px 10px 5px 0}
+.sheet table.k td:nth-child(3){font-weight:700}.sheet table.k td:first-child{width:26%}.sheet table.k td:nth-child(3){width:26%}
+.sheet pre{font-size:12.5px;margin:6px 0 8px;padding:8px 11px}
+details{margin:40px 0 0;border-top:2px solid var(--ink);padding-top:12px;font-family:Inter,sans-serif}
+summary{cursor:pointer;font-weight:800;font-size:16px}
+details .credits{font-size:14px;line-height:1.55;margin:14px 0}
+details ul{font-size:13.5px;line-height:1.5;padding-left:18px}
+details li{margin-bottom:6px}
+.follow{display:flex;gap:20px;align-items:center;justify-content:space-between;border:2px solid var(--blue);border-radius:10px;background:var(--bluebg);padding:20px 22px;margin:32px 0;font-family:Inter,sans-serif}
+.follow b{font-size:19px;font-weight:800}
+.follow p{font-size:15px;line-height:1.5;margin:6px 0 0;color:var(--muted)}
+.follow .li-btn{font-size:15px;padding:13px 20px}
+.bio{display:flex;gap:14px;align-items:center;margin:36px 0 18px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:Inter,sans-serif}
+.avatar{flex:none;width:56px;height:56px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.bio p{margin:0;font-size:14.5px;line-height:1.5}
+.bottom-cta{text-align:center;margin:26px 0}
+footer{font-family:Inter,sans-serif;font-size:12.5px;line-height:1.6;color:var(--muted);padding:6px 0 48px}
+footer p{margin:0 0 10px}
+@media (max-width:640px){
+ h1{font-size:33px}.standfirst{font-size:18px}h2{font-size:22px}
+ .sheet{padding:16px 14px 10px}.sheet .two{grid-template-columns:1fr}
+ .flow{grid-template-columns:1fr}.flow i{transform:rotate(90deg);padding:4px 0}
+ .follow{flex-direction:column;align-items:stretch;text-align:center}
+ .sheet table.k,.sheet table.k tbody,.sheet table.k tr{display:block}.sheet table.k tr{display:grid;grid-template-columns:44% 56%}.sheet table.k tr:first-child{display:none}.sheet table.k td:first-child,.sheet table.k td:nth-child(3){width:auto}
+}
+@media print{
+ @page{size:A4;margin:10mm 12mm}
+ html,body{background:#fff}
+ .topbar{display:none!important}
+ main article>*:not(.sheet){display:none!important}
+ main.wrap{max-width:none;padding:0;margin:0}
+ .sheet{border:0;padding:0;margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .sheet .st{font-size:20px}.sheet .ss{margin-bottom:7px;font-size:11px}
+ .sheet h3{font-size:13px;margin:11px 0 3px}
+ .sheet table.cmp,.sheet .two>div,.sheet .two ul{font-size:12px;line-height:1.35}
+ .sheet table.cmp th{font-size:11px;padding:3px 8px 3px 0}.sheet table.cmp td{padding:4px 8px 4px 0}
+ .sheet .two{margin-top:8px;grid-template-columns:1fr 1fr}.sheet .two>div{padding:7px 10px}
+ .sheet pre{font-size:10.5px;padding:5px 9px;margin:3px 0 4px;line-height:1.3}
+ .sheet .flow{grid-template-columns:1fr 20px 1fr 20px 1fr}.sheet .flow .n{padding:7px 9px;font-size:11.5px}.sheet .flow i{transform:none;padding:0}
+}
+</style></head><body class="en">
+<div class="topbar"><div class="wrap"><div class="wordmark">FIELD <span>NOTES</span></div><div class="toggle" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="bm" aria-pressed="false">BM</button></div></div></div>
+<main class="wrap">
+<article class="en" lang="en">
+<div class="kicker">Learning Series · Hermes Agent, Part 3</div>
+<h1>Hermes on One Page</h1>
+<p class="standfirst">The last part of the series: a printable cheat sheet to keep beside your computer.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · December 2026 · 3 min read</span><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+<p>Everything from <a href="../hermes-20-minutes/">Part 1</a> and <a href="../hermes-connect-phone-ai/">Part 2</a> that you need from day to day is on this one sheet. Print it and keep it handy until starting, stopping and checking Hermes feels automatic.</p>
+<p><button class="li-btn pbtn" type="button" onclick="window.print()">Print the cheat sheet (1 page)</button></p>
+<div class="sheet">
+<div class="st">Hermes on One Page</div>
+<div class="ss">A free cheat sheet by Azman Taufik. Field Notes, December 2026</div>
+<div class="flow"><div class="n g"><b>Start</b>Open Hermes from Start Menu (or run <code>hermes</code>)</div><i>→</i><div class="n"><b>Check</b>Run <code>hermes status</code> if anything looks off</div><i>→</i><div class="n k"><b>Stop</b>Close Desktop, or run <code>hermes pause</code></div></div>
+<div class="two"><div class="d"><b class="t">How to start (pick one)</b><ul><li><b>Desktop app:</b> Start Menu → type <b>Hermes</b></li><li><b>Terminal chat:</b> <code>hermes</code> (or <code>hermes --continue</code>)</li><li><b>Web UI:</b> <code>hermes dashboard</code> (<code>localhost:9119</code>)</li><li><b>Gateway only:</b> <code>hermes gateway run</code></li></ul></div><div class="s"><b class="t">How to stop (know these first)</b><ul><li><b>Emergency pause:</b> <code>hermes pause</code> (stops jobs &amp; gateway turns)</li><li><b>Resume later:</b> <code>hermes resume</code></li><li><b>Stop gateway / UI:</b> <code>hermes gateway stop</code> / <code>hermes dashboard --stop</code></li><li><b>Desktop app:</b> Close the Hermes window</li></ul></div></div>
+<h3>Daily commands (Windows PowerShell)</h3>
+<table class="cmp k"><tr><th>Command</th><th>What it does</th><th>Command</th><th>What it does</th></tr><tr><td><code>hermes</code></td><td>Open interactive chat</td><td><code>hermes status</code></td><td>Check model &amp; gateway</td></tr><tr><td><code>hermes --continue</code></td><td>Resume last chat</td><td><code>hermes doctor</code></td><td>Diagnose problems</td></tr><tr><td><code>hermes -z "..."</code></td><td>Ask one quick question</td><td><code>hermes model</code></td><td>Switch AI model/provider</td></tr><tr><td><code>hermes update</code></td><td>Update Hermes Agent</td><td><code>hermes cron list</code></td><td>See scheduled jobs</td></tr></table>
+<h3>Where things live on native Windows</h3>
+<table class="cmp"><tr><th>What</th><th>Where to find it</th></tr><tr><td>Active settings</td><td><code>%LOCALAPPDATA%\hermes\config.yaml</code> <em>(not <code>~/.hermes</code>)</em></td></tr><tr><td>API keys &amp; logins (keep private!)</td><td><code>%LOCALAPPDATA%\hermes\.env</code> and <code>auth.json</code></td></tr><tr><td>Downloaded local models &amp; logs</td><td><code>%LOCALAPPDATA%\hermes\models</code> and <code>logs</code></td></tr><tr><td>Desktop app shortcut</td><td>Windows Start Menu → <b>Hermes</b></td></tr></table>
+<h3>What to do when stuck</h3>
+<table class="cmp"><tr><th>What you see</th><th>What to do</th></tr><tr><td>No reply / cannot reach local model</td><td>Open Hermes Desktop (starts local server), or switch models via <code>hermes model</code></td></tr><tr><td>"Invalid refresh token" / login expired</td><td>Re-login with <code>hermes portal</code> or pick another provider with <code>hermes model</code></td></tr><tr><td>GPU crash (<code>ErrorDeviceLost</code>) on local model</td><td>Local model is too heavy for your GPU — pick a smaller model or a cloud provider</td></tr><tr><td>Config edit had no effect</td><td>Check you edited <code>%LOCALAPPDATA%\hermes\config.yaml</code>, not <code>%USERPROFILE%\.hermes\config.yaml</code></td></tr><tr><td>Not sure what is broken</td><td>Run <code>hermes status --full</code> and <code>hermes doctor</code></td></tr></table>
+</div>
+<h2><span class="num">01</span><span>Keep one safety rule in mind</span></h2>
+<p>Hermes on Windows runs under your own Windows account. Keep passwords, IC and bank details, client files and employer papers out of folders it works in, and never share <code>.env</code> or <code>auth.json</code>. If you ever feel unsure about a scheduled job or phone connection, run <code>hermes pause</code> first and inspect calmly.</p>
+<div class="box mytake"><div class="label">My take</div><p>You do not need to master every subcommand. If you know how to open Hermes Desktop, check <code>hermes status</code>, switch models with <code>hermes model</code>, and stop it with <code>hermes pause</code>, you already know 90% of what matters.</p></div>
+<div class="follow"><div><b>Get the next guide</b><p>I share practical guides and analysis on AI at work, small business financing and Malaysian policy, free, in English and BM.</p></div><a class="li-btn" href="https://www.linkedin.com/in/azman-taufik-51397851/" target="_blank" rel="noopener">Follow me on LinkedIn</a></div>
+<details><summary>Sources and credits</summary><p class="credits">Hermes Agent is built by <b>Nous Research</b> (MIT Licence). This cheat sheet was compiled from my Windows installation and official documentation with help from <b>Antigravity</b>.</p><ul><li><a href="https://github.com/NousResearch/hermes-agent">GitHub: NousResearch/hermes-agent</a></li><li><a href="https://hermes-agent.nousresearch.com/docs/">Hermes Agent Official Documentation</a></li><li><a href="https://github.com/NousResearch/hermes-agent/blob/main/SECURITY.md">Hermes Agent: Security Policy</a></li></ul></details>
+<div class="bio"><div class="avatar">AT</div><p><b>Azman Taufik</b> writes about MSME financing, AI automation for small businesses, and long-term policy and strategy for Malaysia.</p></div>
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+<footer><p>The views in this article are my own. They do not represent the views of my employer or any organisation I am, or have been, associated with. This article is not affiliated with, endorsed by or written on behalf of any company or product mentioned. Product facts come from the public sources listed above, and any errors are mine. Nothing here is financial, investment or legal advice.</p><p>Research and drafting were assisted by AI tools (including Antigravity). Product facts were checked against the sources listed.</p><p>© 2026 Azman Taufik · Field Notes</p></footer></article><article class="bm" lang="ms">
+<div class="kicker">Siri Pembelajaran · Hermes Agent, Bahagian 3</div>
+<h1>Hermes dalam Satu Halaman</h1>
+<p class="standfirst">Bahagian terakhir siri ini: satu helaian rujukan untuk dicetak dan disimpan di sebelah komputer anda.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · Disember 2026 · 3 minit bacaan</span><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+<p>Semua perkara daripada <a href="../hermes-20-minutes/#bm">Bahagian 1</a> dan <a href="../hermes-connect-phone-ai/#bm">Bahagian 2</a> yang anda perlukan dari hari ke hari ada dalam helaian ini. Cetak dan simpan di tepi komputer sehingga memulakan, menghentikan dan menyemak Hermes menjadi kebiasaan.</p>
+<p><button class="li-btn pbtn" type="button" onclick="window.print()">Cetak helaian rujukan (1 halaman)</button></p>
+<div class="sheet">
+<div class="st">Hermes dalam Satu Halaman</div>
+<div class="ss">Helaian rujukan percuma oleh Azman Taufik. Field Notes, Disember 2026</div>
+<div class="flow"><div class="n g"><b>Mula</b>Buka Hermes di Start Menu (atau taip <code>hermes</code>)</div><i>→</i><div class="n"><b>Semak</b>Jalankan <code>hermes status</code> jika ada yang pelik</div><i>→</i><div class="n k"><b>Henti</b>Tutup Desktop, atau taip <code>hermes pause</code></div></div>
+<div class="two"><div class="d"><b class="t">Cara memulakan (pilih satu)</b><ul><li><b>Aplikasi Desktop:</b> Start Menu → taip <b>Hermes</b></li><li><b>Sembang terminal:</b> <code>hermes</code> (atau <code>hermes --continue</code>)</li><li><b>Papan pemuka web:</b> <code>hermes dashboard</code> (<code>localhost:9119</code>)</li><li><b>Gateway sahaja:</b> <code>hermes gateway run</code></li></ul></div><div class="s"><b class="t">Cara menghentikan (hafal ini dahulu)</b><ul><li><b>Jeda kecemasan:</b> <code>hermes pause</code> (henti tugas &amp; gateway)</li><li><b>Sambung semula:</b> <code>hermes resume</code></li><li><b>Henti gateway / web:</b> <code>hermes gateway stop</code> / <code>hermes dashboard --stop</code></li><li><b>Aplikasi Desktop:</b> Tutup tetingkap Hermes</li></ul></div></div>
+<h3>Arahan harian (PowerShell Windows)</h3>
+<table class="cmp k"><tr><th>Arahan</th><th>Fungsinya</th><th>Arahan</th><th>Fungsinya</th></tr><tr><td><code>hermes</code></td><td>Buka sembang interaktif</td><td><code>hermes status</code></td><td>Semak model &amp; gateway</td></tr><tr><td><code>hermes --continue</code></td><td>Sambung sembang terakhir</td><td><code>hermes doctor</code></td><td>Kesan masalah</td></tr><tr><td><code>hermes -z "..."</code></td><td>Tanya satu soalan ringkas</td><td><code>hermes model</code></td><td>Tukar model/penyedia AI</td></tr><tr><td><code>hermes update</code></td><td>Kemas kini Hermes Agent</td><td><code>hermes cron list</code></td><td>Lihat tugas berjadual</td></tr></table>
+<h3>Di mana fail disimpan (Windows asli)</h3>
+<table class="cmp"><tr><th>Perkara</th><th>Lokasinya</th></tr><tr><td>Tetapan aktif</td><td><code>%LOCALAPPDATA%\hermes\config.yaml</code> <em>(bukan <code>~/.hermes</code>)</em></td></tr><tr><td>Kunci API &amp; log masuk (rahsia!)</td><td><code>%LOCALAPPDATA%\hermes\.env</code> dan <code>auth.json</code></td></tr><tr><td>Model tempatan &amp; log</td><td><code>%LOCALAPPDATA%\hermes\models</code> dan <code>logs</code></td></tr><tr><td>Pintasan aplikasi Desktop</td><td>Start Menu Windows → <b>Hermes</b></td></tr></table>
+<h3>Apa perlu dibuat jika tersekat</h3>
+<table class="cmp"><tr><th>Yang anda lihat</th><th>Yang perlu dibuat</th></tr><tr><td>Tiada balasan / gagal sambung model tempatan</td><td>Buka Hermes Desktop (menghidupkan pelayan tempatan), atau tukar model dengan <code>hermes model</code></td></tr><tr><td>"Invalid refresh token" / log masuk tamat</td><td>Log masuk semula dengan <code>hermes portal</code> atau pilih penyedia lain melalui <code>hermes model</code></td></tr><tr><td>Ralat GPU (<code>ErrorDeviceLost</code>) pada model tempatan</td><td>Model tempatan terlalu berat untuk GPU anda — pilih model lebih kecil atau penyedia awan</td></tr><tr><td>Suntingan konfigurasi tidak berkesan</td><td>Pastikan anda menyunting <code>%LOCALAPPDATA%\hermes\config.yaml</code>, bukan <code>%USERPROFILE%\.hermes\config.yaml</code></td></tr><tr><td>Tidak pasti apa yang rosak</td><td>Jalankan <code>hermes status --full</code> dan <code>hermes doctor</code></td></tr></table>
+</div>
+<h2><span class="num">01</span><span>Ingat satu peraturan keselamatan ini</span></h2>
+<p>Hermes di Windows berjalan menggunakan akaun Windows anda sendiri. Jauhkan kata laluan, nombor kad pengenalan dan bank, fail pelanggan serta dokumen majikan daripada folder yang dicapai oleh Hermes, dan jangan sekali-kali berkongsi <code>.env</code> atau <code>auth.json</code>. Jika anda ragu-ragu tentang sesuatu tugas berjadual atau sambungan telefon, jalankan <code>hermes pause</code> dahulu dan semak dengan tenang.</p>
+<div class="box mytake"><div class="label">Pandangan saya</div><p>Anda tidak perlu menghafal semua arahan. Jika anda tahu cara membuka Hermes Desktop, menyemak <code>hermes status</code>, menukar model dengan <code>hermes model</code>, dan menghentikannya dengan <code>hermes pause</code>, anda sudah menguasai 90% perkara yang paling penting.</p></div>
+<div class="follow"><div><b>Dapatkan panduan seterusnya</b><p>Saya berkongsi panduan praktikal dan analisis tentang AI di tempat kerja, pembiayaan perniagaan kecil dan dasar Malaysia. Percuma, dalam BM dan bahasa Inggeris.</p></div><a class="li-btn" href="https://www.linkedin.com/in/azman-taufik-51397851/" target="_blank" rel="noopener">Ikuti saya di LinkedIn</a></div>
+<details><summary>Sumber dan kredit</summary><p class="credits">Hermes Agent dibangunkan oleh <b>Nous Research</b> (Lesen MIT). Helaian rujukan ini disusun daripada pemasangan Windows saya dan dokumentasi rasmi dengan bantuan <b>Antigravity</b>.</p><ul><li><a href="https://github.com/NousResearch/hermes-agent">GitHub: NousResearch/hermes-agent</a></li><li><a href="https://hermes-agent.nousresearch.com/docs/">Dokumentasi Rasmi Hermes Agent</a></li><li><a href="https://github.com/NousResearch/hermes-agent/blob/main/SECURITY.md">Hermes Agent: Polisi Keselamatan</a></li></ul></details>
+<div class="bio"><div class="avatar">AT</div><p><b>Azman Taufik</b> menulis tentang pembiayaan PMKS, automasi AI untuk perniagaan kecil, serta dasar dan strategi jangka panjang Malaysia.</p></div>
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+<footer><p>Pandangan dalam artikel ini ialah pandangan peribadi saya. Ia tidak mewakili majikan saya atau mana-mana organisasi yang pernah atau sedang saya sertai. Artikel ini tidak berkaitan dengan, tidak disokong oleh dan tidak ditulis bagi pihak mana-mana syarikat atau produk yang disebut. Maklumat produk diambil daripada sumber awam yang disenaraikan, dan sebarang kesilapan adalah tanggungjawab saya sendiri. Artikel ini bukan nasihat kewangan, pelaburan atau undang-undang.</p><p>Kajian dan penulisan artikel ini dibantu oleh alat AI (termasuk Antigravity). Maklumat produk telah disemak dengan sumber yang disenaraikan.</p><p>© 2026 Azman Taufik · Field Notes</p></footer></article></main><script>
+const LINKEDIN_POST_URL = "";
+(function(){
+  const body = document.body;
+  const btns = document.querySelectorAll('.toggle button');
+  function langFromHash(){ return location.hash.indexOf('#bm') === 0 ? 'bm' : 'en'; }
+  function setLang(l, push){
+    body.classList.remove('bm','en'); body.classList.add(l);
+    document.documentElement.lang = (l === 'bm') ? 'ms' : 'en';
+    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'));
+    if (push) { try { history.replaceState(null, '', '#' + l); } catch (e) {} }
+  }
+  function jump(){
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (id && id !== 'en' && id !== 'bm') { const el = document.getElementById(id); if (el) el.scrollIntoView(); }
+  }
+  btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+  window.addEventListener('hashchange', () => { setLang(langFromHash(), false); jump(); });
+  setLang(langFromHash(), false);
+  window.addEventListener('load', jump);
+  document.querySelectorAll('a[data-li]').forEach(a => {
+    if (LINKEDIN_POST_URL) { a.href = LINKEDIN_POST_URL; a.target = '_blank'; a.rel = 'noopener'; }
+    else { a.style.display = 'none'; }
+  });
+})();
+</script></body></html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect Hermes to Your Phone and Your AI | Learning Series, Azman Taufik</title>
+<meta name="description" content="Part 2 of the Hermes Agent series: choose your model and key, connect Telegram safely, set one simple scheduled task, test it, and know how to stop it. EN and BM."><meta property="og:type" content="article"><meta property="og:title" content="Connect Hermes to Your Phone and Your AI"><meta property="og:description" content="Part 2 of the Hermes Agent series: choose your model and key, connect Telegram safely, set one simple scheduled task, test it, and know how to stop it. EN and BM.">
+<meta property="og:url" content="https://dewatagiri.github.io/learning-series/hermes-connect-phone-ai/"><meta property="og:image" content="https://dewatagiri.github.io/learning-series/hermes-connect-phone-ai/cover.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#13263a;--blue:#0b5cad;--red:#b42318;--green:#16794a;--amber:#b54708;--grey:#9aa7b4;--muted:#56677a;--line:#e2e7ee;--bluebg:#eef4fb}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:18px;line-height:1.65}
+body.bm .en,body.en .bm{display:none!important}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+a{color:var(--blue)}
+p{margin:0 0 16px}
+.topbar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:52px}
+.wordmark{font-family:Inter,sans-serif;font-weight:800;font-size:13px;letter-spacing:.16em}
+.wordmark span{color:var(--blue)}
+.toggle{display:flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.toggle button{font-family:Inter,sans-serif;font-size:13px;font-weight:700;border:0;background:#fff;color:var(--muted);padding:6px 12px;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.kicker{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:40px 0 12px}
+h1{font-family:Inter,sans-serif;font-weight:800;font-size:46px;line-height:1.08;letter-spacing:-.02em;margin:0 0 16px}
+.standfirst{font-size:20px;line-height:1.5;color:var(--muted);margin:0 0 18px}
+.byline{font-family:Inter,sans-serif;font-size:14px;color:var(--muted);padding-bottom:14px;border-bottom:4px solid var(--ink);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;margin-bottom:26px}
+.byline strong{color:var(--ink)}
+.li-btn{display:inline-block;font-family:Inter,sans-serif;font-size:13px;font-weight:700;color:#fff;background:var(--blue);padding:8px 14px;border-radius:6px;text-decoration:none;white-space:nowrap}
+.box{border-left:6px solid var(--ink);background:#f6f8fa;padding:16px 18px 6px;margin:28px 0}
+.box .label{font-family:Inter,sans-serif;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:8px}
+.box ul,.box ol{margin:0 0 12px;padding-left:20px}
+.box li{margin-bottom:8px}
+.box.trap{border-color:var(--red);background:#fcf3f2}.box.trap .label{color:var(--red)}
+.box.lesson{border-color:var(--green);background:#f0f7f2}.box.lesson .label{color:var(--green)}
+.box.watch{border-color:var(--amber);background:#fdf6ee}.box.watch .label{color:var(--amber)}
+.box.mytake{border-color:var(--blue);background:var(--ink);color:#fff}.box.mytake .label{color:#9cc3ee}
+h2{font-family:Inter,sans-serif;font-size:26px;font-weight:800;line-height:1.2;letter-spacing:-.01em;margin:52px 0 14px;display:flex;gap:12px;align-items:flex-start}
+h2 .num{flex:none;background:var(--blue);color:#fff;font-size:14px;font-weight:800;border-radius:6px;padding:5px 8px;margin-top:3px;line-height:1}
+.exhibit{margin:30px 0;padding:16px 0 12px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);font-family:Inter,sans-serif}
+.ex-label{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.ex-title{font-size:18px;font-weight:800;line-height:1.3;margin:4px 0 14px}
+.src{font-size:12px;line-height:1.5;color:var(--muted);margin-top:12px}
+.prop{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.prop .c{flex:none;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-family:Inter,sans-serif;font-weight:800;display:flex;align-items:center;justify-content:center}
+.prop h4{font-family:Inter,sans-serif;font-size:16.5px;font-weight:800;margin:4px 0 6px}
+.prop p{font-size:16.5px;margin:0 0 6px}
+.prop ol{margin:6px 0 8px;padding-left:20px}.prop li{margin-bottom:6px;font-size:16.5px;line-height:1.6}
+.mins{font-size:12px;font-weight:700;color:var(--green);background:#f0f7f2;border-radius:99px;padding:3px 9px;margin-left:6px;white-space:nowrap}
+pre{font-family:ui-monospace,Consolas,monospace;font-size:13.5px;line-height:1.55;white-space:pre-wrap;background:#f6f8fa;border:1px solid var(--line);padding:14px 16px;margin:8px 0 12px}
+.strip{display:flex;gap:4px}
+.strip div{background:var(--bluebg);border-top:4px solid var(--blue);padding:9px 7px;font-size:12.5px;line-height:1.35;min-width:0}
+.strip b,.strip span{display:block}
+.flow{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;align-items:center}
+.flow .n{border:1px solid var(--line);border-top:4px solid var(--blue);padding:12px;font-size:13.5px;line-height:1.45;align-self:stretch}
+.flow .n b{display:block;font-size:15px}.flow .n.g{border-top-color:var(--green)}.flow .n.k{border-top-color:var(--ink);background:#f6f8fa}
+.flow i{font-style:normal;text-align:center;color:var(--muted);font-size:18px}
+table.cmp{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.45}
+table.cmp th{text-align:left;padding:9px 10px;font-size:13px;border-bottom:2px solid var(--ink)}
+table.cmp td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+table.cmp td:first-child{font-weight:700;width:27%;padding-left:0}
+table.cmp th:first-child{padding-left:0}
+details{margin:40px 0 0;border-top:2px solid var(--ink);padding-top:12px;font-family:Inter,sans-serif}
+summary{cursor:pointer;font-weight:800;font-size:16px}
+details .credits{font-size:14px;line-height:1.55;margin:14px 0}
+details ul{font-size:13.5px;line-height:1.5;padding-left:18px}
+details li{margin-bottom:6px}
+.follow{display:flex;gap:20px;align-items:center;justify-content:space-between;border:2px solid var(--blue);border-radius:10px;background:var(--bluebg);padding:20px 22px;margin:32px 0;font-family:Inter,sans-serif}
+.follow b{font-size:19px;font-weight:800}
+.follow p{font-size:15px;line-height:1.5;margin:6px 0 0;color:var(--muted)}
+.follow .li-btn{font-size:15px;padding:13px 20px}
+.bio{display:flex;gap:14px;align-items:center;margin:36px 0 18px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:Inter,sans-serif}
+.avatar{flex:none;width:56px;height:56px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.bio p{margin:0;font-size:14.5px;line-height:1.5}
+.bottom-cta{text-align:center;margin:26px 0}
+footer{font-family:Inter,sans-serif;font-size:12.5px;line-height:1.6;color:var(--muted);padding:6px 0 48px}
+footer p{margin:0 0 10px}
+@media (max-width:640px){
+ h1{font-size:33px}.standfirst{font-size:18px}h2{font-size:22px}
+ .strip{display:grid;grid-template-columns:repeat(3,1fr)}
+ .flow{grid-template-columns:1fr}.flow i{transform:rotate(90deg);padding:4px 0}
+ .follow{flex-direction:column;align-items:stretch;text-align:center}
+ table.cmp td:first-child{width:30%}table.cmp td,table.cmp th{padding-left:7px;padding-right:7px}
+}
+</style></head><body class="en">
+<div class="topbar"><div class="wrap"><div class="wordmark">FIELD <span>NOTES</span></div><div class="toggle" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="bm" aria-pressed="false">BM</button></div></div></div>
+<main class="wrap">
+<article class="en" lang="en">
+<div class="kicker">Learning Series · Hermes Agent, Part 2</div>
+<h1>Connect Hermes to Your Phone and Your AI</h1>
+<p class="standfirst">Choose your AI model and key, link one messaging app (Telegram), set up one simple scheduled task, test it, and know how to stop it.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · December 2026 · 6 min read</span><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+<p>From <a href="../hermes-20-minutes/">Part 1</a>, Hermes is installed on your Windows computer and replies when you type on your keyboard. That is already useful, but the reason many people try Hermes is to message it from their phone or let it run a small recurring check on its own.</p>
+<p>This part walks through connecting one AI provider, one messaging app (Telegram, which is the simplest to lock down to yourself), and one harmless scheduled task. Set aside about 25 minutes (my estimate). <em>(Note: my own PC does not have a messaging app or scheduled job turned on yet, so the Telegram and cron steps below follow the official Nous Research documentation verified in December 2026.)</em></p>
+<div class="exhibit"><div class="ex-label">Exhibit 1</div><div class="ex-title">How your phone talks to Hermes on your PC</div><div class="flow"><div class="n g"><b>Your phone</b>You send a message in Telegram</div><i>→</i><div class="n k"><b>Hermes Gateway</b>Runs on your PC and checks your allowlist</div><i>→</i><div class="n"><b>Your chosen AI</b>Local model or cloud API answers back</div></div></div>
+<div class="box "><div class="label">What you need</div><ul><li>Hermes installed from Part 1</li><li>One AI option: Nous Portal (free or paid), your own API key (<code>&lt;YOUR_KEY&gt;</code>), or a working local model</li><li>Telegram installed on your phone</li></ul></div>
+<h2><span class="num">01</span><span>Before you connect anything</span></h2>
+<p>Once a messaging app is linked, anyone who can message your bot could trigger your agent unless you lock it down. Hermes uses an allowlist and one-time pairing codes so only your own account is accepted.</p>
+<div class="box trap"><div class="label">Safety checks first</div><ul><li><b>Never share your bot token or API key.</b> Hermes stores secrets in <code>%LOCALAPPDATA%\hermes\.env</code> and <code>auth.json</code> — keep those files private.</li><li><b>Pair only your own phone.</b> Do not add your bot to group chats until you understand what Hermes can read and run on your PC.</li><li><b>Remember your PC must be awake</b> for a local gateway to reply. (If you ever want 24/7 uptime while your PC is off, Nous Portal's paid plans or a small US$5–$6/month cloud VPS handle that.)</li></ul></div>
+<h2><span class="num">02</span><span>Five steps</span></h2>
+<div class="exhibit"><div class="ex-label">Exhibit 2</div><div class="ex-title">Where the 25 minutes go</div><div class="strip"><div style="flex:5 1 0"><b>5 min</b><span>1. Model &amp; key</span></div><div style="flex:8 1 0"><b>8 min</b><span>2. Telegram</span></div><div style="flex:4 1 0"><b>4 min</b><span>3. Pair &amp; start</span></div><div style="flex:4 1 0"><b>4 min</b><span>4. One task</span></div><div style="flex:4 1 0"><b>4 min</b><span>5. Test</span></div></div><div class="src">My estimate based on official Hermes documentation (read December 2026).</div></div>
+<div class="prop"><div class="c">1</div><div style="flex:1;min-width:0"><h4>Pick your model and key <span class="mins">5 min</span></h4><p>Decide which AI brain Hermes will use. Look at Exhibit 3, then run <code>hermes model</code> (or <code>hermes portal</code> for Nous Portal) to save your choice.</p></div></div>
+<div class="exhibit"><div class="ex-label">Exhibit 3</div><div class="ex-title">Three ways to power Hermes</div><table class="cmp"><tr><th>Option</th><th>Cost</th><th>Good to know</th></tr><tr><td><b>Nous Portal</b></td><td>Free tier ($0, rotating free models) or paid plans (~US$20 to US$200/mo)</td><td>Easiest single sign-in via <code>hermes portal</code>. Paid tiers add frontier models, hosted tools and a cloud agent.</td></tr><tr><td><b>Bring Your Own Key (BYOK)</b></td><td>Pay-as-you-go to your provider</td><td>Plug in an API key (<code>&lt;YOUR_KEY&gt;</code>) from OpenRouter, Anthropic, OpenAI, Google Gemini or DeepSeek via <code>hermes setup</code>.</td></tr><tr><td><b>Local model</b></td><td>$0 token cost (your own hardware)</td><td>Runs on your PC (e.g. <code>llama.cpp</code> or Ollama). Private, but big models need a strong GPU and 20 GB+ disk space.</td></tr></table><div class="src">From official Nous Research documentation and Nous Portal pages, read 26 December 2026. Prices can change.</div></div>
+<div class="prop"><div class="c">2</div><div style="flex:1;min-width:0"><h4>Connect Telegram <span class="mins">8 min</span></h4><p>In Hermes Desktop, go to <b>Messaging → Telegram</b> (recent builds support quick QR setup). If you are using PowerShell, follow the official manual path:</p><ol><li>Open Telegram on your phone, search for <b>@BotFather</b>, send <code>/newbot</code>, and follow its prompts to get your secret <code>&lt;YOUR_BOT_TOKEN&gt;</code>.</li><li>In PowerShell, run the gateway setup wizard and paste your bot token when asked:</li></ol><pre>hermes gateway setup</pre></div></div>
+<div class="prop"><div class="c">3</div><div style="flex:1;min-width:0"><h4>Start the gateway and pair your phone <span class="mins">4 min</span></h4><p>Start the gateway (or leave Hermes Desktop open):</p><pre>hermes gateway run</pre><p>Send "Hi" to your new Telegram bot from your phone. Because your account is not approved yet, Hermes will show a one-time pairing code. Approve yourself in PowerShell:</p><pre>hermes pairing approve telegram &lt;PAIRING_CODE&gt;</pre><p>Check approved users any time with <code>hermes pairing list</code>.</p></div></div>
+<div class="prop"><div class="c">4</div><div style="flex:1;min-width:0"><h4>Set up one simple scheduled task <span class="mins">4 min</span></h4><p>Start with one harmless, read-only reminder — for example, a short weekday morning check-in sent to your Telegram. You can ask Hermes in plain English inside chat, or manage jobs from PowerShell:</p><pre>hermes cron list</pre><p>Keep your first scheduled job simple (no deleting files, no sending emails to other people) until you have seen it run cleanly for a week.</p></div></div>
+<div class="prop"><div class="c">5</div><div style="flex:1;min-width:0"><h4>Test it end to end <span class="mins">4 min</span></h4><p>Send a short test message from Telegram on your phone, such as:</p><pre>Reply with today's date and the name of the AI model you are using.
+Do not run any files or commands.</pre><p>Then check <code>hermes cron status</code> in PowerShell to confirm the scheduler is awake.</p></div></div>
+<div class="box lesson"><div class="label">It works when</div><p>your Telegram bot replies to your phone with the right date and model name, <code>hermes pairing list</code> shows only your account, and <code>hermes cron list</code> shows your single test job.</p></div>
+<h2><span class="num">03</span><span>How to pause or stop it</span></h2>
+<div class="box watch"><div class="label">Stopping Hermes cleanly</div><ul><li><b>Emergency pause (fastest):</b> Run <code>hermes pause</code> in PowerShell. This immediately pauses scheduled jobs and stops new gateway turns. Lift it later with <code>hermes resume</code>.</li><li><b>Stop the gateway:</b> Press <b>Ctrl + C</b> in the gateway terminal, run <code>hermes gateway stop</code>, or close the Hermes Desktop app.</li><li><b>Remove your phone's access:</b> Run <code>hermes pairing revoke telegram &lt;USER_ID&gt;</code>, or open <b>@BotFather</b> in Telegram and revoke/delete the bot token.</li><li><b>Remove a scheduled job:</b> Run <code>hermes cron list</code> to see its ID, then <code>hermes cron remove &lt;JOB_ID&gt;</code>.</li></ul></div>
+<div class="box "><div class="label">Next: keep it on one page</div><p>You do not need to remember these commands. Print the one-page cheat sheet in <a href="../hermes-cheat-sheet/"><b>Part 3: Hermes on One Page</b></a> and keep it beside your computer.</p></div>
+<div class="box mytake"><div class="label">My take</div><p>Connect one model and one messaging app, and live with it for a week before adding anything else. The moment you connect an agent to your phone, knowing how to pause and disconnect it matters more than adding ten extra skills.</p></div>
+<div class="follow"><div><b>Get the next guide</b><p>I share practical guides and analysis on AI at work, small business financing and Malaysian policy, free, in English and BM.</p></div><a class="li-btn" href="https://www.linkedin.com/in/azman-taufik-51397851/" target="_blank" rel="noopener">Follow me on LinkedIn</a></div>
+<details><summary>Sources and credits</summary><p class="credits">Hermes Agent is built by <b>Nous Research</b> (MIT Licence). This guide was prepared with help from <b>Antigravity</b> to inspect the local installation and verify CLI commands.</p><ul><li><a href="https://hermes-agent.nousresearch.com/docs/">Hermes Agent Official Documentation</a></li><li><a href="https://hermes-agent.nousresearch.com/docs/integrations/providers">Hermes Docs: Model Providers</a></li><li><a href="https://github.com/NousResearch/hermes-agent/blob/main/SECURITY.md">Hermes Agent: Security Policy</a></li><li><a href="https://portal.nousresearch.com">Nous Portal</a></li></ul><p class="src">Pages and CLI help read on 26 December 2026. Commands, menus and prices can change.</p></details>
+<div class="bio"><div class="avatar">AT</div><p><b>Azman Taufik</b> writes about MSME financing, AI automation for small businesses, and long-term policy and strategy for Malaysia.</p></div>
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Comment on LinkedIn</a></div>
+<footer><p>The views in this article are my own. They do not represent the views of my employer or any organisation I am, or have been, associated with. This article is not affiliated with, endorsed by or written on behalf of any company or product mentioned. The step times are my estimates. Product facts come from the public sources listed above, and any errors are mine. Nothing here is financial, investment or legal advice.</p><p>Research and drafting were assisted by AI tools (including Antigravity). Product facts were checked against the sources listed.</p><p>© 2026 Azman Taufik · Field Notes</p></footer></article><article class="bm" lang="ms">
+<div class="kicker">Siri Pembelajaran · Hermes Agent, Bahagian 2</div>
+<h1>Sambungkan Hermes dengan Telefon dan AI Anda</h1>
+<p class="standfirst">Pilih model AI dan kunci anda, sambungkan satu aplikasi pemesejan (Telegram) dengan selamat, tetapkan satu tugas berjadual ringkas, uji, dan tahu cara menghentikannya.</p>
+<div class="byline"><span><strong>Azman Taufik</strong> · Disember 2026 · 6 minit bacaan</span><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+<p>Daripada <a href="../hermes-20-minutes/#bm">Bahagian 1</a>, Hermes sudah terpasang dalam komputer Windows anda dan membalas apabila anda menaip pada papan kekunci. Itu sudah berguna, tetapi sebab utama ramai mencuba Hermes ialah untuk menghantar mesej daripada telefon atau membiarkannya menjalankan satu semakan berkala secara automatik.</p>
+<p>Bahagian ini menunjukkan cara menyambungkan satu penyedia AI, satu aplikasi pemesejan (Telegram, yang paling mudah dikunci khas untuk anda sahaja), dan satu tugas berjadual yang ringkas. Sediakan kira-kira 25 minit (anggaran saya). <em>(Nota: komputer saya sendiri belum menghidupkan aplikasi pemesejan atau tugas berjadual, jadi langkah Telegram dan cron di bawah mengikut dokumentasi rasmi Nous Research yang disemak pada Disember 2026.)</em></p>
+<div class="exhibit"><div class="ex-label">Rajah 1</div><div class="ex-title">Cara telefon anda bercakap dengan Hermes dalam PC</div><div class="flow"><div class="n g"><b>Telefon anda</b>Anda hantar mesej dalam Telegram</div><i>→</i><div class="n k"><b>Hermes Gateway</b>Berjalan dalam PC dan menyemak senarai dibenarkan</div><i>→</i><div class="n"><b>AI pilihan anda</b>Model tempatan atau API awan membalas</div></div></div>
+<div class="box "><div class="label">Yang anda perlukan</div><ul><li>Hermes yang sudah dipasang daripada Bahagian 1</li><li>Satu pilihan AI: Nous Portal (percuma atau berbayar), kunci API sendiri (<code>&lt;YOUR_KEY&gt;</code>), atau model tempatan yang berfungsi</li><li>Telegram dipasang dalam telefon anda</li></ul></div>
+<h2><span class="num">01</span><span>Sebelum menyambungkan apa-apa</span></h2>
+<p>Apabila aplikasi pemesejan disambungkan, sesiapa yang menghantar mesej kepada bot anda boleh menggerakkan ejen anda melainkan anda menguncinya. Hermes menggunakan senarai dibenarkan (allowlist) dan kod gandingan sekali guna supaya hanya akaun anda diterima.</p>
+<div class="box trap"><div class="label">Semakan keselamatan dahulu</div><ul><li><b>Jangan sekali-kali berkongsi token bot atau kunci API anda.</b> Hermes menyimpan maklumat rahsia dalam <code>%LOCALAPPDATA%\hermes\.env</code> dan <code>auth.json</code> — jaga fail ini secara peribadi.</li><li><b>Gandingkan telefon anda sendiri sahaja.</b> Jangan masukkan bot ke dalam kumpulan sembang sehingga anda benar-benar faham apa yang Hermes boleh baca dan jalankan dalam PC anda.</li><li><b>Ingat, PC anda mesti hidup</b> untuk gateway tempatan membalas. (Jika anda mahu ia berjalan 24/7 semasa PC dimatikan, pelan berbayar Nous Portal atau VPS awan sekitar US$5–$6 sebulan menyediakan pilihan itu.)</li></ul></div>
+<h2><span class="num">02</span><span>Lima langkah</span></h2>
+<div class="exhibit"><div class="ex-label">Rajah 2</div><div class="ex-title">Bagaimana 25 minit itu digunakan</div><div class="strip"><div style="flex:5 1 0"><b>5 min</b><span>1. Model &amp; kunci</span></div><div style="flex:8 1 0"><b>8 min</b><span>2. Telegram</span></div><div style="flex:4 1 0"><b>4 min</b><span>3. Ganding &amp; mula</span></div><div style="flex:4 1 0"><b>4 min</b><span>4. Satu tugas</span></div><div style="flex:4 1 0"><b>4 min</b><span>5. Uji</span></div></div><div class="src">Anggaran saya berdasarkan dokumentasi rasmi Hermes (dibaca pada Disember 2026).</div></div>
+<div class="prop"><div class="c">1</div><div style="flex:1;min-width:0"><h4>Pilih model dan kunci anda <span class="mins">5 min</span></h4><p>Tentukan otak AI yang akan digunakan oleh Hermes. Lihat Rajah 3, kemudian jalankan <code>hermes model</code> (atau <code>hermes portal</code> bagi Nous Portal) untuk menyimpan pilihan anda.</p></div></div>
+<div class="exhibit"><div class="ex-label">Rajah 3</div><div class="ex-title">Tiga cara menggerakkan Hermes</div><table class="cmp"><tr><th>Pilihan</th><th>Kos</th><th>Perlu tahu</th></tr><tr><td><b>Nous Portal</b></td><td>Pelan percuma ($0, model percuma bergilir) atau pelan berbayar (~US$20 hingga US$200/bln)</td><td>Log masuk tunggal paling mudah melalui <code>hermes portal</code>. Pelan berbayar menambah model utama, alat terhos dan ejen awan.</td></tr><tr><td><b>Bawa Kunci Sendiri (BYOK)</b></td><td>Bayar ikut penggunaan kepada penyedia</td><td>Masukkan kunci API (<code>&lt;YOUR_KEY&gt;</code>) daripada OpenRouter, Anthropic, OpenAI, Google Gemini atau DeepSeek melalui <code>hermes setup</code>.</td></tr><tr><td><b>Model tempatan</b></td><td>$0 kos token (perkakasan sendiri)</td><td>Berjalan dalam PC anda (contohnya <code>llama.cpp</code> atau Ollama). Lebih peribadi, tetapi model besar memerlukan GPU kuat dan ruang cakera 20 GB ke atas.</td></tr></table><div class="src">Daripada dokumentasi rasmi Nous Research dan halaman Nous Portal, dibaca pada 26 Disember 2026. Harga boleh berubah.</div></div>
+<div class="prop"><div class="c">2</div><div style="flex:1;min-width:0"><h4>Sambungkan Telegram <span class="mins">8 min</span></h4><p>Dalam Hermes Desktop, pergi ke <b>Messaging → Telegram</b> (versi terkini menyokong sambungan pantas melalui kod QR). Jika menggunakan PowerShell, ikut langkah manual rasmi:</p><ol><li>Buka Telegram dalam telefon anda, cari <b>@BotFather</b>, hantar <code>/newbot</code>, dan ikut arahannya untuk mendapatkan <code>&lt;YOUR_BOT_TOKEN&gt;</code> rahsia anda.</li><li>Dalam PowerShell, jalankan panduan tetapan gateway dan tampal token bot apabila diminta:</li></ol><pre>hermes gateway setup</pre></div></div>
+<div class="prop"><div class="c">3</div><div style="flex:1;min-width:0"><h4>Hidupkan gateway dan gandingkan telefon anda <span class="mins">4 min</span></h4><p>Hidupkan gateway (atau biarkan aplikasi Hermes Desktop terbuka):</p><pre>hermes gateway run</pre><p>Hantar "Hai" kepada bot Telegram baharu anda daripada telefon. Kerana akaun anda belum diluluskan, Hermes akan memaparkan kod gandingan sekali guna. Luluskan diri anda dalam PowerShell:</p><pre>hermes pairing approve telegram &lt;PAIRING_CODE&gt;</pre><p>Semak senarai pengguna yang diluluskan bila-bila masa dengan <code>hermes pairing list</code>.</p></div></div>
+<div class="prop"><div class="c">4</div><div style="flex:1;min-width:0"><h4>Tetapkan satu tugas berjadual yang ringkas <span class="mins">4 min</span></h4><p>Mulakan dengan satu peringatan ringkas yang tidak mengubah fail — contohnya mesej semakan pagi hari bekerja dihantar ke Telegram anda. Anda boleh meminta Hermes dalam bahasa biasa di dalam sembang, atau menguruskan tugas daripada PowerShell:</p><pre>hermes cron list</pre><p>Pastikan tugas berjadual pertama anda ringkas (jangan padam fail, jangan hantar e-mel kepada orang lain) sehingga anda melihat ia berjalan lancar selama seminggu.</p></div></div>
+<div class="prop"><div class="c">5</div><div style="flex:1;min-width:0"><h4>Uji dari mula hingga akhir <span class="mins">4 min</span></h4><p>Hantar satu mesej ujian ringkas daripada Telegram di telefon anda, seperti:</p><pre>Balas dengan tarikh hari ini dan nama model AI yang sedang anda gunakan.
+Jangan jalankan sebarang fail atau arahan.</pre><p>Kemudian semak <code>hermes cron status</code> dalam PowerShell untuk memastikan penjadual sedang aktif.</p></div></div>
+<div class="box lesson"><div class="label">Ia berjaya apabila</div><p>bot Telegram anda membalas ke telefon dengan tarikh dan nama model yang betul, <code>hermes pairing list</code> hanya menyenaraikan akaun anda, dan <code>hermes cron list</code> memaparkan satu tugas ujian anda.</p></div>
+<h2><span class="num">03</span><span>Cara menjeda atau menghentikannya</span></h2>
+<div class="box watch"><div class="label">Menghentikan Hermes dengan kemas</div><ul><li><b>Henti kecemasan (paling pantas):</b> Jalankan <code>hermes pause</code> dalam PowerShell. Ia serta-merta menjeda tugas berjadual dan menghentikan giliran gateway baharu. Sambung semula kemudian dengan <code>hermes resume</code>.</li><li><b>Hentikan gateway:</b> Tekan <b>Ctrl + C</b> dalam tetingkap gateway, jalankan <code>hermes gateway stop</code>, atau tutup aplikasi Hermes Desktop.</li><li><b>Tarik balik capaian telefon anda:</b> Jalankan <code>hermes pairing revoke telegram &lt;USER_ID&gt;</code>, atau buka <b>@BotFather</b> dalam Telegram dan batalkan token bot itu.</li><li><b>Padamkan tugas berjadual:</b> Jalankan <code>hermes cron list</code> untuk melihat ID tugas, kemudian <code>hermes cron remove &lt;JOB_ID&gt;</code>.</li></ul></div>
+<div class="box "><div class="label">Seterusnya: simpan semuanya dalam satu halaman</div><p>Anda tidak perlu menghafal arahan ini. Cetak helaian rujukan satu halaman dalam <a href="../hermes-cheat-sheet/#bm"><b>Bahagian 3: Hermes dalam Satu Halaman</b></a> dan simpan di sebelah komputer anda.</p></div>
+<div class="box mytake"><div class="label">Pandangan saya</div><p>Sambungkan satu model dan satu aplikasi pemesejan dahulu, dan gunakannya selama seminggu sebelum menambah yang lain. Sebaik sahaja anda menyambungkan ejen ke telefon, tahu cara menjeda dan memutuskan sambungannya jauh lebih penting daripada menambah sepuluh kemahiran tambahan.</p></div>
+<div class="follow"><div><b>Dapatkan panduan seterusnya</b><p>Saya berkongsi panduan praktikal dan analisis tentang AI di tempat kerja, pembiayaan perniagaan kecil dan dasar Malaysia. Percuma, dalam BM dan bahasa Inggeris.</p></div><a class="li-btn" href="https://www.linkedin.com/in/azman-taufik-51397851/" target="_blank" rel="noopener">Ikuti saya di LinkedIn</a></div>
+<details><summary>Sumber dan kredit</summary><p class="credits">Hermes Agent dibangunkan oleh <b>Nous Research</b> (Lesen MIT). Panduan ini disediakan dengan bantuan <b>Antigravity</b> untuk menyemak pemasangan tempatan dan mengesahkan arahan CLI.</p><ul><li><a href="https://hermes-agent.nousresearch.com/docs/">Dokumentasi Rasmi Hermes Agent</a></li><li><a href="https://hermes-agent.nousresearch.com/docs/integrations/providers">Hermes Docs: Penyedia Model</a></li><li><a href="https://github.com/NousResearch/hermes-agent/blob/main/SECURITY.md">Hermes Agent: Polisi Keselamatan</a></li><li><a href="https://portal.nousresearch.com">Nous Portal</a></li></ul><p class="src">Halaman dan bantuan CLI dibaca pada 26 Disember 2026. Arahan, menu dan harga boleh berubah.</p></details>
+<div class="bio"><div class="avatar">AT</div><p><b>Azman Taufik</b> menulis tentang pembiayaan PMKS, automasi AI untuk perniagaan kecil, serta dasar dan strategi jangka panjang Malaysia.</p></div>
+<div class="bottom-cta"><a class="li-btn" data-li href="#">Komen di LinkedIn</a></div>
+<footer><p>Pandangan dalam artikel ini ialah pandangan peribadi saya. Ia tidak mewakili majikan saya atau mana-mana organisasi yang pernah atau sedang saya sertai. Artikel ini tidak berkaitan dengan, tidak disokong oleh dan tidak ditulis bagi pihak mana-mana syarikat atau produk yang disebut. Masa bagi setiap langkah ialah anggaran saya. Maklumat produk diambil daripada sumber awam yang disenaraikan, dan sebarang kesilapan adalah tanggungjawab saya sendiri. Artikel ini bukan nasihat kewangan, pelaburan atau undang-undang.</p><p>Kajian dan penulisan artikel ini dibantu oleh alat AI (termasuk Antigravity). Maklumat produk telah disemak dengan sumber yang disenaraikan.</p><p>© 2026 Azman Taufik · Field Notes</p></footer></article></main><script>
+const LINKEDIN_POST_URL = "";
+(function(){
+  const body = document.body;
+  const btns = document.querySelectorAll('.toggle button');
+  function langFromHash(){ return location.hash.indexOf('#bm') === 0 ? 'bm' : 'en'; }
+  function setLang(l, push){
+    body.classList.remove('bm','en'); body.classList.add(l);
+    document.documentElement.lang = (l === 'bm') ? 'ms' : 'en';
+    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'));
+    if (push) { try { history.replaceState(null, '', '#' + l); } catch (e) {} }
+  }
+  function jump(){
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (id && id !== 'en' && id !== 'bm') { const el = document.getElementById(id); if (el) el.scrollIntoView(); }
+  }
+  btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+  window.addEventListener('hashchange', () => { setLang(langFromHash(), false); jump(); });
+  setLang(langFromHash(), false);
+  window.addEventListener('load', jump);
+  document.querySelectorAll('a[data-li]').forEach(a => {
+    if (LINKEDIN_POST_URL) { a.href = LINKEDIN_POST_URL; a.target = '_blank'; a.rel = 'noopener'; }
+    else { a.style.display = 'none'; }
+  });
+})();
+</script></body></html>
